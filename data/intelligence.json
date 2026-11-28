@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T07:46:46.813519+00:00",
+    "generated_at": "2026-11-28T20:00:30.196409+00:00",
     "status": "active",
-    "history_days": 90,
+    "history_days": 91,
     "required_history_days": 14,
     "recent_window_days": 7,
     "baseline_window_days": 21,
@@ -12,9 +12,9 @@
     {
       "category": "sme",
       "recent_7d": 16,
-      "baseline_21d": 46,
-      "baseline_expected_7d": 15.3,
-      "delta_pct": 4,
+      "baseline_21d": 48,
+      "baseline_expected_7d": 16.0,
+      "delta_pct": 0,
       "trend": "stable",
       "confidence": 100,
       "source_diversity_7d": 3,
@@ -22,21 +22,10 @@
     },
     {
       "category": "labor",
-      "recent_7d": 11,
+      "recent_7d": 12,
       "baseline_21d": 33,
       "baseline_expected_7d": 11.0,
-      "delta_pct": 0,
-      "trend": "stable",
-      "confidence": 93,
-      "source_diversity_7d": 2,
-      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
-    },
-    {
-      "category": "energy",
-      "recent_7d": 4,
-      "baseline_21d": 16,
-      "baseline_expected_7d": 5.3,
-      "delta_pct": -25,
+      "delta_pct": 9,
       "trend": "stable",
       "confidence": 93,
       "source_diversity_7d": 2,
@@ -45,11 +34,11 @@
     {
       "category": "policy",
       "recent_7d": 3,
-      "baseline_21d": 7,
-      "baseline_expected_7d": 2.3,
-      "delta_pct": 29,
+      "baseline_21d": 8,
+      "baseline_expected_7d": 2.7,
+      "delta_pct": 12,
       "trend": "stable",
-      "confidence": 73,
+      "confidence": 75,
       "source_diversity_7d": 2,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
@@ -65,15 +54,26 @@
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
-      "category": "construction",
-      "recent_7d": 4,
-      "baseline_21d": 21,
-      "baseline_expected_7d": 7.0,
-      "delta_pct": -43,
+      "category": "energy",
+      "recent_7d": 3,
+      "baseline_21d": 17,
+      "baseline_expected_7d": 5.7,
+      "delta_pct": -47,
       "trend": "cooling",
       "confidence": 93,
       "source_diversity_7d": 2,
-      "explanation": "Tần suất candidate events giảm: 4 trong 7 ngày so với baseline 7.0."
+      "explanation": "Tần suất candidate events giảm: 3 trong 7 ngày so với baseline 5.7."
+    },
+    {
+      "category": "construction",
+      "recent_7d": 3,
+      "baseline_21d": 21,
+      "baseline_expected_7d": 7.0,
+      "delta_pct": -57,
+      "trend": "cooling",
+      "confidence": 93,
+      "source_diversity_7d": 2,
+      "explanation": "Tần suất candidate events giảm: 3 trong 7 ngày so với baseline 7.0."
     },
     {
       "category": "monetary",
@@ -111,8 +111,8 @@
     {
       "category": "data_ai",
       "recent_7d": 1,
-      "baseline_21d": 4,
-      "baseline_expected_7d": 1.3,
+      "baseline_21d": 3,
+      "baseline_expected_7d": 1.0,
       "delta_pct": null,
       "trend": "insufficient_sample",
       "confidence": 55,
@@ -155,6 +155,83 @@
   ],
   "top_new_events": [
     {
+      "id": "7d5568b642ab41da",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Khẩn trương hoàn thiện danh mục vị trí việc làm; phương án biên chế, sắp xếp đơn vị sự nghiệp...",
+      "url": "https://xaydungchinhsach.chinhphu.vn/ket-luan-131-kl-tw-ve-viec-thuc-hien-ket-luan-so-107-kl-tw-tien-do-hoan-thien-co-so-du-lieu-vi-tri-viec-lam-va-phuong-an-bien-che-giai-doan-2027-2031-119261128131955995.htm",
+      "categories": [
+        "labor"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "hiring",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-11-28T20:00:30.196409+00:00"
+    },
+    {
+      "id": "5a1f73b0c0d0a737",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Nghị quyết số 47/2026/QH16 về Kế hoạch phát triển kinh tế - xã hội năm 2027",
+      "url": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-so-47-2026-qh16-ve-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2027-119261128183224751.htm",
+      "categories": [
+        "policy"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2026,
+        2027
+      ],
+      "first_seen_at": "2026-11-28T20:00:30.196409+00:00"
+    },
+    {
+      "id": "e52f9f225805ccf3",
+      "source_id": "business-registry",
+      "publisher": "Cổng ĐKKD Quốc gia",
+      "title": "Thống kê ngày 29/11/2026 về Đăng ký doanh nghiệp",
+      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
+      "categories": [
+        "sme"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "business_formation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2026
+      ],
+      "first_seen_at": "2026-11-28T20:00:30.196409+00:00"
+    },
+    {
+      "id": "00c820c3bc27e940",
+      "source_id": "business-registry",
+      "publisher": "Cổng ĐKKD Quốc gia",
+      "title": "Top 4 ngành nghề kinh doanh ngày 29/11 về Đăng ký doanh nghiệp",
+      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
+      "categories": [
+        "sme"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "business_formation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-11-28T20:00:30.196409+00:00"
+    },
+    {
       "id": "bc01f73240ec0232",
       "source_id": "gov-policy",
       "publisher": "Chính sách pháp luật - Chính phủ",
@@ -172,7 +249,9 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-11-28T07:46:46.813519+00:00"
+      "first_seen_at": "2026-11-28T07:46:46.813519+00:00",
+      "collected_at": "2026-11-28T07:46:46.813519+00:00",
+      "last_seen_at": null
     },
     {
       "id": "07a882235cd86712",
@@ -193,7 +272,9 @@
         2027,
         2031
       ],
-      "first_seen_at": "2026-11-28T07:46:46.813519+00:00"
+      "first_seen_at": "2026-11-28T07:46:46.813519+00:00",
+      "collected_at": "2026-11-28T07:46:46.813519+00:00",
+      "last_seen_at": null
     },
     {
       "id": "46bc808114e9c169",
@@ -211,7 +292,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-11-28T07:46:46.813519+00:00"
+      "first_seen_at": "2026-11-28T07:46:46.813519+00:00",
+      "collected_at": "2026-11-28T07:46:46.813519+00:00",
+      "last_seen_at": null
     },
     {
       "id": "79b68aeb8e44728a",
@@ -229,7 +312,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-11-28T07:46:46.813519+00:00"
+      "first_seen_at": "2026-11-28T07:46:46.813519+00:00",
+      "collected_at": "2026-11-28T07:46:46.813519+00:00",
+      "last_seen_at": null
     },
     {
       "id": "0988da4ecbbe0e95",
@@ -247,7 +332,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-11-28T07:46:46.813519+00:00"
+      "first_seen_at": "2026-11-28T07:46:46.813519+00:00",
+      "collected_at": "2026-11-28T07:46:46.813519+00:00",
+      "last_seen_at": null
     },
     {
       "id": "0ffed06fef332926",
@@ -382,8 +469,8 @@
   ],
   "event_types_7d": {
     "business_formation": 15,
-    "policy_regulation": 12,
-    "hiring": 10,
+    "hiring": 11,
+    "policy_regulation": 10,
     "market_data": 4,
     "infrastructure_delivery": 2
   },
@@ -394,13 +481,13 @@
     "TP.HCM": 1
   },
   "coverage": {
-    "historical_events": 1390,
-    "candidate_events": 571,
-    "reference_events": 814,
+    "historical_events": 1401,
+    "candidate_events": 575,
+    "reference_events": 821,
     "unique_candidate_sources": 7,
-    "source_errors_last_run": 2
+    "source_errors_last_run": 1
   },
   "warnings": [
-    "Có 2 nguồn lỗi ở lần thu thập gần nhất; độ phủ dữ liệu bị giảm."
+    "Có 1 nguồn lỗi ở lần thu thập gần nhất; độ phủ dữ liệu bị giảm."
   ]
 }
