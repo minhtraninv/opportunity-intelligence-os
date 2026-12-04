@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-03T07:16:57.342384+00:00",
+    "generated_at": "2026-12-04T07:55:18.578467+00:00",
     "status": "active",
-    "history_days": 95,
+    "history_days": 96,
     "required_history_days": 14,
     "recent_window_days": 7,
     "baseline_window_days": 21,
@@ -11,14 +11,14 @@
   "category_changes": [
     {
       "category": "labor",
-      "recent_7d": 17,
-      "baseline_21d": 10,
-      "baseline_expected_7d": 3.3,
-      "delta_pct": 410,
+      "recent_7d": 15,
+      "baseline_21d": 13,
+      "baseline_expected_7d": 4.3,
+      "delta_pct": 246,
       "trend": "accelerating",
       "confidence": 100,
       "source_diversity_7d": 3,
-      "explanation": "7 ngày gần nhất có 17 candidate events từ 3 nguồn; baseline quy đổi 7 ngày là 3.3."
+      "explanation": "7 ngày gần nhất có 15 candidate events từ 3 nguồn; baseline quy đổi 7 ngày là 4.3."
     },
     {
       "category": "energy",
@@ -67,20 +67,20 @@
     {
       "category": "monetary",
       "recent_7d": 2,
-      "baseline_21d": 9,
-      "baseline_expected_7d": 3.0,
-      "delta_pct": -33,
+      "baseline_21d": 7,
+      "baseline_expected_7d": 2.3,
+      "delta_pct": -14,
       "trend": "stable",
-      "confidence": 75,
+      "confidence": 71,
       "source_diversity_7d": 2,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
       "category": "infrastructure",
       "recent_7d": 1,
-      "baseline_21d": 7,
-      "baseline_expected_7d": 2.3,
-      "delta_pct": -57,
+      "baseline_21d": 8,
+      "baseline_expected_7d": 2.7,
+      "delta_pct": -62,
       "trend": "stable",
       "confidence": 55,
       "source_diversity_7d": 1,
@@ -99,18 +99,18 @@
     },
     {
       "category": "trade_flow",
-      "recent_7d": 3,
+      "recent_7d": 4,
       "baseline_21d": 1,
       "baseline_expected_7d": 0.3,
       "delta_pct": null,
       "trend": "insufficient_sample",
-      "confidence": 61,
+      "confidence": 63,
       "source_diversity_7d": 2,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
       "category": "logistics",
-      "recent_7d": 1,
+      "recent_7d": 2,
       "baseline_21d": 3,
       "baseline_expected_7d": 1.0,
       "delta_pct": null,
@@ -155,10 +155,84 @@
   ],
   "top_new_events": [
     {
-      "id": "40f562cb15618fb1",
+      "id": "cda5bdd63b2f4232",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Đề án logistics Hải Phòng phải giải quyết được bài toán giảm chi phí",
+      "url": "https://baochinhphu.vn/de-an-logistics-hai-phong-phai-giai-quyet-duoc-bai-toan-giam-chi-phi-102261203213958656.htm",
+      "categories": [
+        "logistics"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "market_data",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [
+        "Hải Phòng"
+      ],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-04T07:55:18.578467+00:00"
+    },
+    {
+      "id": "a98ded6269704701",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Xuất khẩu nông, lâm, thủy sản tăng trưởng ấn tượng, đạt hơn 70 tỷ USD",
+      "url": "https://baochinhphu.vn/xuat-khau-nong-lam-thuy-san-tang-truong-an-tuong-dat-hon-70-ty-usd-102261204083258023.htm",
+      "categories": [
+        "trade_flow"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "market_data",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-04T07:55:18.578467+00:00"
+    },
+    {
+      "id": "e46e7e55f8ba085b",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Thành lập 3 Tổ công tác về hoàn thiện hệ thống vị trí việc làm, quản lý biên chế",
+      "url": "https://baochinhphu.vn/thanh-lap-3-to-cong-tac-ve-hoan-thien-he-thong-vi-tri-viec-lam-quan-ly-bien-che-102261203163523961.htm",
+      "categories": [
+        "labor"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "hiring",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-04T07:55:18.578467+00:00"
+    },
+    {
+      "id": "fd11a4fcb3dcad6b",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Đơn giản hóa quy trình đánh giá, chấm điểm (KPI) trong công tác xây dựng pháp luật",
+      "url": "https://baochinhphu.vn/don-gian-hoa-quy-trinh-danh-gia-cham-diem-kpi-trong-cong-tac-xay-dung-phap-luat-102261203162359301.htm",
+      "categories": [
+        "construction"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-04T07:55:18.578467+00:00"
+    },
+    {
+      "id": "1c55921dd69f646e",
       "source_id": "business-registry",
       "publisher": "Cổng ĐKKD Quốc gia",
-      "title": "Thống kê ngày 3/12/2026 về Đăng ký doanh nghiệp",
+      "title": "Thống kê ngày 4/12/2026 về Đăng ký doanh nghiệp",
       "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
       "categories": [
         "sme"
@@ -172,13 +246,13 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-12-03T07:16:57.342384+00:00"
+      "first_seen_at": "2026-12-04T07:55:18.578467+00:00"
     },
     {
-      "id": "89977e652a0ab513",
+      "id": "987028d9095a4835",
       "source_id": "business-registry",
       "publisher": "Cổng ĐKKD Quốc gia",
-      "title": "Top 4 ngành nghề kinh doanh ngày 3/12 về Đăng ký doanh nghiệp",
+      "title": "Top 4 ngành nghề kinh doanh ngày 4/12 về Đăng ký doanh nghiệp",
       "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
       "categories": [
         "sme"
@@ -190,63 +264,45 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-03T07:16:57.342384+00:00"
+      "first_seen_at": "2026-12-04T07:55:18.578467+00:00"
     },
     {
-      "id": "b0cf8a76008bb062",
-      "source_id": "sbv",
-      "publisher": "Ngân hàng Nhà nước Việt Nam",
-      "title": "Phó Thống đốc Phạm Tiến Dũng tham dự Diễn đàn “Pháp luật và người lao động: An toàn trong kỷ nguyên số” 01/12/2026",
-      "url": "https://sbv.gov.vn/w/ph%C3%B3-th%E1%BB%91ng-%C4%91%E1%BB%91c%C2%A0ph%E1%BA%A1m-ti%E1%BA%BFn-d%C5%A9ng-tham-d%E1%BB%B1-di%E1%BB%85n-%C4%91%C3%A0n-ph%C3%A1p-lu%E1%BA%ADt-v%C3%A0-ng%C6%B0%E1%BB%9Di-lao-%C4%91%E1%BB%99ng-an-to%C3%A0n-trong-k%E1%BB%B7-nguy%C3%AAn-s%E1%BB%91-1",
+      "id": "d2dae551a93f5d7e",
+      "source_id": "evn-invest",
+      "publisher": "EVN - Đầu tư xây dựng",
+      "title": "EVNSPC khởi công 3 công trình lưới điện trung hạ thế phục vụ tổ chức Hội nghị APEC 2027",
+      "url": "https://www.evn.com.vn/d/vi-VN/news/EVNSPC-khoi-cong-3-cong-trinh-luoi-dien-trung-ha-the-phuc-vu-to-chuc-Hoi-nghi-APEC-2027-60-13-510528",
       "categories": [
-        "labor"
+        "infrastructure",
+        "energy"
       ],
       "authority": 1.0,
       "status": "unverified-headline",
-      "event_type": "policy_regulation",
+      "event_type": "infrastructure_delivery",
       "signal_quality": "candidate",
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [
-        2026
+        2027
       ],
-      "first_seen_at": "2026-12-03T07:16:57.342384+00:00"
-    },
-    {
-      "id": "08e81ede8118a2a3",
-      "source_id": "sbv",
-      "publisher": "Ngân hàng Nhà nước Việt Nam",
-      "title": "Dự thảo Nghị định bãi bỏ một số nghị định của Chính phủ quy định về điều kiện hoạt động kinh doanh, cung ứng dịch vụ ngoại hối của tổ chức không phải là TCTD (02/12/2026)",
-      "url": "https://sbv.gov.vn/w/d%E1%BB%B1-th%E1%BA%A3o-ngh%E1%BB%8B-%C4%91%E1%BB%8Bnh-b%C3%A3i-b%E1%BB%8F-m%E1%BB%99t-s%E1%BB%91-ngh%E1%BB%8B-%C4%91%E1%BB%8Bnh-c%E1%BB%A7a-ch%C3%ADnh-ph%E1%BB%A7-quy-%C4%91%E1%BB%8Bnh-v%E1%BB%81-%C4%91i%E1%BB%81u-ki%E1%BB%87n-ho%E1%BA%A1t-%C4%91",
-      "categories": [
-        "monetary"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "policy_regulation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [
-        2026
-      ],
-      "first_seen_at": "2026-12-03T07:16:57.342384+00:00"
+      "first_seen_at": "2026-12-04T07:55:18.578467+00:00"
     }
   ],
   "event_types_7d": {
     "business_formation": 15,
     "policy_regulation": 14,
-    "hiring": 13,
-    "market_data": 5
+    "hiring": 11,
+    "market_data": 6,
+    "infrastructure_delivery": 1
   },
   "geographies_7d": {
-    "Bắc Ninh": 1,
-    "Thanh Hóa": 1
+    "Hải Phòng": 1,
+    "Bắc Ninh": 1
   },
   "coverage": {
-    "historical_events": 1459,
-    "candidate_events": 600,
-    "reference_events": 854,
+    "historical_events": 1475,
+    "candidate_events": 607,
+    "reference_events": 863,
     "unique_candidate_sources": 7,
     "source_errors_last_run": 1
   },
