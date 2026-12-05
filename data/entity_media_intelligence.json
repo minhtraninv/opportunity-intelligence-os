@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "2.7.0",
-    "generated_at": "2026-12-04T20:50:28.179675+00:00",
+    "generated_at": "2026-12-05T07:45:23.676671+00:00",
     "mode": "open_world_economic_entity_discovery",
     "principle": "known_registry_normalizes_aliases_but_unknown_entities_can_enter_as_conservative_candidates",
     "trust_patch": "3.0.1"
@@ -9,17 +9,17 @@
   "coverage": {
     "sources": 4,
     "healthy_sources": 4,
-    "recent_events": 571,
-    "entities_seen_recently": 218,
-    "auto_discovered_entities": 207,
-    "history_events": 1885
+    "recent_events": 570,
+    "entities_seen_recently": 217,
+    "auto_discovered_entities": 206,
+    "history_events": 1891
   },
   "source_health": [
     {
       "source_id": "vnexpress-business",
       "publisher": "VnExpress Kinh doanh",
       "status": "ok",
-      "items_this_run": 3,
+      "items_this_run": 4,
       "error": null
     },
     {
@@ -58,11 +58,11 @@
       "recent_events": 16
     },
     {
-      "entity_id": "auto-hải-phòng-48a73a83",
-      "recent_events": 16
+      "entity_id": "auto-đà-nẵng-93ee49dd",
+      "recent_events": 15
     },
     {
-      "entity_id": "auto-đà-nẵng-93ee49dd",
+      "entity_id": "auto-hải-phòng-48a73a83",
       "recent_events": 15
     },
     {
@@ -98,6 +98,10 @@
       "recent_events": 9
     },
     {
+      "entity_id": "auto-vietcombank-23e586d9",
+      "recent_events": 8
+    },
+    {
       "entity_id": "auto-vietnam-airlines-932bd5ef",
       "recent_events": 8
     },
@@ -110,8 +114,8 @@
       "recent_events": 8
     },
     {
-      "entity_id": "auto-vietcombank-23e586d9",
-      "recent_events": 7
+      "entity_id": "auto-shb-9a3f1ca9",
+      "recent_events": 6
     },
     {
       "entity_id": "auto-tây-ninh-02d05047",
@@ -134,11 +138,7 @@
       "recent_events": 5
     },
     {
-      "entity_id": "auto-shb-9a3f1ca9",
-      "recent_events": 5
-    },
-    {
-      "entity_id": "viettel_group",
+      "entity_id": "auto-vietlott-894515e9",
       "recent_events": 5
     },
     {
@@ -174,7 +174,7 @@
       "recent_events": 4
     },
     {
-      "entity_id": "auto-vietlott-894515e9",
+      "entity_id": "viettel_group",
       "recent_events": 4
     },
     {
@@ -422,8 +422,8 @@
       "recent_events": 2
     },
     {
-      "entity_id": "auto-doji-fcca4f7b",
-      "recent_events": 2
+      "entity_id": "auto-grdp-6a9809e0",
+      "recent_events": 1
     },
     {
       "entity_id": "auto-vsip-136d1c7f",
@@ -912,10 +912,6 @@
     {
       "entity_id": "auto-ieae-ecd02e76",
       "recent_events": 1
-    },
-    {
-      "entity_id": "auto-vốn-fdi-7c5c8d1d",
-      "recent_events": 1
     }
   ],
   "auto_entities": [
@@ -950,7 +946,7 @@
       "aliases": [
         "Hải Phòng"
       ],
-      "recent_events": 16,
+      "recent_events": 15,
       "families": [
         "capital",
         "labor",
@@ -1126,6 +1122,31 @@
       "suppression_reason": null
     },
     {
+      "id": "auto-vietcombank-23e586d9",
+      "label": "Vietcombank",
+      "entity_type": "organization_candidate",
+      "aliases": [
+        "Vietcombank"
+      ],
+      "recent_events": 8,
+      "families": [
+        "capital",
+        "labor",
+        "operating",
+        "policy",
+        "project_execution",
+        "strategy"
+      ],
+      "publishers": [
+        "Thanh Niên Kinh tế",
+        "Tuổi Trẻ Kinh doanh",
+        "VietnamPlus Kinh tế"
+      ],
+      "candidate_status": "needs_repeat_or_primary_verification",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
       "id": "auto-vietinbank-52208e14",
       "label": "VietinBank",
       "entity_type": "organization_candidate",
@@ -1193,25 +1214,22 @@
       "suppression_reason": "geography_belongs_in_regional_radar"
     },
     {
-      "id": "auto-vietcombank-23e586d9",
-      "label": "Vietcombank",
+      "id": "auto-shb-9a3f1ca9",
+      "label": "SHB",
       "entity_type": "organization_candidate",
       "aliases": [
-        "Vietcombank"
+        "SHB"
       ],
-      "recent_events": 7,
+      "recent_events": 6,
       "families": [
         "capital",
-        "labor",
         "operating",
-        "policy",
-        "project_execution",
-        "strategy"
+        "project_execution"
       ],
       "publishers": [
-        "Thanh Niên Kinh tế",
         "Tuổi Trẻ Kinh doanh",
-        "VietnamPlus Kinh tế"
+        "VietnamPlus Kinh tế",
+        "VnExpress Kinh doanh"
       ],
       "candidate_status": "needs_repeat_or_primary_verification",
       "eligible_for_entity_convergence": true,
@@ -1304,46 +1322,26 @@
       "suppression_reason": null
     },
     {
-      "id": "auto-shb-9a3f1ca9",
-      "label": "SHB",
+      "id": "auto-vietlott-894515e9",
+      "label": "Vietlott",
       "entity_type": "organization_candidate",
       "aliases": [
-        "SHB"
+        "Vietlott"
       ],
       "recent_events": 5,
       "families": [
-        "capital",
+        "labor",
         "operating",
-        "project_execution"
+        "strategy"
       ],
       "publishers": [
+        "Thanh Niên Kinh tế",
         "Tuổi Trẻ Kinh doanh",
-        "VietnamPlus Kinh tế",
         "VnExpress Kinh doanh"
       ],
       "candidate_status": "needs_repeat_or_primary_verification",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
-    },
-    {
-      "id": "auto-an-giang-95ec7d95",
-      "label": "An Giang",
-      "entity_type": "location",
-      "aliases": [
-        "An Giang"
-      ],
-      "recent_events": 5,
-      "families": [
-        "operating",
-        "project_execution"
-      ],
-      "publishers": [
-        "Tuổi Trẻ Kinh doanh",
-        "VietnamPlus Kinh tế"
-      ],
-      "candidate_status": "needs_repeat_or_primary_verification",
-      "eligible_for_entity_convergence": false,
-      "suppression_reason": "geography_belongs_in_regional_radar"
     },
     {
       "id": "auto-đồng-nai-5489d284",
@@ -1359,6 +1357,25 @@
       ],
       "publishers": [
         "Tuổi Trẻ Kinh doanh",
+        "VietnamPlus Kinh tế"
+      ],
+      "candidate_status": "needs_repeat_or_primary_verification",
+      "eligible_for_entity_convergence": false,
+      "suppression_reason": "geography_belongs_in_regional_radar"
+    },
+    {
+      "id": "auto-an-giang-95ec7d95",
+      "label": "An Giang",
+      "entity_type": "location",
+      "aliases": [
+        "An Giang"
+      ],
+      "recent_events": 5,
+      "families": [
+        "operating",
+        "project_execution"
+      ],
+      "publishers": [
         "VietnamPlus Kinh tế"
       ],
       "candidate_status": "needs_repeat_or_primary_verification",
@@ -1463,27 +1480,6 @@
         "Thanh Niên Kinh tế",
         "Tuổi Trẻ Kinh doanh",
         "VietnamPlus Kinh tế",
-        "VnExpress Kinh doanh"
-      ],
-      "candidate_status": "needs_repeat_or_primary_verification",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
-    },
-    {
-      "id": "auto-vietlott-894515e9",
-      "label": "Vietlott",
-      "entity_type": "organization_candidate",
-      "aliases": [
-        "Vietlott"
-      ],
-      "recent_events": 4,
-      "families": [
-        "labor",
-        "operating"
-      ],
-      "publishers": [
-        "Thanh Niên Kinh tế",
-        "Tuổi Trẻ Kinh doanh",
         "VnExpress Kinh doanh"
       ],
       "candidate_status": "needs_repeat_or_primary_verification",
@@ -2587,18 +2583,18 @@
       "suppression_reason": null
     },
     {
-      "id": "auto-doji-fcca4f7b",
-      "label": "DOJI",
+      "id": "auto-grdp-6a9809e0",
+      "label": "GRDP",
       "entity_type": "organization_candidate",
       "aliases": [
-        "DOJI"
+        "GRDP"
       ],
-      "recent_events": 2,
+      "recent_events": 1,
       "families": [
-        "operating"
+        "labor"
       ],
       "publishers": [
-        "Thanh Niên Kinh tế"
+        "VietnamPlus Kinh tế"
       ],
       "candidate_status": "needs_repeat_or_primary_verification",
       "eligible_for_entity_convergence": true,
@@ -2895,6 +2891,82 @@
   ],
   "events": [
     {
+      "id": "854967016fcf0d75",
+      "event_signature": "8ea91be3c7c7091f",
+      "entity_id": "auto-đà-nẵng-93ee49dd",
+      "entity_label": "Đà Nẵng",
+      "entity_type": "location",
+      "entity_origin": "auto_discovered",
+      "family": "operating",
+      "title": "Đà Nẵng đặt mục tiêu tăng trưởng 11,5-12% trong năm 2027",
+      "summary": "Với GRDP năm 2026 ước tăng 11,29%, thành phố đang tập trung tháo gỡ các điểm nghẽn về đầu tư, đất đai và hạ tầng, đồng thời khơi thông nguồn lực mới để phấn đấu tăng trưởng 11,5-12% trong năm 2027. Đà Nẵng tái khởi động tổ hợp đô thị, du lịch biển DAP quy mô 39 ha Đà Nẵng chuyển hướng thu hút FDI, ưu tiên dòng vốn chất lượng cao Đà Nẵng gỡ vướng mắc, khơi th",
+      "publisher": "VietnamPlus Kinh tế",
+      "source_url": "https://www.vietnamplus.vn/da-nang-dat-muc-tieu-tang-truong-115-12-trong-nam-2027-post1152583.vnp",
+      "published_at": "2026-12-05T11:55:14+00:00",
+      "first_seen_at": "2026-12-05T07:45:23.676671+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": false,
+      "suppression_reason": "geography_belongs_in_regional_radar"
+    },
+    {
+      "id": "80afc380649c27c7",
+      "event_signature": "69fafa94e853c58b",
+      "entity_id": "auto-an-giang-95ec7d95",
+      "entity_label": "An Giang",
+      "entity_type": "location",
+      "entity_origin": "auto_discovered",
+      "family": "project_execution",
+      "title": "An Giang đẩy nhanh tiến độ công trình trọng điểm phục vụ Hội nghị APEC 2027",
+      "summary": "21 công trình, dự án trọng điểm phục vụ APEC 2027 tại Phú Quốc trong đó 11 dự án đầu tư công và 10 dự án đầu tư kinh doanh, PPP với tổng mức đầu tư hơn 186.000 tỷ đồng đang được thi công nước rút. Tổng Bí thư, Chủ tịch nước làm việc với Ủy ban Quốc gia APEC 2027 và Ban Thường vụ Tỉnh ủy An Giang An Giang triển khai đồng bộ các hoạt động chuẩn bị cho APEC 202",
+      "publisher": "VietnamPlus Kinh tế",
+      "source_url": "https://www.vietnamplus.vn/an-giang-day-nhanh-tien-do-cong-trinh-trong-diem-phuc-vu-hoi-nghi-apec-2027-post1152580.vnp",
+      "published_at": "2026-12-05T11:43:06+00:00",
+      "first_seen_at": "2026-12-05T07:45:23.676671+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": false,
+      "suppression_reason": "geography_belongs_in_regional_radar"
+    },
+    {
+      "id": "f94ccc8baa72e09d",
+      "event_signature": "24bbe04e7afefa56",
+      "entity_id": "auto-vietcombank-23e586d9",
+      "entity_label": "Vietcombank",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
+      "family": "capital",
+      "title": "Vietcombank dự kiến huy động hơn 17.800 tỷ đồng từ phát hành riêng lẻ",
+      "summary": "Vietcombank dự kiến phát hành riêng lẻ 357,7 triệu cổ phiếu cho 6 nhà đầu tư, huy động khoảng 17.817 tỷ đồng để bổ sung vốn tín dụng giai đoạn 2027–2028. Vietcombank hạ lãi vay cuối năm, gần 25.000 khách hàng hưởng lợi Ngân hàng tăng lợi nhuận nhờ hoạt động kinh doanh cốt lõi Vietcombank dành 20.000 tỷ đồng giảm lãi suất cho vay bất động sản",
+      "publisher": "VietnamPlus Kinh tế",
+      "source_url": "https://www.vietnamplus.vn/vietcombank-du-kien-huy-dong-hon-17800-ty-dong-tu-phat-hanh-rieng-le-post1152571.vnp",
+      "published_at": "2026-12-05T11:40:17+00:00",
+      "first_seen_at": "2026-12-05T07:45:23.676671+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
+      "id": "b0f679985da66026",
+      "event_signature": "ec3de9fed7e23c92",
+      "entity_id": "auto-grdp-6a9809e0",
+      "entity_label": "GRDP",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
+      "family": "labor",
+      "title": "GRDP năm 2026 của thành phố Hà Nội ước tăng 10,26%",
+      "summary": "GRDP năm 2026 của Hà Nội ước tăng khoảng 10,26%; GRDP bình quân đầu người đạt 201 triệu đồng, vượt mục tiêu 198 triệu đồng; năng suất lao động tăng 8,69%, đạt 384 triệu đồng/lao động. Tuyên Quang đặt mục tiêu tăng trưởng GRDP đạt 10,5% trong năm 2027 Đà Nẵng tìm lời giải cho mục tiêu tăng trưởng GRDP trên 11,5% trong năm 2027 Ước tính tăng trưởng GRDP năm 20",
+      "publisher": "VietnamPlus Kinh tế",
+      "source_url": "https://www.vietnamplus.vn/grdp-nam-2026-cua-thanh-pho-ha-noi-uoc-tang-1026-post1152563.vnp",
+      "published_at": "2026-12-05T11:04:24+00:00",
+      "first_seen_at": "2026-12-05T07:45:23.676671+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
       "id": "d4f9a1cf895cf42b",
       "event_signature": "c5fbe53de43f5084",
       "entity_id": "auto-đà-nẵng-93ee49dd",
@@ -2906,9 +2978,9 @@
       "summary": "Với lượng khách du lịch dồi dào, đường bay thẳng tới các quốc gia Hồi giáo, Đà Nẵng tham vọng từng bước tiếp cận, tham gia thị trường có hệ sinh thái kinh tế Halal ước tính hàng ngàn tỉ USD.",
       "publisher": "Tuổi Trẻ Kinh doanh",
       "source_url": "https://tuoitre.vn/da-nang-muon-dua-kinh-te-halal-vao-ban-do-tang-truong-10026120420225245.htm",
-      "published_at": "2026-12-04T20:50:28.179675+00:00",
+      "published_at": "2026-12-05T07:45:23.676671+00:00",
       "first_seen_at": "2026-12-04T20:50:28.179675+00:00",
-      "last_seen_at": "2026-12-04T20:50:28.179675+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": false,
       "suppression_reason": "geography_belongs_in_regional_radar"
@@ -2925,10 +2997,48 @@
       "summary": "Ngày mai 5-12 là thời hạn để Tổng công ty Cảng hàng không Việt Nam - ACV, Vietnam Airlines và Vietjet báo cáo Bộ Xây dựng về những hạng mục có nguy cơ chậm tại sân bay Long Thành giai đoạn 1.",
       "publisher": "Tuổi Trẻ Kinh doanh",
       "source_url": "https://tuoitre.vn/nhung-han-moc-cho-acv-vietnam-airlines-vietjet-o-san-bay-long-thanh-100261204195216756.htm",
-      "published_at": "2026-12-04T20:50:28.179675+00:00",
+      "published_at": "2026-12-05T07:45:23.676671+00:00",
       "first_seen_at": "2026-12-04T20:50:28.179675+00:00",
-      "last_seen_at": "2026-12-04T20:50:28.179675+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
       "evidence_grade": "media_discovery"
+    },
+    {
+      "id": "9295dd237dd281b8",
+      "event_signature": "d1fd40b5d31ed953",
+      "entity_id": "auto-vietlott-894515e9",
+      "entity_label": "Vietlott",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
+      "family": "strategy",
+      "title": "Vietlott nhận Cờ thi đua của Chính phủ sau 10 năm kinh doanh",
+      "summary": "Nhân kỷ niệm 15 năm thành lập và 10 năm kinh doanh, Vietlott đón nhận Cờ thi đua của Chính phủ, đồng thời công bố kết quả hoạt động và các kế hoạch phát triển trong giai đoạn tới.",
+      "publisher": "Tuổi Trẻ Kinh doanh",
+      "source_url": "https://tuoitre.vn/vietlott-nhan-co-thi-dua-cua-chinh-phu-sau-10-nam-kinh-doanh-100261205121535209.htm",
+      "published_at": "2026-12-05T07:45:23.676671+00:00",
+      "first_seen_at": "2026-12-05T07:45:23.676671+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
+      "id": "0dc5788e84947e96",
+      "event_signature": "0f2e383aeda1816e",
+      "entity_id": "auto-shb-9a3f1ca9",
+      "entity_label": "SHB",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
+      "family": "project_execution",
+      "title": "SHB triển khai thanh toán qua Apple Pay cho chủ thẻ Mastercard",
+      "summary": "Chủ thẻ tín dụng, thẻ ghi nợ Mastercard của SHB có thể thanh toán qua Apple Pay trên các thiết bị Apple, đồng thời được hoàn 50.000 đồng cho giao dịch đầu tiên nếu đủ điều kiện.",
+      "publisher": "VnExpress Kinh doanh",
+      "source_url": "https://vnexpress.net/shb-trien-khai-thanh-toan-qua-apple-pay-cho-chu-the-mastercard-5152487.html",
+      "published_at": "2026-12-05T02:00:00+00:00",
+      "first_seen_at": "2026-12-05T07:45:23.676671+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
     },
     {
       "id": "7884904416a5d9f4",
@@ -2963,7 +3073,7 @@
       "source_url": "https://www.vietnamplus.vn/adb-va-evnnpt-hop-tac-hien-dai-hoa-he-thong-truyen-tai-dien-quoc-gia-post1152481.vnp",
       "published_at": "2026-12-04T19:16:47+00:00",
       "first_seen_at": "2026-12-04T20:50:28.179675+00:00",
-      "last_seen_at": "2026-12-04T20:50:28.179675+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -2982,7 +3092,7 @@
       "source_url": "https://www.vietnamplus.vn/malaysia-than-trong-trong-chinh-sach-thu-hut-dau-tu-post1152465.vnp",
       "published_at": "2026-12-04T18:03:15+00:00",
       "first_seen_at": "2026-12-04T20:50:28.179675+00:00",
-      "last_seen_at": "2026-12-04T20:50:28.179675+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": false,
       "suppression_reason": "geography_belongs_in_regional_radar"
@@ -3001,7 +3111,7 @@
       "source_url": "https://www.vietnamplus.vn/bac-ninh-dat-muc-tieu-tang-truong-den-11-trong-nam-2027-post1152433.vnp",
       "published_at": "2026-12-04T15:54:25+00:00",
       "first_seen_at": "2026-12-04T20:50:28.179675+00:00",
-      "last_seen_at": "2026-12-04T20:50:28.179675+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": false,
       "suppression_reason": "geography_belongs_in_regional_radar"
@@ -3020,7 +3130,7 @@
       "source_url": "https://www.vietnamplus.vn/quang-ninh-tren-da-tro-thanh-trung-tam-kinh-te-bien-manh-quoc-gia-post1152334.vnp",
       "published_at": "2026-12-04T15:40:47+00:00",
       "first_seen_at": "2026-12-04T20:50:28.179675+00:00",
-      "last_seen_at": "2026-12-04T20:50:28.179675+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": false,
       "suppression_reason": "geography_belongs_in_regional_radar"
@@ -3039,7 +3149,7 @@
       "source_url": "https://www.vietnamplus.vn/tuyen-quang-dat-muc-tieu-tang-truong-grdp-dat-105-trong-nam-2027-post1152406.vnp",
       "published_at": "2026-12-04T14:48:01+00:00",
       "first_seen_at": "2026-12-04T07:56:26.407618+00:00",
-      "last_seen_at": "2026-12-04T20:50:28.179675+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": false,
       "suppression_reason": "geography_belongs_in_regional_radar"
@@ -3058,7 +3168,7 @@
       "source_url": "https://www.vietnamplus.vn/lam-dong-thu-hut-hon-20000-ty-dong-dau-tu-vao-cac-khu-cong-nghiep-post1152400.vnp",
       "published_at": "2026-12-04T14:47:44+00:00",
       "first_seen_at": "2026-12-04T07:56:26.407618+00:00",
-      "last_seen_at": "2026-12-04T20:50:28.179675+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": false,
       "suppression_reason": "geography_belongs_in_regional_radar"
@@ -3077,7 +3187,7 @@
       "source_url": "https://www.vietnamplus.vn/pho-thu-tuong-ho-quoc-dung-tiep-pho-chu-tich-tap-doan-spacex-hoa-ky-post1152395.vnp",
       "published_at": "2026-12-04T13:59:28+00:00",
       "first_seen_at": "2026-12-04T07:56:26.407618+00:00",
-      "last_seen_at": "2026-12-04T20:50:28.179675+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3172,7 +3282,7 @@
       "source_url": "https://thanhnien.vn/bo-xay-dung-yeu-cau-ra-soat-thoi-diem-chinh-thuc-khai-thac-san-bay-long-thanh-185261204171225229.htm",
       "published_at": "2026-12-04T10:15:00+00:00",
       "first_seen_at": "2026-12-04T20:50:28.179675+00:00",
-      "last_seen_at": "2026-12-04T20:50:28.179675+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
       "evidence_grade": "media_discovery"
     },
     {
@@ -3189,7 +3299,7 @@
       "source_url": "https://thanhnien.vn/vietlott-dat-muc-tieu-doanh-thu-ti-usd-vao-nam-2030-185261204155958705.htm",
       "published_at": "2026-12-04T09:06:00+00:00",
       "first_seen_at": "2026-12-04T20:50:28.179675+00:00",
-      "last_seen_at": "2026-12-04T20:50:28.179675+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3208,7 +3318,7 @@
       "source_url": "https://thanhnien.vn/ong-lon-nao-bo-von-cho-21-du-an-apec-phu-quoc-185261204152732828.htm",
       "published_at": "2026-12-04T08:31:00+00:00",
       "first_seen_at": "2026-12-04T20:50:28.179675+00:00",
-      "last_seen_at": "2026-12-04T20:50:28.179675+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
       "evidence_grade": "media_discovery"
     },
     {
@@ -3316,7 +3426,7 @@
       "source_url": "https://vnexpress.net/vietlott-can-dat-doanh-thu-ty-usd-vao-2030-5152343.html",
       "published_at": "2026-12-04T07:27:16+00:00",
       "first_seen_at": "2026-12-04T20:50:28.179675+00:00",
-      "last_seen_at": "2026-12-04T20:50:28.179675+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3354,7 +3464,7 @@
       "source_url": "https://thanhnien.vn/tkv-len-ke-hoach-cung-ung-405-trieu-tan-than-cho-san-xuat-dien-nam-2027-185261204102204869.htm",
       "published_at": "2026-12-04T03:16:00+00:00",
       "first_seen_at": "2026-12-04T07:56:26.407618+00:00",
-      "last_seen_at": "2026-12-04T20:50:28.179675+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3430,7 +3540,7 @@
       "source_url": "https://thanhnien.vn/chuyen-gia-quoc-te-noi-gi-ve-nhung-sieu-cong-trinh-don-apec-2027-185261203194150995.htm",
       "published_at": "2026-12-03T12:45:00+00:00",
       "first_seen_at": "2026-12-04T07:56:26.407618+00:00",
-      "last_seen_at": "2026-12-04T20:50:28.179675+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
       "evidence_grade": "media_discovery"
     },
     {
@@ -3447,7 +3557,7 @@
       "source_url": "https://thanhnien.vn/vietnam-airlines-tien-phong-dua-binh-dang-gioi-vao-thuc-tien-doanh-nghiep-185261203172412781.htm",
       "published_at": "2026-12-03T12:00:00+00:00",
       "first_seen_at": "2026-12-04T07:56:26.407618+00:00",
-      "last_seen_at": "2026-12-04T20:50:28.179675+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3485,7 +3595,7 @@
       "source_url": "https://thanhnien.vn/quang-ninh-dan-dau-ca-nuoc-ve-tang-truong-kinh-te-thu-ngan-sach-vuot-100000-ti-185261203174929157.htm",
       "published_at": "2026-12-03T11:15:00+00:00",
       "first_seen_at": "2026-12-04T07:56:26.407618+00:00",
-      "last_seen_at": "2026-12-04T20:50:28.179675+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": false,
       "suppression_reason": "geography_belongs_in_regional_radar"
@@ -3542,7 +3652,7 @@
       "source_url": "https://vnexpress.net/techcombank-huy-dong-thanh-cong-khoan-vay-hop-von-1-45-ty-usd-5152011.html",
       "published_at": "2026-12-03T09:15:00+00:00",
       "first_seen_at": "2026-12-04T07:56:26.407618+00:00",
-      "last_seen_at": "2026-12-04T20:50:28.179675+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3859,7 +3969,7 @@
       "source_url": "https://vnexpress.net/pnj-con-8-300-ty-dong-hang-ton-kho-de-xu-ly-thu-doi-5151493.html",
       "published_at": "2026-12-02T08:19:35+00:00",
       "first_seen_at": "2026-12-03T07:17:59.557711+00:00",
-      "last_seen_at": "2026-12-04T20:50:28.179675+00:00",
+      "last_seen_at": "2026-12-05T07:45:23.676671+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -11917,114 +12027,6 @@
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": false,
       "suppression_reason": "geography_belongs_in_regional_radar"
-    },
-    {
-      "id": "d1923a887e590f0b",
-      "event_signature": "a9ed3a052b9a2dd1",
-      "entity_id": "auto-quảng-ninh-3ed973db",
-      "entity_label": "Quảng Ninh",
-      "entity_type": "location",
-      "entity_origin": "auto_discovered",
-      "family": "capital",
-      "title": "Quảng Ninh quyết liệt giải ngân vốn đầu tư công những tháng cuối năm",
-      "summary": "Thành phố Quảng Ninh đẩy nhanh giải ngân vốn đầu tư công, tháo gỡ vướng mắc thi công và mặt bằng, phấn đấu hoàn thành 100% chỉ tiêu trước ngày 15/12/2026. Quảng Ninh: Khơi thông nguồn lực, thúc đẩy tăng trưởng Quảng Ninh dự kiến chi 2.016 tỷ đồng xây mô hình “Trường học xã hội chủ nghĩa” Quảng Ninh đôn đốc loạt nhiệm vụ trọng tâm gắn với mục tiêu tăng trưởng",
-      "publisher": "VietnamPlus Kinh tế",
-      "source_url": "https://www.vietnamplus.vn/quang-ninh-quyet-liet-giai-ngan-von-dau-tu-cong-nhung-thang-cuoi-nam-post1147238.vnp",
-      "published_at": "2026-11-09T20:46:02+00:00",
-      "first_seen_at": "2026-11-09T22:21:17.706440+00:00",
-      "last_seen_at": "2026-11-10T19:44:07.932001+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": false,
-      "suppression_reason": "geography_belongs_in_regional_radar"
-    },
-    {
-      "id": "2350d8a0cb9d5899",
-      "event_signature": "da6179bd284dd926",
-      "entity_id": "auto-việt-nam-thụy-điển-0a093575",
-      "entity_label": "Việt Nam-Thụy Điển",
-      "entity_type": "auto_discovered_organization",
-      "entity_origin": "auto_discovered",
-      "family": "project_execution",
-      "title": "Việt Nam-Thụy Điển thúc đẩy hợp tác về hạ tầng viễn thông và an ninh mạng",
-      "summary": "Phó Thủ tướng đánh giá cao những kết quả hợp tác giữa Ericsson với các doanh nghiệp và cơ sở đào tạo của Việt Nam thời gian qua, nhất là trong triển khai mạng 5G. Thúc đẩy quan hệ Việt Nam-Thụy Điển phát triển sâu rộng, thực chất, hiệu quả hơn Thủ tướng: Việt Nam coi trọng quan hệ hữu nghị truyền thống với Thụy Điển 'Những cuộc gặp gỡ ở Việt Nam': Hành trình",
-      "publisher": "VietnamPlus Kinh tế",
-      "source_url": "https://www.vietnamplus.vn/viet-nam-thuy-dien-thuc-day-hop-tac-ve-ha-tang-vien-thong-va-an-ninh-mang-post1147224.vnp",
-      "published_at": "2026-11-09T19:32:18+00:00",
-      "first_seen_at": "2026-11-09T22:21:17.706440+00:00",
-      "last_seen_at": "2026-11-10T19:44:07.932001+00:00",
-      "evidence_grade": "media_discovery"
-    },
-    {
-      "id": "5f82d1fdda06f532",
-      "event_signature": "b459efe6c4280b80",
-      "entity_id": "auto-vifc-hcmc-76429340",
-      "entity_label": "VIFC-HCMC",
-      "entity_type": "auto_discovered_organization",
-      "entity_origin": "auto_discovered",
-      "family": "project_execution",
-      "title": "VIFC-HCMC và Nhật Bản nghiên cứu phát hành trái phiếu bằng đồng yen",
-      "summary": "Việc trao đổi diễn ra trong bối cảnh Thành phố Hồ Chí Minh đang từng bước hoàn thiện cơ sở pháp lý và các điều kiện cần thiết để phát triển hoạt động phát hành trái phiếu thông qua VIFC-HCMC. Đề xuất đưa tài chính hàng không trở thành trụ cột khác biệt của VIFC-HCMC Yêu cầu VIFC-HCMC triển khai các giao dịch đầu tiên ngay trong tháng 11 Việt Nam-Hàn Quốc thú",
-      "publisher": "VietnamPlus Kinh tế",
-      "source_url": "https://www.vietnamplus.vn/vifc-hcmc-va-nhat-ban-nghien-cuu-phat-hanh-trai-phieu-bang-dong-yen-post1147222.vnp",
-      "published_at": "2026-11-09T19:21:48+00:00",
-      "first_seen_at": "2026-11-09T22:21:17.706440+00:00",
-      "last_seen_at": "2026-11-10T19:44:07.932001+00:00",
-      "evidence_grade": "media_discovery"
-    },
-    {
-      "id": "c2f198a691b24ed4",
-      "event_signature": "58765ba736a6c941",
-      "entity_id": "auto-cần-thơ-4ffa3dff",
-      "entity_label": "Cần Thơ",
-      "entity_type": "location",
-      "entity_origin": "auto_discovered",
-      "family": "project_execution",
-      "title": "Cần Thơ phân bổ chi tiết hơn 1.900 tỷ đồng vốn đầu tư trung hạn cho 28 dự án",
-      "summary": "Hội đồng Nhân dân thành phố đã thống nhất giao chi tiết, điều chỉnh bổ sung Kế hoạch đầu tư công trung hạn giai đoạn 2026-2030 nguồn vốn ngân sách địa phương thành phố Cần Thơ. Bắc Ninh siết quản lý, nâng cao hiệu quả đầu tư và phát triển cụm công nghiệp Thành phố Hồ Chí Minh giải ngân vốn đầu tư công đạt trên 80% 10 tháng, giải ngân vốn đầu tư công của cả n",
-      "publisher": "VietnamPlus Kinh tế",
-      "source_url": "https://www.vietnamplus.vn/can-tho-phan-bo-chi-tiet-hon-1900-ty-dong-von-dau-tu-trung-han-cho-28-du-an-post1147210.vnp",
-      "published_at": "2026-11-09T18:41:52+00:00",
-      "first_seen_at": "2026-11-09T22:21:17.706440+00:00",
-      "last_seen_at": "2026-11-10T19:44:07.932001+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": false,
-      "suppression_reason": "geography_belongs_in_regional_radar"
-    },
-    {
-      "id": "2a7878583adb2a01",
-      "event_signature": "5246ab8760b07cee",
-      "entity_id": "auto-vnpt-c13ec639",
-      "entity_label": "VNPT",
-      "entity_type": "auto_discovered_organization",
-      "entity_origin": "auto_discovered",
-      "family": "project_execution",
-      "title": "VNPT đưa hạ tầng viễn thông Việt Nam vào \"cuộc chơi\" dịch vụ mạng quốc tế",
-      "summary": "VNPT và Symphony (Thái Lan) ký kết hợp tác cung cấp dịch vụ truyền dẫn quốc tế, đánh dấu bước tiến trong chiến lược thương mại hóa năng lực mạng, mở rộng thị trường và thúc đẩy tăng trưởng quốc tế của VNPT. Từ AI đến thiết bị UAV: Công nghệ VNPT hiện diện trong nhiều lĩnh vực VNPT và Qualcomm mở rộng hợp tác, tham vọng đưa AI Việt vươn ra toàn cầu VNPT-VRG v",
-      "publisher": "VietnamPlus Kinh tế",
-      "source_url": "https://www.vietnamplus.vn/vnpt-dua-ha-tang-vien-thong-viet-nam-vao-cuoc-choi-dich-vu-mang-quoc-te-post1147204.vnp",
-      "published_at": "2026-11-09T17:55:21+00:00",
-      "first_seen_at": "2026-11-09T22:21:17.706440+00:00",
-      "last_seen_at": "2026-11-10T07:18:05.102673+00:00",
-      "evidence_grade": "media_discovery"
-    },
-    {
-      "id": "9459112f2f46923f",
-      "event_signature": "e6788eb38942aac6",
-      "entity_id": "auto-tổng-bí-012dc539",
-      "entity_label": "Tổng Bí",
-      "entity_type": "organization_candidate",
-      "entity_origin": "auto_discovered",
-      "family": "policy",
-      "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp lãnh đạo các tập đoàn, doanh nghiệp Nhật Bản",
-      "summary": "Trong khuôn khổ chuyến thăm chính thức Nhật Bản, ngày 9/11, tại thủ đô Tokyo, Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp lãnh đạo các tập đoàn, doanh nghiệp Nhật Bản. Tổng Bí thư, Chủ tịch nước Tô Lâm tọa đàm với lãnh đạo một số tập đoàn lớn của Nhật Bản Tổng Bí thư, Chủ tịch nước Tô Lâm phát biểu chính sách tại Quốc hội Nhật Bản Tổng Bí thư, Chủ tịch nước Tô Lâ",
-      "publisher": "VietnamPlus Kinh tế",
-      "source_url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-tap-doan-doanh-nghiep-nhat-ban-post1147199.vnp",
-      "published_at": "2026-11-09T17:38:13+00:00",
-      "first_seen_at": "2026-11-09T22:21:17.706440+00:00",
-      "last_seen_at": "2026-11-10T07:18:05.102673+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
     }
   ],
   "warnings": [
@@ -12034,7 +12036,7 @@
     "Không suy ra cơ hội đầu tư/kinh doanh chỉ vì một entity xuất hiện nhiều trên báo."
   ],
   "trust_semantics": {
-    "prepared_at": "2026-12-04T20:50:42.374482+00:00",
+    "prepared_at": "2026-12-05T07:45:35.276425+00:00",
     "auto_entities_typed": 100,
     "auto_entities_suppressed_from_entity_convergence": 28,
     "rule": "locations_and_public_bodies_remain_discovery_context_but_cannot_pose_as_open_world_companies"
