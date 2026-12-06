@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T07:30:07.864678+00:00",
+    "generated_at": "2026-12-06T20:29:46.638000+00:00",
     "status": "active",
-    "history_days": 98,
+    "history_days": 99,
     "required_history_days": 14,
     "recent_window_days": 7,
     "baseline_window_days": 21,
@@ -11,10 +11,10 @@
   "category_changes": [
     {
       "category": "labor",
-      "recent_7d": 8,
+      "recent_7d": 9,
       "baseline_21d": 20,
       "baseline_expected_7d": 6.7,
-      "delta_pct": 20,
+      "delta_pct": 35,
       "trend": "stable",
       "confidence": 100,
       "source_diversity_7d": 3,
@@ -22,10 +22,10 @@
     },
     {
       "category": "sme",
-      "recent_7d": 15,
+      "recent_7d": 17,
       "baseline_21d": 48,
       "baseline_expected_7d": 16.0,
-      "delta_pct": -6,
+      "delta_pct": 6,
       "trend": "stable",
       "confidence": 93,
       "source_diversity_7d": 2,
@@ -40,6 +40,17 @@
       "trend": "stable",
       "confidence": 90,
       "source_diversity_7d": 3,
+      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
+    },
+    {
+      "category": "infrastructure",
+      "recent_7d": 2,
+      "baseline_21d": 7,
+      "baseline_expected_7d": 2.3,
+      "delta_pct": -14,
+      "trend": "stable",
+      "confidence": 71,
+      "source_diversity_7d": 2,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
@@ -59,17 +70,6 @@
       "baseline_21d": 8,
       "baseline_expected_7d": 2.7,
       "delta_pct": -62,
-      "trend": "stable",
-      "confidence": 55,
-      "source_diversity_7d": 1,
-      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
-    },
-    {
-      "category": "infrastructure",
-      "recent_7d": 1,
-      "baseline_21d": 7,
-      "baseline_expected_7d": 2.3,
-      "delta_pct": -57,
       "trend": "stable",
       "confidence": 55,
       "source_diversity_7d": 1,
@@ -155,10 +155,48 @@
   ],
   "top_new_events": [
     {
-      "id": "a2bc47adfc2aeaf2",
+      "id": "2366463460711411",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Nghị định số 435/2026/NĐ-CP sửa đổi, bổ sung quy định thu phí sử dụng đường bộ cao tốc",
+      "url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-435-2026-nd-cp-sua-doi-bo-sung-quy-dinh-thu-phi-su-dung-duong-bo-cao-toc-119261206185838539.htm",
+      "categories": [
+        "infrastructure"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2026
+      ],
+      "first_seen_at": "2026-12-06T20:29:46.638000+00:00"
+    },
+    {
+      "id": "1a65944a09f8e17c",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Thủ tục tạm hoãn gọi nhập ngũ đối với con bệnh binh suy giảm khả năng lao động 61%",
+      "url": "https://xaydungchinhsach.chinhphu.vn/thu-tuc-tam-hoan-goi-nhap-ngu-doi-voi-con-benh-binh-suy-giam-kha-nang-lao-dong-61-119261206180210068.htm",
+      "categories": [
+        "labor"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "market_data",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-06T20:29:46.638000+00:00"
+    },
+    {
+      "id": "87fe15b3aa5db107",
       "source_id": "business-registry",
       "publisher": "Cổng ĐKKD Quốc gia",
-      "title": "Thống kê ngày 6/12/2026 về Đăng ký doanh nghiệp",
+      "title": "Thống kê ngày 7/12/2026 về Đăng ký doanh nghiệp",
       "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
       "categories": [
         "sme"
@@ -172,15 +210,13 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-12-05T20:28:23.761239+00:00",
-      "collected_at": "2026-12-05T20:28:23.761239+00:00",
-      "last_seen_at": null
+      "first_seen_at": "2026-12-06T20:29:46.638000+00:00"
     },
     {
-      "id": "aa0227dafadd62b8",
+      "id": "9f90556b8be6e840",
       "source_id": "business-registry",
       "publisher": "Cổng ĐKKD Quốc gia",
-      "title": "Top 4 ngành nghề kinh doanh ngày 6/12 về Đăng ký doanh nghiệp",
+      "title": "Top 4 ngành nghề kinh doanh ngày 7/12 về Đăng ký doanh nghiệp",
       "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
       "categories": [
         "sme"
@@ -192,15 +228,13 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-05T20:28:23.761239+00:00",
-      "collected_at": "2026-12-05T20:28:23.761239+00:00",
-      "last_seen_at": null
+      "first_seen_at": "2026-12-06T20:29:46.638000+00:00"
     }
   ],
   "event_types_7d": {
-    "business_formation": 15,
-    "policy_regulation": 11,
-    "market_data": 4,
+    "business_formation": 17,
+    "policy_regulation": 12,
+    "market_data": 5,
     "hiring": 4,
     "infrastructure_delivery": 1
   },
@@ -208,9 +242,9 @@
     "Hải Phòng": 1
   },
   "coverage": {
-    "historical_events": 1490,
-    "candidate_events": 611,
-    "reference_events": 874,
+    "historical_events": 1499,
+    "candidate_events": 615,
+    "reference_events": 879,
     "unique_candidate_sources": 7,
     "source_errors_last_run": 1
   },
