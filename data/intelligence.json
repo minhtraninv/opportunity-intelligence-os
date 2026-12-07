@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T20:29:46.638000+00:00",
+    "generated_at": "2026-12-07T08:07:24.110896+00:00",
     "status": "active",
     "history_days": 99,
     "required_history_days": 14,
@@ -11,21 +11,21 @@
   "category_changes": [
     {
       "category": "labor",
-      "recent_7d": 9,
+      "recent_7d": 10,
       "baseline_21d": 20,
       "baseline_expected_7d": 6.7,
-      "delta_pct": 35,
-      "trend": "stable",
+      "delta_pct": 50,
+      "trend": "accelerating",
       "confidence": 100,
       "source_diversity_7d": 3,
-      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
+      "explanation": "7 ngày gần nhất có 10 candidate events từ 3 nguồn; baseline quy đổi 7 ngày là 6.7."
     },
     {
       "category": "sme",
-      "recent_7d": 17,
+      "recent_7d": 15,
       "baseline_21d": 48,
       "baseline_expected_7d": 16.0,
-      "delta_pct": 6,
+      "delta_pct": -6,
       "trend": "stable",
       "confidence": 93,
       "source_diversity_7d": 2,
@@ -55,10 +55,10 @@
     },
     {
       "category": "construction",
-      "recent_7d": 3,
+      "recent_7d": 4,
       "baseline_21d": 13,
       "baseline_expected_7d": 4.3,
-      "delta_pct": -31,
+      "delta_pct": -8,
       "trend": "stable",
       "confidence": 55,
       "source_diversity_7d": 1,
@@ -77,6 +77,17 @@
     },
     {
       "category": "monetary",
+      "recent_7d": 2,
+      "baseline_21d": 5,
+      "baseline_expected_7d": 1.7,
+      "delta_pct": null,
+      "trend": "insufficient_sample",
+      "confidence": 67,
+      "source_diversity_7d": 2,
+      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
+    },
+    {
+      "category": "fdi_industrial",
       "recent_7d": 2,
       "baseline_21d": 5,
       "baseline_expected_7d": 1.7,
@@ -120,17 +131,6 @@
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
-      "category": "fdi_industrial",
-      "recent_7d": 0,
-      "baseline_21d": 5,
-      "baseline_expected_7d": 1.7,
-      "delta_pct": null,
-      "trend": "insufficient_sample",
-      "confidence": 50,
-      "source_diversity_7d": 0,
-      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
-    },
-    {
       "category": "capital_market",
       "recent_7d": 0,
       "baseline_21d": 2,
@@ -155,6 +155,80 @@
   ],
   "top_new_events": [
     {
+      "id": "bbd2df822c22535c",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Công nghiệp văn hóa: Tốc độ tăng trưởng ước đạt 9,35%, tiệm cận mục tiêu 10%",
+      "url": "https://baochinhphu.vn/cong-nghiep-van-hoa-toc-do-tang-truong-uoc-dat-935-tiem-can-muc-tieu-10-102261207090820759.htm",
+      "categories": [
+        "fdi_industrial"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "market_data",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-07T08:07:24.110896+00:00"
+    },
+    {
+      "id": "1f396eafb7dc3630",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Xây dựng pháp luật: 'Chuyển dịch' tư duy – nâng cao năng lực thực thi",
+      "url": "https://baochinhphu.vn/xay-dung-phap-luat-chuyen-dich-tu-duy-nang-cao-nang-luc-thuc-thi-10226120711475086.htm",
+      "categories": [
+        "construction"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-07T08:07:24.110896+00:00"
+    },
+    {
+      "id": "d55874a9626d029c",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Tiếp tục tinh gọn tổ chức bộ máy, sắp xếp đơn vị sự nghiệp; cơ cấu lại nhân sự theo vị trí việc làm...",
+      "url": "https://xaydungchinhsach.chinhphu.vn/tiep-tuc-tinh-gon-to-chuc-bo-may-sap-xep-don-vi-su-nghiep-co-cau-lai-nhan-su-theo-vi-tri-viec-lam-119261207085537805.htm",
+      "categories": [
+        "labor"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "hiring",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-07T08:07:24.110896+00:00"
+    },
+    {
+      "id": "a61821f51a94fdda",
+      "source_id": "evn-system",
+      "publisher": "EVN - Vận hành hệ thống điện",
+      "title": "Phê duyệt khung giá phát điện năm 2026 đối với loại hình nhà máy nhiệt điện than",
+      "url": "https://www.evn.com.vn/d/vi-VN/news/Phe-duyet-khung-gia-phat-dien-nam-2026-doi-voi-loai-hinh-nha-may-nhiet-dien-than-60-2025-510568",
+      "categories": [
+        "fdi_industrial"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2026
+      ],
+      "first_seen_at": "2026-12-07T08:07:24.110896+00:00"
+    },
+    {
       "id": "2366463460711411",
       "source_id": "gov-policy",
       "publisher": "Chính sách pháp luật - Chính phủ",
@@ -172,7 +246,9 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-12-06T20:29:46.638000+00:00"
+      "first_seen_at": "2026-12-06T20:29:46.638000+00:00",
+      "collected_at": "2026-12-06T20:29:46.638000+00:00",
+      "last_seen_at": null
     },
     {
       "id": "1a65944a09f8e17c",
@@ -190,7 +266,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-06T20:29:46.638000+00:00"
+      "first_seen_at": "2026-12-06T20:29:46.638000+00:00",
+      "collected_at": "2026-12-06T20:29:46.638000+00:00",
+      "last_seen_at": null
     },
     {
       "id": "87fe15b3aa5db107",
@@ -210,7 +288,9 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-12-06T20:29:46.638000+00:00"
+      "first_seen_at": "2026-12-06T20:29:46.638000+00:00",
+      "collected_at": "2026-12-06T20:29:46.638000+00:00",
+      "last_seen_at": null
     },
     {
       "id": "9f90556b8be6e840",
@@ -228,23 +308,25 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-06T20:29:46.638000+00:00"
+      "first_seen_at": "2026-12-06T20:29:46.638000+00:00",
+      "collected_at": "2026-12-06T20:29:46.638000+00:00",
+      "last_seen_at": null
     }
   ],
   "event_types_7d": {
-    "business_formation": 17,
-    "policy_regulation": 12,
-    "market_data": 5,
-    "hiring": 4,
+    "business_formation": 15,
+    "policy_regulation": 14,
+    "market_data": 6,
+    "hiring": 5,
     "infrastructure_delivery": 1
   },
   "geographies_7d": {
     "Hải Phòng": 1
   },
   "coverage": {
-    "historical_events": 1499,
-    "candidate_events": 615,
-    "reference_events": 879,
+    "historical_events": 1506,
+    "candidate_events": 619,
+    "reference_events": 882,
     "unique_candidate_sources": 7,
     "source_errors_last_run": 1
   },
