@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T01:58:54.921128+00:00",
+    "generated_at": "2026-12-08T18:23:03.970155+00:00",
     "status": "active",
-    "history_days": 100,
+    "history_days": 101,
     "required_history_days": 14,
     "recent_window_days": 7,
     "baseline_window_days": 21,
@@ -11,23 +11,34 @@
   "category_changes": [
     {
       "category": "labor",
-      "recent_7d": 10,
-      "baseline_21d": 21,
-      "baseline_expected_7d": 7.0,
-      "delta_pct": 43,
+      "recent_7d": 9,
+      "baseline_21d": 23,
+      "baseline_expected_7d": 7.7,
+      "delta_pct": 17,
       "trend": "stable",
       "confidence": 100,
       "source_diversity_7d": 3,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
-      "category": "energy",
-      "recent_7d": 3,
-      "baseline_21d": 13,
-      "baseline_expected_7d": 4.3,
-      "delta_pct": -31,
+      "category": "sme",
+      "recent_7d": 17,
+      "baseline_21d": 49,
+      "baseline_expected_7d": 16.3,
+      "delta_pct": 4,
       "trend": "stable",
-      "confidence": 85,
+      "confidence": 93,
+      "source_diversity_7d": 2,
+      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
+    },
+    {
+      "category": "construction",
+      "recent_7d": 3,
+      "baseline_21d": 14,
+      "baseline_expected_7d": 4.7,
+      "delta_pct": -36,
+      "trend": "stable",
+      "confidence": 87,
       "source_diversity_7d": 2,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
@@ -43,22 +54,11 @@
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
-      "category": "sme",
-      "recent_7d": 16,
-      "baseline_21d": 47,
-      "baseline_expected_7d": 15.7,
-      "delta_pct": 2,
-      "trend": "stable",
-      "confidence": 55,
-      "source_diversity_7d": 1,
-      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
-    },
-    {
-      "category": "construction",
-      "recent_7d": 3,
-      "baseline_21d": 14,
-      "baseline_expected_7d": 4.7,
-      "delta_pct": -36,
+      "category": "energy",
+      "recent_7d": 2,
+      "baseline_21d": 9,
+      "baseline_expected_7d": 3.0,
+      "delta_pct": -33,
       "trend": "stable",
       "confidence": 55,
       "source_diversity_7d": 1,
@@ -67,9 +67,9 @@
     {
       "category": "policy",
       "recent_7d": 1,
-      "baseline_21d": 8,
-      "baseline_expected_7d": 2.7,
-      "delta_pct": -62,
+      "baseline_21d": 7,
+      "baseline_expected_7d": 2.3,
+      "delta_pct": -57,
       "trend": "stable",
       "confidence": 55,
       "source_diversity_7d": 1,
@@ -77,31 +77,31 @@
     },
     {
       "category": "monetary",
-      "recent_7d": 2,
+      "recent_7d": 3,
       "baseline_21d": 5,
       "baseline_expected_7d": 1.7,
       "delta_pct": null,
       "trend": "insufficient_sample",
-      "confidence": 67,
+      "confidence": 69,
       "source_diversity_7d": 2,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
       "category": "fdi_industrial",
-      "recent_7d": 2,
-      "baseline_21d": 5,
-      "baseline_expected_7d": 1.7,
+      "recent_7d": 3,
+      "baseline_21d": 2,
+      "baseline_expected_7d": 0.7,
       "delta_pct": null,
       "trend": "insufficient_sample",
-      "confidence": 67,
+      "confidence": 63,
       "source_diversity_7d": 2,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
       "category": "logistics",
-      "recent_7d": 2,
-      "baseline_21d": 3,
-      "baseline_expected_7d": 1.0,
+      "recent_7d": 1,
+      "baseline_21d": 4,
+      "baseline_expected_7d": 1.3,
       "delta_pct": null,
       "trend": "insufficient_sample",
       "confidence": 55,
@@ -110,9 +110,9 @@
     },
     {
       "category": "trade_flow",
-      "recent_7d": 2,
-      "baseline_21d": 3,
-      "baseline_expected_7d": 1.0,
+      "recent_7d": 1,
+      "baseline_21d": 4,
+      "baseline_expected_7d": 1.3,
       "delta_pct": null,
       "trend": "insufficient_sample",
       "confidence": 55,
@@ -155,6 +155,122 @@
   ],
   "top_new_events": [
     {
+      "id": "47f1958b23a53bb1",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Kết luận của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Hội nghị toàn quốc về hoàn thiện hệ thống vị trí việc làm, quản lý biên chế",
+      "url": "https://baochinhphu.vn/ket-luan-cua-tong-bi-thu-chu-tich-nuoc-to-lam-tai-hoi-nghi-toan-quoc-ve-hoan-thien-he-thong-vi-tri-viec-lam-quan-ly-bien-che-102261208114859579.htm",
+      "categories": [
+        "labor"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "hiring",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-08T18:23:03.970155+00:00"
+    },
+    {
+      "id": "6079e40f790b5bed",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Gia Lai công bố 10 chính sách đột phá thu hút đầu tư, hướng tới trung tâm sản xuất, thương mại có sức cạnh tranh",
+      "url": "https://baochinhphu.vn/gia-lai-cong-bo-10-chinh-sach-dot-pha-thu-hut-dau-tu-huong-toi-trung-tam-san-xuat-thuong-mai-co-suc-canh-tranh-10226120817553581.htm",
+      "categories": [
+        "fdi_industrial"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [
+        "Gia Lai"
+      ],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-08T18:23:03.970155+00:00"
+    },
+    {
+      "id": "c3d501424f6cdc7c",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Kết luận của đồng chí Tổng Bí thư, Chủ tịch nước tại Hội nghị trực tuyến toàn quốc về hoàn thiện hệ thống vị trí việc làm trong hệ thống chính trị gắn với xây dựng đội ngũ cán bộ và quản lý biên chế",
+      "url": "https://xaydungchinhsach.chinhphu.vn/ket-luan-cua-dong-chi-tong-bi-thu-chu-tich-nuoc-tai-hoi-nghi-truc-tuyen-toan-quoc-ve-hoan-thien-he-thong-vi-tri-viec-lam-trong-he-thong-chinh-tri-gan-voi-xay-dung-doi-ngu-can-bo-va-quan-ly-bien-che-119261208115508042.htm",
+      "categories": [
+        "construction",
+        "labor"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "hiring",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-08T18:23:03.970155+00:00"
+    },
+    {
+      "id": "2f693ee5a1889b3c",
+      "source_id": "business-registry",
+      "publisher": "Cổng ĐKKD Quốc gia",
+      "title": "Thống kê ngày 9/12/2026 về Đăng ký doanh nghiệp",
+      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
+      "categories": [
+        "sme"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "business_formation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2026
+      ],
+      "first_seen_at": "2026-12-08T18:23:03.970155+00:00"
+    },
+    {
+      "id": "094119bdcd005493",
+      "source_id": "business-registry",
+      "publisher": "Cổng ĐKKD Quốc gia",
+      "title": "Top 4 ngành nghề kinh doanh ngày 9/12 về Đăng ký doanh nghiệp",
+      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
+      "categories": [
+        "sme"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "business_formation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-08T18:23:03.970155+00:00"
+    },
+    {
+      "id": "64f790038b268aa9",
+      "source_id": "sbv",
+      "publisher": "Ngân hàng Nhà nước Việt Nam",
+      "title": "NHNN lấy ý kiến dự thảo Thông tư quy định khóa sổ kế toán và lập báo cáo quyết toán năm của Ngân hàng Nhà nước Việt Nam (08/12/2026)",
+      "url": "https://sbv.gov.vn/w/nhnn-l%E1%BA%A5y-%C3%BD-ki%E1%BA%BFn-d%E1%BB%B1-th%E1%BA%A3o-th%C3%B4ng-t%C6%B0-quy-%C4%91%E1%BB%8Bnh-kh%C3%B3a-s%E1%BB%95-k%E1%BA%BF-to%C3%A1n-v%C3%A0-l%E1%BA%ADp-b%C3%A1o-c%C3%A1o-quy%E1%BA%BFt-to%C3%A1n-n%C4%83m-c%E1%BB%A7a-ng%C3%A2n-h%C3%A0ng-nh%C3%A0",
+      "categories": [
+        "monetary",
+        "sme"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2026
+      ],
+      "first_seen_at": "2026-12-08T18:23:03.970155+00:00"
+    },
+    {
       "id": "a58bbdb70d097f9a",
       "source_id": "gov-policy",
       "publisher": "Chính sách pháp luật - Chính phủ",
@@ -172,7 +288,9 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-12-08T01:58:54.921128+00:00"
+      "first_seen_at": "2026-12-08T01:58:54.921128+00:00",
+      "collected_at": "2026-12-08T01:58:54.921128+00:00",
+      "last_seen_at": null
     },
     {
       "id": "ea6eff4ddd91e86d",
@@ -192,7 +310,9 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-12-08T01:58:54.921128+00:00"
+      "first_seen_at": "2026-12-08T01:58:54.921128+00:00",
+      "collected_at": "2026-12-08T01:58:54.921128+00:00",
+      "last_seen_at": null
     },
     {
       "id": "fc63e984be168158",
@@ -210,7 +330,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-08T01:58:54.921128+00:00"
+      "first_seen_at": "2026-12-08T01:58:54.921128+00:00",
+      "collected_at": "2026-12-08T01:58:54.921128+00:00",
+      "last_seen_at": null
     },
     {
       "id": "8d1a2c89bd60ff46",
@@ -228,105 +350,26 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-08T01:58:54.921128+00:00"
-    },
-    {
-      "id": "bbd2df822c22535c",
-      "source_id": "gov",
-      "publisher": "Báo Chính phủ",
-      "title": "Công nghiệp văn hóa: Tốc độ tăng trưởng ước đạt 9,35%, tiệm cận mục tiêu 10%",
-      "url": "https://baochinhphu.vn/cong-nghiep-van-hoa-toc-do-tang-truong-uoc-dat-935-tiem-can-muc-tieu-10-102261207090820759.htm",
-      "categories": [
-        "fdi_industrial"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "market_data",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-07T08:07:24.110896+00:00",
-      "collected_at": "2026-12-07T08:07:24.110896+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "1f396eafb7dc3630",
-      "source_id": "gov",
-      "publisher": "Báo Chính phủ",
-      "title": "Xây dựng pháp luật: 'Chuyển dịch' tư duy – nâng cao năng lực thực thi",
-      "url": "https://baochinhphu.vn/xay-dung-phap-luat-chuyen-dich-tu-duy-nang-cao-nang-luc-thuc-thi-10226120711475086.htm",
-      "categories": [
-        "construction"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "policy_regulation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-07T08:07:24.110896+00:00",
-      "collected_at": "2026-12-07T08:07:24.110896+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "d55874a9626d029c",
-      "source_id": "gov-policy",
-      "publisher": "Chính sách pháp luật - Chính phủ",
-      "title": "Tiếp tục tinh gọn tổ chức bộ máy, sắp xếp đơn vị sự nghiệp; cơ cấu lại nhân sự theo vị trí việc làm...",
-      "url": "https://xaydungchinhsach.chinhphu.vn/tiep-tuc-tinh-gon-to-chuc-bo-may-sap-xep-don-vi-su-nghiep-co-cau-lai-nhan-su-theo-vi-tri-viec-lam-119261207085537805.htm",
-      "categories": [
-        "labor"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "hiring",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-07T08:07:24.110896+00:00",
-      "collected_at": "2026-12-07T08:07:24.110896+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "a61821f51a94fdda",
-      "source_id": "evn-system",
-      "publisher": "EVN - Vận hành hệ thống điện",
-      "title": "Phê duyệt khung giá phát điện năm 2026 đối với loại hình nhà máy nhiệt điện than",
-      "url": "https://www.evn.com.vn/d/vi-VN/news/Phe-duyet-khung-gia-phat-dien-nam-2026-doi-voi-loai-hinh-nha-may-nhiet-dien-than-60-2025-510568",
-      "categories": [
-        "fdi_industrial"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "policy_regulation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [
-        2026
-      ],
-      "first_seen_at": "2026-12-07T08:07:24.110896+00:00",
-      "collected_at": "2026-12-07T08:07:24.110896+00:00",
+      "first_seen_at": "2026-12-08T01:58:54.921128+00:00",
+      "collected_at": "2026-12-08T01:58:54.921128+00:00",
       "last_seen_at": null
     }
   ],
   "event_types_7d": {
     "business_formation": 16,
-    "policy_regulation": 12,
-    "market_data": 7,
-    "hiring": 5,
+    "policy_regulation": 11,
+    "hiring": 6,
+    "market_data": 5,
     "infrastructure_delivery": 1
   },
   "geographies_7d": {
+    "Gia Lai": 1,
     "Hải Phòng": 1
   },
   "coverage": {
-    "historical_events": 1521,
-    "candidate_events": 623,
-    "reference_events": 893,
+    "historical_events": 1534,
+    "candidate_events": 629,
+    "reference_events": 900,
     "unique_candidate_sources": 7,
     "source_errors_last_run": 1
   },

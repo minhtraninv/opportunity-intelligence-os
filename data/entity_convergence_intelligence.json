@@ -1,179 +1,170 @@
 {
   "meta": {
     "version": "2.7.0",
-    "generated_at": "2026-12-08T02:00:19.764957+00:00",
+    "generated_at": "2026-12-08T18:24:42.387295+00:00",
     "mode": "open_world_cross_domain_entity_convergence",
     "principle": "unknown_entities_may_enter_but_importance_requires_independent_evidence",
     "trust_patch": "3.0.1",
-    "trust_hardened_at": "2026-12-08T02:00:20.273059+00:00"
+    "trust_hardened_at": "2026-12-08T18:24:43.033390+00:00"
   },
   "thesis": "Entity Convergence không còn bị giới hạn bởi danh sách biết trước: candidate mới có thể tự xuất hiện từ dòng tin. Media giúp giảm blind spot; high convergence vẫn cần primary evidence. Mục tiêu là 'đừng bỏ qua', không phải 'hãy mua/làm'.",
   "coverage": {
     "registry_entities": 11,
     "auto_discovered_entities": 100,
     "candidate_entities_total": 111,
-    "observed_entities": 60,
-    "observed_auto_entities": 49,
+    "observed_entities": 64,
+    "observed_auto_entities": 53,
     "high_convergence": 0,
     "converging": 0,
     "discovery_convergence": 26,
-    "watch": 23,
+    "watch": 26,
     "window_days": 120,
     "public_verified_entities": 0,
-    "discovery_candidates": 20,
+    "discovery_candidates": 19,
     "verified_watchlist": 0,
-    "suppressed_non_organizations": 10
+    "suppressed_non_organizations": 11
   },
   "entities": [],
   "reading_rule": "Public Entity Convergence contains only rows with true primary evidence and cross-family confirmation. Media/headline-only candidates remain available separately for discovery and cannot pose as verified convergence.",
   "discovery_candidates": [
     {
-      "entity_id": "auto-tổng-bí-012dc539",
-      "label": "Tổng Bí",
+      "entity_id": "auto-vietinbank-52208e14",
+      "label": "VietinBank",
       "entity_type": "organization_candidate",
       "entity_origin": "auto_discovered",
       "status": "discovery_convergence",
       "convergence_score": 21,
-      "why_now": "Tổng Bí đang xuất hiện đồng thời trong 5 họ bằng chứng độc lập và đã có bằng chứng primary. Đây là điểm hội tụ cần điều tra sâu, không phải khuyến nghị hành động.",
+      "why_now": "VietinBank đang xuất hiện trong nhiều loại câu chuyện kinh tế từ media discovery. Đây là tín hiệu 'đừng bỏ qua', nhưng chưa được nâng cấp cho tới khi có nguồn primary/official xác nhận.",
       "evidence_families": [
-        "labor",
+        "capital",
+        "operating",
         "policy",
-        "project_execution",
-        "strategy"
+        "project_execution"
       ],
       "independent_publishers": [
-        "Báo Chính phủ",
-        "Chính sách pháp luật - Chính phủ",
         "Thanh Niên Kinh tế",
+        "Tuổi Trẻ Kinh doanh",
         "VietnamPlus Kinh tế",
         "VnExpress Kinh doanh"
       ],
-      "event_count": 12,
+      "event_count": 8,
       "primary_evidence_count": 0,
-      "media_evidence_count": 7,
-      "newest_evidence_age_days": 5,
+      "media_evidence_count": 8,
+      "newest_evidence_age_days": 0,
       "anomaly_flags": [
         "policy_execution_alignment",
-        "strategy_execution_alignment",
-        "persistent_multi_period_attention"
+        "capital_execution_alignment",
+        "media_only_needs_primary_verification"
       ],
-      "theme_context": [
-        {
-          "theme_id": "public_infrastructure",
-          "label": "public_infrastructure",
-          "score": null,
-          "status": null
-        }
-      ],
+      "theme_context": [],
       "regional_context": [],
       "evidence": [
         {
-          "id": "9b869625eee1809d",
-          "family": "labor",
-          "title": "Phát biểu của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Hội nghị toàn quốc về hoàn thiện hệ thống vị trí việc làm",
-          "publisher": "Báo Chính phủ",
-          "source_url": "https://baochinhphu.vn/phat-bieu-cua-tong-bi-thu-chu-tich-nuoc-to-lam-tai-hoi-nghi-toan-quoc-ve-hoan-thien-he-thong-vi-tri-viec-lam-102261201123835296.htm",
-          "observed_at": "2026-12-02T02:25:39.108255+00:00",
-          "categories": [
-            "labor"
-          ],
-          "geography": [],
-          "quality": "candidate",
-          "origin": "official_headline_discovery",
-          "evidence_grade": "official_headline_discovery"
-        },
-        {
-          "id": "35a26e6a70481d67",
-          "event_signature": "83ac1be1ef025720",
-          "family": "project_execution",
-          "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm làm việc với Ban Thường vụ Tỉnh ủy An Giang",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-lam-viec-voi-ban-thuong-vu-tinh-uy-an-giang-post1151465.vnp",
-          "observed_at": "2026-11-30T17:04:43+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "b741e606926c8a3d",
-          "event_signature": "5f88e974b36d2350",
-          "family": "project_execution",
-          "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: An Giang phải coi quy hoạch là nhiệm vụ quan trọng hàng đầu",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-an-giang-phai-coi-quy-hoach-la-nhiem-vu-quan-trong-hang-dau-post1151463.vnp",
-          "observed_at": "2026-11-30T16:57:14+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "ca58f9b8b553966c",
-          "event_signature": "ab027e2be0d5b5f4",
-          "family": "project_execution",
-          "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Xây dựng Phú Quốc thành trung tâm y tế phát triển nhất thế giới",
-          "publisher": "Thanh Niên Kinh tế",
-          "source_url": "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-to-lam-xay-dung-phu-quoc-thanh-trung-tam-y-te-phat-trien-nhat-the-gioi-185261130201257019.htm",
-          "observed_at": "2026-11-30T13:16:00+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "5b029375abdebf23",
-          "event_signature": "9da081734c1b8685",
-          "family": "policy",
-          "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm gợi mở những cơ chế vượt trội cho Phú Quốc",
-          "publisher": "Thanh Niên Kinh tế",
-          "source_url": "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-to-lam-goi-mo-nhung-co-che-vuot-troi-cho-phu-quoc-185261130195326918.htm",
-          "observed_at": "2026-11-30T12:57:00+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "01f4007fbc73b73d",
-          "event_signature": "aa554f72e43e237c",
-          "family": "labor",
-          "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: “Sau APEC, chắc chắn Phú Quốc sẽ đón một làn sóng du lịch rất lớn”",
-          "publisher": "Thanh Niên Kinh tế",
-          "source_url": "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-to-lam-sau-apec-chac-chan-phu-quoc-se-don-mot-lan-song-du-lich-rat-lon-185261130120148324.htm",
-          "observed_at": "2026-11-30T07:18:00+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "7cb5adf019b579b1",
-          "event_signature": "9de385e443010d14",
-          "family": "strategy",
-          "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp Tổng Giám đốc IMF",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-tong-giam-doc-imf-post1149239.vnp",
-          "observed_at": "2026-11-18T20:36:25+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "d9d8f5a7035626aa",
-          "event_signature": "967e839c12a21ee5",
-          "family": "strategy",
-          "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm đề xuất tăng hợp tác kinh tế số trong cộng đồng Pháp ngữ",
+          "id": "157a5628f6bc72bf",
+          "event_signature": "028ddcc5d65f9ead",
+          "family": "capital",
+          "title": "VietinBank tặng đến 29.000 dặm thưởng cho chủ thẻ JCB Ultimate Vietnam Airlines",
           "publisher": "VnExpress Kinh doanh",
-          "source_url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-to-lam-de-xuat-tang-hop-tac-kinh-te-so-trong-cong-dong-phap-ngu-5144968.html",
-          "observed_at": "2026-11-15T14:44:16+00:00",
+          "source_url": "https://vnexpress.net/vietinbank-tang-den-29-000-dam-thuong-cho-chu-the-jcb-ultimate-vietnam-airlines-5153838.html",
+          "observed_at": "2026-12-08T09:30:00+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "8fc993d403fe395e",
+          "event_signature": "d0eb15006f9024fb",
+          "family": "capital",
+          "title": "VietinBank ưu đãi đến 29.000 dặm thưởng cho chủ thẻ JCB Ultimate Vietnam Airlines",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/vietinbank-uu-dai-den-29000-dam-thuong-cho-chu-the-jcb-ultimate-vietnam-airlines-100261207174830961.htm",
+          "observed_at": "2026-12-08T01:59:58.354750+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "b3702526b7647d89",
+          "event_signature": "5ca55239a57692ce",
+          "family": "project_execution",
+          "title": "VietinBank ưu đãi hoàn tiền gấp đôi cho chủ thẻ Visa Cashback",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/vietinbank-uu-dai-hoan-tien-gap-doi-cho-chu-the-visa-cashback-100261202175730453.htm",
+          "observed_at": "2026-12-03T07:17:59.557711+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "234c7a669ce657f2",
+          "event_signature": "4119b6bc050874cf",
+          "family": "operating",
+          "title": "VietinBank được vinh danh về dịch vụ ngân hàng ưu tiên",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/vietinbank-duoc-vinh-danh-ve-dich-vu-ngan-hang-uu-tien-100261126181429215.htm",
+          "observed_at": "2026-11-27T08:31:12.061399+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "e3cb3eedc9df8c9b",
+          "event_signature": "f1fbaace20de7f8d",
+          "family": "operating",
+          "title": "VietinBank được vinh danh về đổi mới dịch vụ khách hàng ưu tiên",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/vietinbank-duoc-vinh-danh-ve-doi-moi-dich-vu-khach-hang-uu-tien-post1150715.vnp",
+          "observed_at": "2026-11-26T16:16:09+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "51f999c7e9e70ca0",
+          "event_signature": "d7d7e32e7d2cefc7",
+          "family": "policy",
+          "title": "VietinBank kết nối doanh nghiệp FDI: Gỡ vướng thuế, tìm đối tác",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/vietinbank-ket-noi-doanh-nghiep-fdi-go-vuong-thue-tim-doi-tac-100261112171944004.htm",
+          "observed_at": "2026-11-13T06:45:15.851610+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "84248daf67186e5f",
+          "event_signature": "000d04a205c76cbc",
+          "family": "operating",
+          "title": "VietinBank và bộ giải pháp giúp hộ kinh doanh bớt sổ sách, dễ quản doanh thu",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/vietinbank-va-bo-giai-phap-giup-ho-kinh-doanh-bot-so-sach-de-quan-doanh-thu-100261112095652569.htm",
+          "observed_at": "2026-11-12T19:54:10.926968+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "eee32d88b9270774",
+          "event_signature": "6f9a0c64932ae241",
+          "family": "project_execution",
+          "title": "VietinBank cùng JCB và Hanoi Metro thúc đẩy thanh toán không tiếp xúc trên metro Hà Nội",
+          "publisher": "Thanh Niên Kinh tế",
+          "source_url": "https://thanhnien.vn/vietinbank-cung-jcb-va-hanoi-metro-thuc-day-thanh-toan-khong-tiep-xuc-tren-metro-ha-noi-185261112154058734.htm",
+          "observed_at": "2026-11-12T13:00:00+00:00",
           "categories": [],
           "geography": [],
           "quality": "media_discovery",
@@ -197,13 +188,13 @@
         "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
         "procurement được giới hạn trọng số và không thể tự tạo high convergence"
       ],
-      "official_headline_discovery_count": 1,
+      "official_headline_discovery_count": 0,
       "verified_evidence_families": [],
       "discovery_evidence_families": [
-        "labor",
+        "capital",
+        "operating",
         "policy",
-        "project_execution",
-        "strategy"
+        "project_execution"
       ],
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     },
@@ -229,7 +220,7 @@
       "event_count": 6,
       "primary_evidence_count": 0,
       "media_evidence_count": 6,
-      "newest_evidence_age_days": 4,
+      "newest_evidence_age_days": 5,
       "anomaly_flags": [
         "media_only_needs_primary_verification"
       ],
@@ -347,6 +338,189 @@
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     },
     {
+      "entity_id": "auto-tổng-bí-012dc539",
+      "label": "Tổng Bí",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
+      "status": "discovery_convergence",
+      "convergence_score": 21,
+      "why_now": "Tổng Bí đang xuất hiện đồng thời trong 5 họ bằng chứng độc lập và đã có bằng chứng primary. Đây là điểm hội tụ cần điều tra sâu, không phải khuyến nghị hành động.",
+      "evidence_families": [
+        "labor",
+        "policy",
+        "project_execution",
+        "strategy"
+      ],
+      "independent_publishers": [
+        "Báo Chính phủ",
+        "Chính sách pháp luật - Chính phủ",
+        "Thanh Niên Kinh tế",
+        "VietnamPlus Kinh tế",
+        "VnExpress Kinh doanh"
+      ],
+      "event_count": 13,
+      "primary_evidence_count": 0,
+      "media_evidence_count": 5,
+      "newest_evidence_age_days": 0,
+      "anomaly_flags": [
+        "policy_execution_alignment",
+        "strategy_execution_alignment",
+        "persistent_multi_period_attention"
+      ],
+      "theme_context": [
+        {
+          "theme_id": "public_infrastructure",
+          "label": "public_infrastructure",
+          "score": null,
+          "status": null
+        }
+      ],
+      "regional_context": [],
+      "evidence": [
+        {
+          "id": "47f1958b23a53bb1",
+          "family": "labor",
+          "title": "Kết luận của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Hội nghị toàn quốc về hoàn thiện hệ thống vị trí việc làm, quản lý biên chế",
+          "publisher": "Báo Chính phủ",
+          "source_url": "https://baochinhphu.vn/ket-luan-cua-tong-bi-thu-chu-tich-nuoc-to-lam-tai-hoi-nghi-toan-quoc-ve-hoan-thien-he-thong-vi-tri-viec-lam-quan-ly-bien-che-102261208114859579.htm",
+          "observed_at": "2026-12-08T18:23:03.970155+00:00",
+          "categories": [
+            "labor"
+          ],
+          "geography": [],
+          "quality": "candidate",
+          "origin": "official_headline_discovery",
+          "evidence_grade": "official_headline_discovery"
+        },
+        {
+          "id": "c3d501424f6cdc7c",
+          "family": "labor",
+          "title": "Kết luận của đồng chí Tổng Bí thư, Chủ tịch nước tại Hội nghị trực tuyến toàn quốc về hoàn thiện hệ thống vị trí việc làm trong hệ thống chính trị gắn với xây dựng đội ngũ cán bộ và quản lý biên chế",
+          "publisher": "Chính sách pháp luật - Chính phủ",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/ket-luan-cua-dong-chi-tong-bi-thu-chu-tich-nuoc-tai-hoi-nghi-truc-tuyen-toan-quoc-ve-hoan-thien-he-thong-vi-tri-viec-lam-trong-he-thong-chinh-tri-gan-voi-xay-dung-doi-ngu-can-bo-va-quan-ly-bien-che-119261208115508042.htm",
+          "observed_at": "2026-12-08T18:23:03.970155+00:00",
+          "categories": [
+            "construction",
+            "labor"
+          ],
+          "geography": [],
+          "quality": "candidate",
+          "origin": "official_headline_discovery",
+          "evidence_grade": "official_headline_discovery"
+        },
+        {
+          "id": "9b869625eee1809d",
+          "family": "labor",
+          "title": "Phát biểu của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Hội nghị toàn quốc về hoàn thiện hệ thống vị trí việc làm",
+          "publisher": "Báo Chính phủ",
+          "source_url": "https://baochinhphu.vn/phat-bieu-cua-tong-bi-thu-chu-tich-nuoc-to-lam-tai-hoi-nghi-toan-quoc-ve-hoan-thien-he-thong-vi-tri-viec-lam-102261201123835296.htm",
+          "observed_at": "2026-12-02T02:25:39.108255+00:00",
+          "categories": [
+            "labor"
+          ],
+          "geography": [],
+          "quality": "candidate",
+          "origin": "official_headline_discovery",
+          "evidence_grade": "official_headline_discovery"
+        },
+        {
+          "id": "35a26e6a70481d67",
+          "event_signature": "83ac1be1ef025720",
+          "family": "project_execution",
+          "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm làm việc với Ban Thường vụ Tỉnh ủy An Giang",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-lam-viec-voi-ban-thuong-vu-tinh-uy-an-giang-post1151465.vnp",
+          "observed_at": "2026-11-30T17:04:43+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "b741e606926c8a3d",
+          "event_signature": "5f88e974b36d2350",
+          "family": "project_execution",
+          "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: An Giang phải coi quy hoạch là nhiệm vụ quan trọng hàng đầu",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-an-giang-phai-coi-quy-hoach-la-nhiem-vu-quan-trong-hang-dau-post1151463.vnp",
+          "observed_at": "2026-11-30T16:57:14+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "ca58f9b8b553966c",
+          "event_signature": "ab027e2be0d5b5f4",
+          "family": "project_execution",
+          "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Xây dựng Phú Quốc thành trung tâm y tế phát triển nhất thế giới",
+          "publisher": "Thanh Niên Kinh tế",
+          "source_url": "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-to-lam-xay-dung-phu-quoc-thanh-trung-tam-y-te-phat-trien-nhat-the-gioi-185261130201257019.htm",
+          "observed_at": "2026-11-30T13:16:00+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "5b029375abdebf23",
+          "event_signature": "9da081734c1b8685",
+          "family": "policy",
+          "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm gợi mở những cơ chế vượt trội cho Phú Quốc",
+          "publisher": "Thanh Niên Kinh tế",
+          "source_url": "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-to-lam-goi-mo-nhung-co-che-vuot-troi-cho-phu-quoc-185261130195326918.htm",
+          "observed_at": "2026-11-30T12:57:00+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "7cb5adf019b579b1",
+          "event_signature": "9de385e443010d14",
+          "family": "strategy",
+          "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp Tổng Giám đốc IMF",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-tong-giam-doc-imf-post1149239.vnp",
+          "observed_at": "2026-11-18T20:36:25+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        }
+      ],
+      "investigation_questions": [
+        "Các bằng chứng này có thật sự độc lập hay chỉ là nhiều bài viết về cùng một sự kiện?",
+        "Entity này đang nhận lợi ích trực tiếp, chịu chi phí, hay chỉ xuất hiện cạnh dòng tiền lớn?",
+        "Có bằng chứng vận hành/CAPEX/khách hàng/doanh thu nào xác nhận câu chuyện không?",
+        "Nếu hiện chỉ là media discovery, nguồn primary nào cần mở để xác minh?",
+        "Điều gì phải xảy ra để thesis bị hạ cấp?",
+        "Người nhìn từ tài chính, kinh doanh, nghề nghiệp hoặc công nghệ có thể rút ra câu hỏi nghiên cứu nào khác nhau?"
+      ],
+      "do_not_infer": [
+        "convergence không đồng nghĩa cơ hội đầu tư",
+        "xuất hiện nhiều không đồng nghĩa được ưu ái hoặc chắc chắn hưởng lợi",
+        "media discovery không phải bằng chứng primary",
+        "auto-discovered entity chỉ là candidate tên tổ chức, không phải xác nhận pháp nhân",
+        "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
+        "procurement được giới hạn trọng số và không thể tự tạo high convergence"
+      ],
+      "official_headline_discovery_count": 3,
+      "verified_evidence_families": [],
+      "discovery_evidence_families": [
+        "labor",
+        "policy",
+        "project_execution",
+        "strategy"
+      ],
+      "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
+    },
+    {
       "entity_id": "evn_power_system",
       "label": "EVN / hệ thống điện quốc gia",
       "entity_type": "strategic_operator",
@@ -369,7 +543,7 @@
       "event_count": 11,
       "primary_evidence_count": 0,
       "media_evidence_count": 3,
-      "newest_evidence_age_days": 1,
+      "newest_evidence_age_days": 2,
       "anomaly_flags": [
         "policy_execution_alignment",
         "persistent_multi_period_attention"
@@ -555,7 +729,7 @@
       "event_count": 4,
       "primary_evidence_count": 0,
       "media_evidence_count": 2,
-      "newest_evidence_age_days": 15,
+      "newest_evidence_age_days": 16,
       "anomaly_flags": [
         "policy_execution_alignment",
         "persistent_multi_period_attention"
@@ -677,7 +851,7 @@
       "event_count": 8,
       "primary_evidence_count": 0,
       "media_evidence_count": 8,
-      "newest_evidence_age_days": 2,
+      "newest_evidence_age_days": 3,
       "anomaly_flags": [
         "policy_execution_alignment",
         "capital_execution_alignment",
@@ -849,7 +1023,7 @@
       "event_count": 8,
       "primary_evidence_count": 0,
       "media_evidence_count": 8,
-      "newest_evidence_age_days": 1,
+      "newest_evidence_age_days": 2,
       "anomaly_flags": [
         "strategy_execution_alignment",
         "media_only_needs_primary_verification"
@@ -996,309 +1170,113 @@
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     },
     {
-      "entity_id": "auto-apec-c4ad10a0",
-      "label": "APEC",
+      "entity_id": "auto-pnj-4d3f27cb",
+      "label": "PNJ",
       "entity_type": "organization_candidate",
       "entity_origin": "auto_discovered",
       "status": "discovery_convergence",
       "convergence_score": 17,
-      "why_now": "APEC đã có ít nhất hai loại bằng chứng khác nhau cùng chỉ tới, trong đó có evidence primary. Cần kiểm tra đây là thay đổi cấu trúc hay chỉ là nhiều biểu hiện của cùng một sự kiện.",
-      "evidence_families": [
-        "operating",
-        "project_execution",
-        "strategy"
-      ],
-      "independent_publishers": [
-        "EVN - Đầu tư xây dựng",
-        "Thanh Niên Kinh tế",
-        "VietnamPlus Kinh tế"
-      ],
-      "event_count": 9,
-      "primary_evidence_count": 0,
-      "media_evidence_count": 7,
-      "newest_evidence_age_days": 0,
-      "anomaly_flags": [
-        "strategy_execution_alignment"
-      ],
-      "theme_context": [
-        {
-          "theme_id": "public_infrastructure",
-          "label": "public_infrastructure",
-          "score": null,
-          "status": null
-        },
-        {
-          "theme_id": "energy_grid",
-          "label": "energy_grid",
-          "score": null,
-          "status": null
-        }
-      ],
-      "regional_context": [],
-      "evidence": [
-        {
-          "id": "e1fdcbb30a4bb328",
-          "event_signature": "2582659e64a372e2",
-          "family": "operating",
-          "title": "APEC 2027: Cơ hội để Việt Nam nâng tầm vai trò trong hợp tác khu vực",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/apec-2027-co-hoi-de-viet-nam-nang-tam-vai-tro-trong-hop-tac-khu-vuc-post1153066.vnp",
-          "observed_at": "2026-12-08T05:57:34+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "6423509cd91c3f31",
-          "event_signature": "f414977d53fd6017",
-          "family": "operating",
-          "title": "APEC 2027: Nâng tầm vị thế Việt Nam, kiến tạo động lực tăng trưởng mới",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/apec-2027-nang-tam-vi-the-viet-nam-kien-tao-dong-luc-tang-truong-moi-post1153028.vnp",
-          "observed_at": "2026-12-07T20:54:42+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "a754882fef8a7bed",
-          "event_signature": "40058d1bfd871296",
-          "family": "strategy",
-          "title": "APEC 2027: Việt Nam trước cơ hội bứt phá trong chuỗi giá trị toàn cầu",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/apec-2027-viet-nam-truoc-co-hoi-but-pha-trong-chuoi-gia-tri-toan-cau-post1152891.vnp",
-          "observed_at": "2026-12-07T13:06:57+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "08f2bcc3ff38699b",
-          "event_signature": "7678bb8740db091a",
-          "family": "project_execution",
-          "title": "APEC 2027: An Giang chuẩn bị toàn diện về hậu cần, nguồn nhân lực phục vụ",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/apec-2027-an-giang-chuan-bi-toan-dien-ve-hau-can-nguon-nhan-luc-phuc-vu-post1152838.vnp",
-          "observed_at": "2026-12-07T10:19:55+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "99302076371bd3c1",
-          "event_signature": "bc18a7e07dc9ccf6",
-          "family": "strategy",
-          "title": "APEC 2017 - dấu ấn Việt Nam trong định hình hợp tác khu vực, nâng vị thế quốc tế",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/apec-2017-dau-an-viet-nam-trong-dinh-hinh-hop-tac-khu-vuc-nang-vi-the-quoc-te-post1152745.vnp",
-          "observed_at": "2026-12-06T16:06:36+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "d2dae551a93f5d7e",
-          "family": "project_execution",
-          "title": "EVNSPC khởi công 3 công trình lưới điện trung hạ thế phục vụ tổ chức Hội nghị APEC 2027",
-          "publisher": "EVN - Đầu tư xây dựng",
-          "source_url": "https://www.evn.com.vn/d/vi-VN/news/EVNSPC-khoi-cong-3-cong-trinh-luoi-dien-trung-ha-the-phuc-vu-to-chuc-Hoi-nghi-APEC-2027-60-13-510528",
-          "observed_at": "2026-12-04T07:55:18.578467+00:00",
-          "categories": [
-            "infrastructure",
-            "energy"
-          ],
-          "geography": [],
-          "quality": "candidate",
-          "origin": "official_headline_discovery",
-          "evidence_grade": "official_headline_discovery"
-        },
-        {
-          "id": "2112a2aca4b8f7c9",
-          "event_signature": "082a610fa860cce6",
-          "family": "strategy",
-          "title": "APEC 2027: Việt Nam góp phần định hình tương lai kinh tế khu vực",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/apec-2027-viet-nam-gop-phan-dinh-hinh-tuong-lai-kinh-te-khu-vuc-post1151694.vnp",
-          "observed_at": "2026-12-01T17:06:50+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "1479e9ffc3222101",
-          "event_signature": "39112f3d2034a6aa",
-          "family": "operating",
-          "title": "APEC 2027 - cơ hội đón 'sếu đầu đàn'",
-          "publisher": "Thanh Niên Kinh tế",
-          "source_url": "https://thanhnien.vn/apec-2027-co-hoi-don-seu-dau-dan-185261121213606384.htm",
-          "observed_at": "2026-11-21T23:00:00+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        }
-      ],
-      "investigation_questions": [
-        "Các bằng chứng này có thật sự độc lập hay chỉ là nhiều bài viết về cùng một sự kiện?",
-        "Entity này đang nhận lợi ích trực tiếp, chịu chi phí, hay chỉ xuất hiện cạnh dòng tiền lớn?",
-        "Có bằng chứng vận hành/CAPEX/khách hàng/doanh thu nào xác nhận câu chuyện không?",
-        "Nếu hiện chỉ là media discovery, nguồn primary nào cần mở để xác minh?",
-        "Điều gì phải xảy ra để thesis bị hạ cấp?",
-        "Người nhìn từ tài chính, kinh doanh, nghề nghiệp hoặc công nghệ có thể rút ra câu hỏi nghiên cứu nào khác nhau?"
-      ],
-      "do_not_infer": [
-        "convergence không đồng nghĩa cơ hội đầu tư",
-        "xuất hiện nhiều không đồng nghĩa được ưu ái hoặc chắc chắn hưởng lợi",
-        "media discovery không phải bằng chứng primary",
-        "auto-discovered entity chỉ là candidate tên tổ chức, không phải xác nhận pháp nhân",
-        "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
-        "procurement được giới hạn trọng số và không thể tự tạo high convergence"
-      ],
-      "official_headline_discovery_count": 1,
-      "verified_evidence_families": [],
-      "discovery_evidence_families": [
-        "operating",
-        "project_execution",
-        "strategy"
-      ],
-      "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
-    },
-    {
-      "entity_id": "auto-vietinbank-52208e14",
-      "label": "VietinBank",
-      "entity_type": "organization_candidate",
-      "entity_origin": "auto_discovered",
-      "status": "discovery_convergence",
-      "convergence_score": 17,
-      "why_now": "VietinBank đang xuất hiện trong nhiều loại câu chuyện kinh tế từ media discovery. Đây là tín hiệu 'đừng bỏ qua', nhưng chưa được nâng cấp cho tới khi có nguồn primary/official xác nhận.",
+      "why_now": "PNJ đang xuất hiện trong nhiều loại câu chuyện kinh tế từ media discovery. Đây là tín hiệu 'đừng bỏ qua', nhưng chưa được nâng cấp cho tới khi có nguồn primary/official xác nhận.",
       "evidence_families": [
         "capital",
+        "labor",
         "operating",
         "policy",
-        "project_execution"
+        "strategy"
       ],
       "independent_publishers": [
         "Thanh Niên Kinh tế",
         "Tuổi Trẻ Kinh doanh",
-        "VietnamPlus Kinh tế"
+        "VnExpress Kinh doanh"
       ],
-      "event_count": 7,
+      "event_count": 6,
       "primary_evidence_count": 0,
-      "media_evidence_count": 7,
+      "media_evidence_count": 6,
       "newest_evidence_age_days": 0,
       "anomaly_flags": [
-        "policy_execution_alignment",
-        "capital_execution_alignment",
         "media_only_needs_primary_verification"
       ],
       "theme_context": [],
       "regional_context": [],
       "evidence": [
         {
-          "id": "8fc993d403fe395e",
-          "event_signature": "d0eb15006f9024fb",
-          "family": "capital",
-          "title": "VietinBank ưu đãi đến 29.000 dặm thưởng cho chủ thẻ JCB Ultimate Vietnam Airlines",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/vietinbank-uu-dai-den-29000-dam-thuong-cho-chu-the-jcb-ultimate-vietnam-airlines-100261207174830961.htm",
-          "observed_at": "2026-12-08T01:59:58.354750+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "b3702526b7647d89",
-          "event_signature": "5ca55239a57692ce",
-          "family": "project_execution",
-          "title": "VietinBank ưu đãi hoàn tiền gấp đôi cho chủ thẻ Visa Cashback",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/vietinbank-uu-dai-hoan-tien-gap-doi-cho-chu-the-visa-cashback-100261202175730453.htm",
-          "observed_at": "2026-12-03T07:17:59.557711+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "234c7a669ce657f2",
-          "event_signature": "4119b6bc050874cf",
+          "id": "0ccdf47018aa95e9",
+          "event_signature": "762e7747f491ba0c",
           "family": "operating",
-          "title": "VietinBank được vinh danh về dịch vụ ngân hàng ưu tiên",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/vietinbank-duoc-vinh-danh-ve-dich-vu-ngan-hang-uu-tien-100261126181429215.htm",
-          "observed_at": "2026-11-27T08:31:12.061399+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "e3cb3eedc9df8c9b",
-          "event_signature": "f1fbaace20de7f8d",
-          "family": "operating",
-          "title": "VietinBank được vinh danh về đổi mới dịch vụ khách hàng ưu tiên",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/vietinbank-duoc-vinh-danh-ve-doi-moi-dich-vu-khach-hang-uu-tien-post1150715.vnp",
-          "observed_at": "2026-11-26T16:16:09+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "51f999c7e9e70ca0",
-          "event_signature": "d7d7e32e7d2cefc7",
-          "family": "policy",
-          "title": "VietinBank kết nối doanh nghiệp FDI: Gỡ vướng thuế, tìm đối tác",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/vietinbank-ket-noi-doanh-nghiep-fdi-go-vuong-thue-tim-doi-tac-100261112171944004.htm",
-          "observed_at": "2026-11-13T06:45:15.851610+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "84248daf67186e5f",
-          "event_signature": "000d04a205c76cbc",
-          "family": "operating",
-          "title": "VietinBank và bộ giải pháp giúp hộ kinh doanh bớt sổ sách, dễ quản doanh thu",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/vietinbank-va-bo-giai-phap-giup-ho-kinh-doanh-bot-so-sach-de-quan-doanh-thu-100261112095652569.htm",
-          "observed_at": "2026-11-12T19:54:10.926968+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "eee32d88b9270774",
-          "event_signature": "6f9a0c64932ae241",
-          "family": "project_execution",
-          "title": "VietinBank cùng JCB và Hanoi Metro thúc đẩy thanh toán không tiếp xúc trên metro Hà Nội",
+          "title": "PNJ thay đổi chính sách thu đổi kim cương",
           "publisher": "Thanh Niên Kinh tế",
-          "source_url": "https://thanhnien.vn/vietinbank-cung-jcb-va-hanoi-metro-thuc-day-thanh-toan-khong-tiep-xuc-tren-metro-ha-noi-185261112154058734.htm",
-          "observed_at": "2026-11-12T13:00:00+00:00",
+          "source_url": "https://thanhnien.vn/pnj-thay-doi-chinh-sach-thu-doi-kim-cuong-185261208184015415.htm",
+          "observed_at": "2026-12-08T11:49:00+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "413f43ad22adf5fc",
+          "event_signature": "bd83a892a941683e",
+          "family": "capital",
+          "title": "PNJ còn 8.300 tỷ đồng hàng tồn kho để xử lý thu đổi",
+          "publisher": "VnExpress Kinh doanh",
+          "source_url": "https://vnexpress.net/pnj-con-8-300-ty-dong-hang-ton-kho-de-xu-ly-thu-doi-5151493.html",
+          "observed_at": "2026-12-02T08:19:35+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "7cac98afa6448325",
+          "event_signature": "54cfcc008a5db98c",
+          "family": "policy",
+          "title": "PNJ chuyển sang thu đổi kim cương theo giá thị trường",
+          "publisher": "VnExpress Kinh doanh",
+          "source_url": "https://vnexpress.net/pnj-chuyen-sang-thu-doi-kim-cuong-theo-gia-thi-truong-5150875.html",
+          "observed_at": "2026-12-01T03:10:54+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "6379c1525db79ba2",
+          "event_signature": "d43eb371cc2355d0",
+          "family": "operating",
+          "title": "PNJ cho đổi vàng sang kim cương nhưng không cho đổi kim cương sang vàng",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/pnj-cho-doi-vang-sang-kim-cuong-nhung-khong-cho-doi-kim-cuong-sang-vang-100261121124159341.htm",
+          "observed_at": "2026-11-22T19:39:43.381470+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "e7b2cc51c4f8b997",
+          "event_signature": "fa64f1e7596c0107",
+          "family": "labor",
+          "title": "PNJ dự kiến thay hơn một nửa ban giám đốc, cắt giảm 30% chi phí nhân sự",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/pnj-du-kien-thay-hon-mot-nua-ban-giam-doc-cat-giam-30-chi-phi-nhan-su-100261121144303819.htm",
+          "observed_at": "2026-11-22T19:39:43.381470+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "e2be101b99b7956c",
+          "event_signature": "c3a9040b49e120a8",
+          "family": "strategy",
+          "title": "PNJ trả tiền mua lại vàng trong một ngày, kim cương vẫn chờ 4 tháng",
+          "publisher": "VnExpress Kinh doanh",
+          "source_url": "https://vnexpress.net/pnj-tra-tien-mua-lai-vang-trong-mot-ngay-kim-cuong-van-cho-4-thang-5147256.html",
+          "observed_at": "2026-11-20T22:00:00+00:00",
           "categories": [],
           "geography": [],
           "quality": "media_discovery",
@@ -1326,9 +1304,10 @@
       "verified_evidence_families": [],
       "discovery_evidence_families": [
         "capital",
+        "labor",
         "operating",
         "policy",
-        "project_execution"
+        "strategy"
       ],
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     },
@@ -1472,145 +1451,6 @@
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     },
     {
-      "entity_id": "auto-vietjet-b0c33c77",
-      "label": "Vietjet",
-      "entity_type": "organization_candidate",
-      "entity_origin": "auto_discovered",
-      "status": "discovery_convergence",
-      "convergence_score": 17,
-      "why_now": "Vietjet đang xuất hiện trong nhiều loại câu chuyện kinh tế từ media discovery. Đây là tín hiệu 'đừng bỏ qua', nhưng chưa được nâng cấp cho tới khi có nguồn primary/official xác nhận.",
-      "evidence_families": [
-        "operating",
-        "project_execution",
-        "strategy"
-      ],
-      "independent_publishers": [
-        "Thanh Niên Kinh tế",
-        "Tuổi Trẻ Kinh doanh",
-        "VnExpress Kinh doanh"
-      ],
-      "event_count": 6,
-      "primary_evidence_count": 0,
-      "media_evidence_count": 6,
-      "newest_evidence_age_days": 0,
-      "anomaly_flags": [
-        "strategy_execution_alignment",
-        "media_only_needs_primary_verification"
-      ],
-      "theme_context": [],
-      "regional_context": [],
-      "evidence": [
-        {
-          "id": "986610ae0ee7e353",
-          "event_signature": "20c2628af6b84767",
-          "family": "project_execution",
-          "title": "Vietjet khai trương đường bay TP.HCM - Maldives",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/vietjet-khai-truong-duong-bay-tphcm-maldives-100261206215912136.htm",
-          "observed_at": "2026-12-08T01:59:58.354750+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "ef475ed73b18ebd0",
-          "event_signature": "b5dad4b0c5978d7c",
-          "family": "project_execution",
-          "title": "Vietjet mở đường bay TP HCM - Maldives qua Colombo",
-          "publisher": "VnExpress Kinh doanh",
-          "source_url": "https://vnexpress.net/vietjet-mo-duong-bay-tp-hcm-maldives-qua-colombo-5152955.html",
-          "observed_at": "2026-12-06T06:30:00+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "0f58fd2067204ce9",
-          "event_signature": "676c842971904cae",
-          "family": "project_execution",
-          "title": "Vietjet mở bán vé Tết 2027 với giá từ 0 đồng trên nhiều đường bay",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/vietjet-mo-ban-ve-tet-2027-voi-gia-tu-0-dong-tren-nhieu-duong-bay-10026120311522834.htm",
-          "observed_at": "2026-12-03T07:17:59.557711+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "cfd3847195432cb3",
-          "event_signature": "a59e3fe0673cdaa0",
-          "family": "strategy",
-          "title": "Vietjet hợp tác phát triển du lịch và quảng bá di sản tại Huế",
-          "publisher": "VnExpress Kinh doanh",
-          "source_url": "https://vnexpress.net/vietjet-hop-tac-phat-trien-du-lich-va-quang-ba-di-san-tai-hue-5149028.html",
-          "observed_at": "2026-11-26T02:45:00+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "3efa4d39347b1c07",
-          "event_signature": "57a88a1200663eb5",
-          "family": "strategy",
-          "title": "Vietjet nhận hai giải thưởng quốc tế về quan hệ nhà đầu tư và tài chính",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/vietjet-nhan-hai-giai-thuong-quoc-te-ve-quan-he-nha-dau-tu-va-tai-chinh-100261116161757673.htm",
-          "observed_at": "2026-11-17T07:54:45.473230+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "e8cf39a67ce28ca2",
-          "event_signature": "4021e0742b66f655",
-          "family": "operating",
-          "title": "Vietjet ghi danh trong Top 50 Công ty kinh doanh hiệu quả nhất Việt Nam 2026",
-          "publisher": "Thanh Niên Kinh tế",
-          "source_url": "https://thanhnien.vn/vietjet-ghi-danh-trong-top-50-cong-ty-kinh-doanh-hieu-qua-nhat-viet-nam-2026-185261112113811377.htm",
-          "observed_at": "2026-11-12T04:26:00+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        }
-      ],
-      "investigation_questions": [
-        "Các bằng chứng này có thật sự độc lập hay chỉ là nhiều bài viết về cùng một sự kiện?",
-        "Entity này đang nhận lợi ích trực tiếp, chịu chi phí, hay chỉ xuất hiện cạnh dòng tiền lớn?",
-        "Có bằng chứng vận hành/CAPEX/khách hàng/doanh thu nào xác nhận câu chuyện không?",
-        "Nếu hiện chỉ là media discovery, nguồn primary nào cần mở để xác minh?",
-        "Điều gì phải xảy ra để thesis bị hạ cấp?",
-        "Người nhìn từ tài chính, kinh doanh, nghề nghiệp hoặc công nghệ có thể rút ra câu hỏi nghiên cứu nào khác nhau?"
-      ],
-      "do_not_infer": [
-        "convergence không đồng nghĩa cơ hội đầu tư",
-        "xuất hiện nhiều không đồng nghĩa được ưu ái hoặc chắc chắn hưởng lợi",
-        "media discovery không phải bằng chứng primary",
-        "auto-discovered entity chỉ là candidate tên tổ chức, không phải xác nhận pháp nhân",
-        "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
-        "procurement được giới hạn trọng số và không thể tự tạo high convergence"
-      ],
-      "official_headline_discovery_count": 0,
-      "verified_evidence_families": [],
-      "discovery_evidence_families": [
-        "operating",
-        "project_execution",
-        "strategy"
-      ],
-      "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
-    },
-    {
       "entity_id": "sun_group",
       "label": "Sun Group",
       "entity_type": "business_group",
@@ -1631,7 +1471,7 @@
       "event_count": 6,
       "primary_evidence_count": 0,
       "media_evidence_count": 6,
-      "newest_evidence_age_days": 3,
+      "newest_evidence_age_days": 4,
       "anomaly_flags": [
         "capital_execution_alignment",
         "media_only_needs_primary_verification"
@@ -1770,7 +1610,7 @@
       "event_count": 6,
       "primary_evidence_count": 0,
       "media_evidence_count": 6,
-      "newest_evidence_age_days": 4,
+      "newest_evidence_age_days": 5,
       "anomaly_flags": [
         "strategy_execution_alignment",
         "media_only_needs_primary_verification"
@@ -2019,131 +1859,6 @@
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     },
     {
-      "entity_id": "auto-lpbank-687bda9d",
-      "label": "LPBank",
-      "entity_type": "organization_candidate",
-      "entity_origin": "auto_discovered",
-      "status": "discovery_convergence",
-      "convergence_score": 17,
-      "why_now": "LPBank đang xuất hiện trong nhiều loại câu chuyện kinh tế từ media discovery. Đây là tín hiệu 'đừng bỏ qua', nhưng chưa được nâng cấp cho tới khi có nguồn primary/official xác nhận.",
-      "evidence_families": [
-        "capital",
-        "operating",
-        "project_execution"
-      ],
-      "independent_publishers": [
-        "Tuổi Trẻ Kinh doanh",
-        "VietnamPlus Kinh tế",
-        "VnExpress Kinh doanh"
-      ],
-      "event_count": 5,
-      "primary_evidence_count": 0,
-      "media_evidence_count": 5,
-      "newest_evidence_age_days": 14,
-      "anomaly_flags": [
-        "capital_execution_alignment",
-        "media_only_needs_primary_verification"
-      ],
-      "theme_context": [],
-      "regional_context": [],
-      "evidence": [
-        {
-          "id": "df03e7f35cf14b7c",
-          "event_signature": "51abba44b5edf50c",
-          "family": "operating",
-          "title": "LPBank bổ nhiệm bà Vũ Nam Hương giữ chức quyền Tổng giám đốc",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/lpbank-bo-nhiem-ba-vu-nam-huong-giu-chuc-quyen-tong-giam-doc-100261123134833774.htm",
-          "observed_at": "2026-11-23T23:53:33.448475+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "9dff9786cb38324a",
-          "event_signature": "59b3b32b753a531d",
-          "family": "project_execution",
-          "title": "LPBank bổ nhiệm bà Vũ Nam Hương giữ chức quyền Tổng Giám đốc",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/lpbank-bo-nhiem-ba-vu-nam-huong-giu-chuc-quyen-tong-giam-doc-post1150117.vnp",
-          "observed_at": "2026-11-23T14:52:38+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "c1d44f741573c6e3",
-          "event_signature": "14492f8e4a32aa13",
-          "family": "operating",
-          "title": "LPBank giành Á quân Ngân hàng niêm yết kinh doanh hiệu quả nhất Việt Nam 2026",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/lpbank-gianh-a-quan-top-50-cong-ty-niem-yet-kinh-doanh-hieu-qua-nhat-viet-nam-2026-100261111170756571.htm",
-          "observed_at": "2026-11-12T07:09:46.895401+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "d37ebfd13c7e0d83",
-          "event_signature": "61ead63d73f6c65c",
-          "family": "operating",
-          "title": "LPBank vào top 2 ngân hàng niêm yết hiệu quả 2026",
-          "publisher": "VnExpress Kinh doanh",
-          "source_url": "https://vnexpress.net/lpbank-vao-top-2-ngan-hang-niem-yet-hieu-qua-2026-5143845.html",
-          "observed_at": "2026-11-12T07:00:00+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "bdb6473f44bf3751",
-          "event_signature": "f2b455e9a3d12ba3",
-          "family": "capital",
-          "title": "LPBank ba năm liền được Visa vinh danh về tăng trưởng thẻ tín dụng",
-          "publisher": "VnExpress Kinh doanh",
-          "source_url": "https://vnexpress.net/lpbank-ba-nam-lien-duoc-visa-vinh-danh-ve-tang-truong-the-tin-dung-5143798.html",
-          "observed_at": "2026-11-12T05:00:00+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        }
-      ],
-      "investigation_questions": [
-        "Các bằng chứng này có thật sự độc lập hay chỉ là nhiều bài viết về cùng một sự kiện?",
-        "Entity này đang nhận lợi ích trực tiếp, chịu chi phí, hay chỉ xuất hiện cạnh dòng tiền lớn?",
-        "Có bằng chứng vận hành/CAPEX/khách hàng/doanh thu nào xác nhận câu chuyện không?",
-        "Nếu hiện chỉ là media discovery, nguồn primary nào cần mở để xác minh?",
-        "Điều gì phải xảy ra để thesis bị hạ cấp?",
-        "Người nhìn từ tài chính, kinh doanh, nghề nghiệp hoặc công nghệ có thể rút ra câu hỏi nghiên cứu nào khác nhau?"
-      ],
-      "do_not_infer": [
-        "convergence không đồng nghĩa cơ hội đầu tư",
-        "xuất hiện nhiều không đồng nghĩa được ưu ái hoặc chắc chắn hưởng lợi",
-        "media discovery không phải bằng chứng primary",
-        "auto-discovered entity chỉ là candidate tên tổ chức, không phải xác nhận pháp nhân",
-        "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
-        "procurement được giới hạn trọng số và không thể tự tạo high convergence"
-      ],
-      "official_headline_discovery_count": 0,
-      "verified_evidence_families": [],
-      "discovery_evidence_families": [
-        "capital",
-        "operating",
-        "project_execution"
-      ],
-      "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
-    },
-    {
       "entity_id": "long_thanh_airport",
       "label": "Cảng hàng không quốc tế Long Thành",
       "entity_type": "strategic_project",
@@ -2186,7 +1901,7 @@
           "title": "Bộ Chính trị đồng ý chủ trương thành lập Khu kinh tế đặc biệt Long Thành, Đồng Nai",
           "publisher": "Tuổi Trẻ Kinh doanh",
           "source_url": "https://tuoitre.vn/bo-chinh-tri-dong-y-chu-truong-thanh-lap-khu-kinh-te-dac-biet-long-thanh-dong-nai-100261207181731371.htm",
-          "observed_at": "2026-12-08T01:59:58.354750+00:00",
+          "observed_at": "2026-12-08T18:24:22.726822+00:00",
           "categories": [],
           "geography": [],
           "quality": "media_discovery",
@@ -2299,7 +2014,7 @@
       "event_count": 9,
       "primary_evidence_count": 0,
       "media_evidence_count": 8,
-      "newest_evidence_age_days": 0,
+      "newest_evidence_age_days": 1,
       "anomaly_flags": [
         "capital_execution_alignment",
         "strategy_execution_alignment",
@@ -2448,42 +2163,222 @@
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     },
     {
-      "entity_id": "auto-pnj-4d3f27cb",
-      "label": "PNJ",
+      "entity_id": "auto-apec-c4ad10a0",
+      "label": "APEC",
       "entity_type": "organization_candidate",
       "entity_origin": "auto_discovered",
       "status": "discovery_convergence",
       "convergence_score": 13,
-      "why_now": "PNJ đang xuất hiện trong nhiều loại câu chuyện kinh tế từ media discovery. Đây là tín hiệu 'đừng bỏ qua', nhưng chưa được nâng cấp cho tới khi có nguồn primary/official xác nhận.",
+      "why_now": "APEC đã có ít nhất hai loại bằng chứng khác nhau cùng chỉ tới, trong đó có evidence primary. Cần kiểm tra đây là thay đổi cấu trúc hay chỉ là nhiều biểu hiện của cùng một sự kiện.",
+      "evidence_families": [
+        "operating",
+        "project_execution",
+        "strategy"
+      ],
+      "independent_publishers": [
+        "EVN - Đầu tư xây dựng",
+        "Thanh Niên Kinh tế",
+        "VietnamPlus Kinh tế"
+      ],
+      "event_count": 9,
+      "primary_evidence_count": 0,
+      "media_evidence_count": 7,
+      "newest_evidence_age_days": 0,
+      "anomaly_flags": [
+        "strategy_execution_alignment"
+      ],
+      "theme_context": [
+        {
+          "theme_id": "public_infrastructure",
+          "label": "public_infrastructure",
+          "score": null,
+          "status": null
+        },
+        {
+          "theme_id": "energy_grid",
+          "label": "energy_grid",
+          "score": null,
+          "status": null
+        }
+      ],
+      "regional_context": [],
+      "evidence": [
+        {
+          "id": "175ded531022df5d",
+          "event_signature": "b2b754b8e7a3d529",
+          "family": "strategy",
+          "title": "APEC 2027 mở ra cơ hội thu hút đầu tư chất lượng cao cho Việt Nam",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/apec-2027-mo-ra-co-hoi-thu-hut-dau-tu-chat-luong-cao-cho-viet-nam-post1153305.vnp",
+          "observed_at": "2026-12-08T21:23:58+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "8507e37efc8d338b",
+          "event_signature": "1899cd197ed0be37",
+          "family": "project_execution",
+          "title": "APEC 2027: Gia Lai thu hút 300 dự án với tổng vốn gần 403.000 tỷ đồng",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-gan-403000-ty-dong-post1153264.vnp",
+          "observed_at": "2026-12-08T19:36:41+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "e1fdcbb30a4bb328",
+          "event_signature": "2582659e64a372e2",
+          "family": "operating",
+          "title": "APEC 2027: Cơ hội để Việt Nam nâng tầm vai trò trong hợp tác khu vực",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/apec-2027-co-hoi-de-viet-nam-nang-tam-vai-tro-trong-hop-tac-khu-vuc-post1153066.vnp",
+          "observed_at": "2026-12-08T05:57:34+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "6423509cd91c3f31",
+          "event_signature": "f414977d53fd6017",
+          "family": "operating",
+          "title": "APEC 2027: Nâng tầm vị thế Việt Nam, kiến tạo động lực tăng trưởng mới",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/apec-2027-nang-tam-vi-the-viet-nam-kien-tao-dong-luc-tang-truong-moi-post1153028.vnp",
+          "observed_at": "2026-12-07T20:54:42+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "a754882fef8a7bed",
+          "event_signature": "40058d1bfd871296",
+          "family": "strategy",
+          "title": "APEC 2027: Việt Nam trước cơ hội bứt phá trong chuỗi giá trị toàn cầu",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/apec-2027-viet-nam-truoc-co-hoi-but-pha-trong-chuoi-gia-tri-toan-cau-post1152891.vnp",
+          "observed_at": "2026-12-07T13:06:57+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "08f2bcc3ff38699b",
+          "event_signature": "7678bb8740db091a",
+          "family": "project_execution",
+          "title": "APEC 2027: An Giang chuẩn bị toàn diện về hậu cần, nguồn nhân lực phục vụ",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/apec-2027-an-giang-chuan-bi-toan-dien-ve-hau-can-nguon-nhan-luc-phuc-vu-post1152838.vnp",
+          "observed_at": "2026-12-07T10:19:55+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "99302076371bd3c1",
+          "event_signature": "bc18a7e07dc9ccf6",
+          "family": "strategy",
+          "title": "APEC 2017 - dấu ấn Việt Nam trong định hình hợp tác khu vực, nâng vị thế quốc tế",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/apec-2017-dau-an-viet-nam-trong-dinh-hinh-hop-tac-khu-vuc-nang-vi-the-quoc-te-post1152745.vnp",
+          "observed_at": "2026-12-06T16:06:36+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "d2dae551a93f5d7e",
+          "family": "project_execution",
+          "title": "EVNSPC khởi công 3 công trình lưới điện trung hạ thế phục vụ tổ chức Hội nghị APEC 2027",
+          "publisher": "EVN - Đầu tư xây dựng",
+          "source_url": "https://www.evn.com.vn/d/vi-VN/news/EVNSPC-khoi-cong-3-cong-trinh-luoi-dien-trung-ha-the-phuc-vu-to-chuc-Hoi-nghi-APEC-2027-60-13-510528",
+          "observed_at": "2026-12-04T07:55:18.578467+00:00",
+          "categories": [
+            "infrastructure",
+            "energy"
+          ],
+          "geography": [],
+          "quality": "candidate",
+          "origin": "official_headline_discovery",
+          "evidence_grade": "official_headline_discovery"
+        }
+      ],
+      "investigation_questions": [
+        "Các bằng chứng này có thật sự độc lập hay chỉ là nhiều bài viết về cùng một sự kiện?",
+        "Entity này đang nhận lợi ích trực tiếp, chịu chi phí, hay chỉ xuất hiện cạnh dòng tiền lớn?",
+        "Có bằng chứng vận hành/CAPEX/khách hàng/doanh thu nào xác nhận câu chuyện không?",
+        "Nếu hiện chỉ là media discovery, nguồn primary nào cần mở để xác minh?",
+        "Điều gì phải xảy ra để thesis bị hạ cấp?",
+        "Người nhìn từ tài chính, kinh doanh, nghề nghiệp hoặc công nghệ có thể rút ra câu hỏi nghiên cứu nào khác nhau?"
+      ],
+      "do_not_infer": [
+        "convergence không đồng nghĩa cơ hội đầu tư",
+        "xuất hiện nhiều không đồng nghĩa được ưu ái hoặc chắc chắn hưởng lợi",
+        "media discovery không phải bằng chứng primary",
+        "auto-discovered entity chỉ là candidate tên tổ chức, không phải xác nhận pháp nhân",
+        "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
+        "procurement được giới hạn trọng số và không thể tự tạo high convergence"
+      ],
+      "official_headline_discovery_count": 1,
+      "verified_evidence_families": [],
+      "discovery_evidence_families": [
+        "operating",
+        "project_execution",
+        "strategy"
+      ],
+      "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
+    },
+    {
+      "entity_id": "thaco_group",
+      "label": "THACO",
+      "entity_type": "business_group",
+      "entity_origin": "curated_registry",
+      "status": "discovery_convergence",
+      "convergence_score": 13,
+      "why_now": "THACO đang xuất hiện trong nhiều loại câu chuyện kinh tế từ media discovery. Đây là tín hiệu 'đừng bỏ qua', nhưng chưa được nâng cấp cho tới khi có nguồn primary/official xác nhận.",
       "evidence_families": [
         "capital",
-        "labor",
         "operating",
-        "policy",
-        "strategy"
+        "project_execution"
       ],
       "independent_publishers": [
         "Tuổi Trẻ Kinh doanh",
         "VnExpress Kinh doanh"
       ],
-      "event_count": 5,
+      "event_count": 6,
       "primary_evidence_count": 0,
-      "media_evidence_count": 5,
-      "newest_evidence_age_days": 5,
+      "media_evidence_count": 6,
+      "newest_evidence_age_days": 0,
       "anomaly_flags": [
+        "capital_execution_alignment",
         "media_only_needs_primary_verification"
       ],
       "theme_context": [],
       "regional_context": [],
       "evidence": [
         {
-          "id": "413f43ad22adf5fc",
-          "event_signature": "bd83a892a941683e",
-          "family": "capital",
-          "title": "PNJ còn 8.300 tỷ đồng hàng tồn kho để xử lý thu đổi",
-          "publisher": "VnExpress Kinh doanh",
-          "source_url": "https://vnexpress.net/pnj-con-8-300-ty-dong-hang-ton-kho-de-xu-ly-thu-doi-5151493.html",
-          "observed_at": "2026-12-02T08:19:35+00:00",
+          "id": "29148c284728d902",
+          "event_signature": "560113f80ea42e06",
+          "family": "project_execution",
+          "title": "THACO muốn 'bơm' 43.500 tỉ đồng xây dựng xã biên giới kiểu mẫu",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/thaco-muon-bom-43500-ti-dong-xay-dung-xa-bien-gioi-kieu-mau-100261208215157266.htm",
+          "observed_at": "2026-12-08T18:24:22.726822+00:00",
           "categories": [],
           "geography": [],
           "quality": "media_discovery",
@@ -2491,27 +2386,13 @@
           "evidence_grade": "media_discovery"
         },
         {
-          "id": "7cac98afa6448325",
-          "event_signature": "54cfcc008a5db98c",
-          "family": "policy",
-          "title": "PNJ chuyển sang thu đổi kim cương theo giá thị trường",
-          "publisher": "VnExpress Kinh doanh",
-          "source_url": "https://vnexpress.net/pnj-chuyen-sang-thu-doi-kim-cuong-theo-gia-thi-truong-5150875.html",
-          "observed_at": "2026-12-01T03:10:54+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "6379c1525db79ba2",
-          "event_signature": "d43eb371cc2355d0",
+          "id": "d5c35145587eb49d",
+          "event_signature": "3e1084499209dafb",
           "family": "operating",
-          "title": "PNJ cho đổi vàng sang kim cương nhưng không cho đổi kim cương sang vàng",
+          "title": "Chuối trồng ra không đủ bán, Thaco mang 'công thức' nông nghiệp quy mô lớn về Việt Nam",
           "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/pnj-cho-doi-vang-sang-kim-cuong-nhung-khong-cho-doi-kim-cuong-sang-vang-100261121124159341.htm",
-          "observed_at": "2026-11-22T19:39:43.381470+00:00",
+          "source_url": "https://tuoitre.vn/chuoi-trong-ra-khong-du-ban-thaco-mang-cong-thuc-nong-nghiep-quy-mo-lon-ve-viet-nam-100261125123610183.htm",
+          "observed_at": "2026-11-26T08:17:02.099785+00:00",
           "categories": [],
           "geography": [],
           "quality": "media_discovery",
@@ -2519,13 +2400,13 @@
           "evidence_grade": "media_discovery"
         },
         {
-          "id": "e7b2cc51c4f8b997",
-          "event_signature": "fa64f1e7596c0107",
-          "family": "labor",
-          "title": "PNJ dự kiến thay hơn một nửa ban giám đốc, cắt giảm 30% chi phí nhân sự",
+          "id": "3bc03bec216f1d3e",
+          "event_signature": "7a56b3eb1e72c915",
+          "family": "capital",
+          "title": "THACO AGRI tăng vốn 'khủng' trước khi 'đại gia' 'Khoa Khàn' làm chủ tịch",
           "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/pnj-du-kien-thay-hon-mot-nua-ban-giam-doc-cat-giam-30-chi-phi-nhan-su-100261121144303819.htm",
-          "observed_at": "2026-11-22T19:39:43.381470+00:00",
+          "source_url": "https://tuoitre.vn/thaco-agri-tang-von-khung-truoc-khi-dai-gia-khoa-khan-lam-chu-tich-100261122143518122.htm",
+          "observed_at": "2026-11-23T07:37:22.196810+00:00",
           "categories": [],
           "geography": [],
           "quality": "media_discovery",
@@ -2533,13 +2414,41 @@
           "evidence_grade": "media_discovery"
         },
         {
-          "id": "e2be101b99b7956c",
-          "event_signature": "c3a9040b49e120a8",
-          "family": "strategy",
-          "title": "PNJ trả tiền mua lại vàng trong một ngày, kim cương vẫn chờ 4 tháng",
+          "id": "ffea16c9b1f2e060",
+          "event_signature": "7213abc1c1362546",
+          "family": "capital",
+          "title": "Công ty ông Trần Bá Dương trả lãi trái phiếu 12,5% một năm",
           "publisher": "VnExpress Kinh doanh",
-          "source_url": "https://vnexpress.net/pnj-tra-tien-mua-lai-vang-trong-mot-ngay-kim-cuong-van-cho-4-thang-5147256.html",
-          "observed_at": "2026-11-20T22:00:00+00:00",
+          "source_url": "https://vnexpress.net/cong-ty-ong-tran-ba-duong-tra-lai-trai-phieu-12-5-mot-nam-5147939.html",
+          "observed_at": "2026-11-23T05:35:52+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "92ccda410d611c27",
+          "event_signature": "8dc8914c302ae993",
+          "family": "operating",
+          "title": "Ông Trần Bá Dương: Trồng chuối có thể mang lại tỉ suất lợi nhuận cao gấp 4-6 lần ngành cơ khí",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/ong-tran-ba-duong-trong-chuoi-co-the-mang-lai-ti-suat-loi-nhuan-cao-gap-4-6-lan-nganh-co-khi-100261113112548205.htm",
+          "observed_at": "2026-11-14T06:22:23.923860+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "35b3a3508a523f9b",
+          "event_signature": "0901aebb232f5d29",
+          "family": "operating",
+          "title": "Công ty ông Trần Bá Dương chốt đơn xuất khẩu chuối gần nửa tỷ USD",
+          "publisher": "VnExpress Kinh doanh",
+          "source_url": "https://vnexpress.net/cong-ty-ong-tran-ba-duong-chot-don-xuat-khau-chuoi-gan-nua-ty-usd-5144068.html",
+          "observed_at": "2026-11-12T21:44:48+00:00",
           "categories": [],
           "geography": [],
           "quality": "media_discovery",
@@ -2567,10 +2476,8 @@
       "verified_evidence_families": [],
       "discovery_evidence_families": [
         "capital",
-        "labor",
         "operating",
-        "policy",
-        "strategy"
+        "project_execution"
       ],
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     },
@@ -2594,7 +2501,7 @@
       "event_count": 5,
       "primary_evidence_count": 0,
       "media_evidence_count": 5,
-      "newest_evidence_age_days": 7,
+      "newest_evidence_age_days": 8,
       "anomaly_flags": [
         "capital_execution_alignment",
         "strategy_execution_alignment",
@@ -2723,7 +2630,7 @@
       "event_count": 13,
       "primary_evidence_count": 0,
       "media_evidence_count": 3,
-      "newest_evidence_age_days": 3,
+      "newest_evidence_age_days": 4,
       "anomaly_flags": [
         "policy_execution_alignment",
         "capital_execution_alignment",
@@ -2918,7 +2825,7 @@
       "event_count": 3,
       "primary_evidence_count": 0,
       "media_evidence_count": 2,
-      "newest_evidence_age_days": 18,
+      "newest_evidence_age_days": 19,
       "anomaly_flags": [
         "persistent_multi_period_attention"
       ],
@@ -3024,6 +2931,18 @@
       "reason": "geography_belongs_in_regional_radar"
     },
     {
+      "entity_id": "auto-điện-biên-8a6161e5",
+      "label": "Điện Biên",
+      "entity_type": "location",
+      "reason": "geography_belongs_in_regional_radar"
+    },
+    {
+      "entity_id": "auto-gia-lai-f5d3ac1a",
+      "label": "Gia Lai",
+      "entity_type": "location",
+      "reason": "geography_belongs_in_regional_radar"
+    },
+    {
       "entity_id": "auto-bắc-ninh-a1c0d701",
       "label": "Bắc Ninh",
       "entity_type": "location",
@@ -3032,12 +2951,6 @@
     {
       "entity_id": "auto-quảng-trị-3b0b65db",
       "label": "Quảng Trị",
-      "entity_type": "location",
-      "reason": "geography_belongs_in_regional_radar"
-    },
-    {
-      "entity_id": "auto-lào-cai-a70f5b43",
-      "label": "Lào Cai",
       "entity_type": "location",
       "reason": "geography_belongs_in_regional_radar"
     },
@@ -3054,14 +2967,14 @@
       "reason": "geography_belongs_in_regional_radar"
     },
     {
-      "entity_id": "auto-lâm-đồng-2efb3e17",
-      "label": "Lâm Đồng",
+      "entity_id": "auto-đà-nẵng-93ee49dd",
+      "label": "Đà Nẵng",
       "entity_type": "location",
       "reason": "geography_belongs_in_regional_radar"
     },
     {
-      "entity_id": "auto-đà-nẵng-93ee49dd",
-      "label": "Đà Nẵng",
+      "entity_id": "auto-lâm-đồng-2efb3e17",
+      "label": "Lâm Đồng",
       "entity_type": "location",
       "reason": "geography_belongs_in_regional_radar"
     }
