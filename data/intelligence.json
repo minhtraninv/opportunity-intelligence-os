@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T18:23:03.970155+00:00",
+    "generated_at": "2026-12-09T11:19:52.713326+00:00",
     "status": "active",
-    "history_days": 101,
+    "history_days": 102,
     "required_history_days": 14,
     "recent_window_days": 7,
     "baseline_window_days": 21,
@@ -11,10 +11,10 @@
   "category_changes": [
     {
       "category": "labor",
-      "recent_7d": 9,
-      "baseline_21d": 23,
-      "baseline_expected_7d": 7.7,
-      "delta_pct": 17,
+      "recent_7d": 7,
+      "baseline_21d": 24,
+      "baseline_expected_7d": 8.0,
+      "delta_pct": -12,
       "trend": "stable",
       "confidence": 100,
       "source_diversity_7d": 3,
@@ -22,10 +22,10 @@
     },
     {
       "category": "sme",
-      "recent_7d": 17,
-      "baseline_21d": 49,
-      "baseline_expected_7d": 16.3,
-      "delta_pct": 4,
+      "recent_7d": 15,
+      "baseline_21d": 48,
+      "baseline_expected_7d": 16.0,
+      "delta_pct": -6,
       "trend": "stable",
       "confidence": 93,
       "source_diversity_7d": 2,
@@ -45,11 +45,11 @@
     {
       "category": "infrastructure",
       "recent_7d": 2,
-      "baseline_21d": 7,
-      "baseline_expected_7d": 2.3,
-      "delta_pct": -14,
+      "baseline_21d": 6,
+      "baseline_expected_7d": 2.0,
+      "delta_pct": 0,
       "trend": "stable",
-      "confidence": 71,
+      "confidence": 69,
       "source_diversity_7d": 2,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
@@ -66,35 +66,35 @@
     },
     {
       "category": "policy",
-      "recent_7d": 1,
-      "baseline_21d": 7,
-      "baseline_expected_7d": 2.3,
-      "delta_pct": -57,
-      "trend": "stable",
-      "confidence": 55,
-      "source_diversity_7d": 1,
-      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
-    },
-    {
-      "category": "monetary",
-      "recent_7d": 3,
-      "baseline_21d": 5,
-      "baseline_expected_7d": 1.7,
-      "delta_pct": null,
-      "trend": "insufficient_sample",
-      "confidence": 69,
-      "source_diversity_7d": 2,
-      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
+      "recent_7d": 0,
+      "baseline_21d": 8,
+      "baseline_expected_7d": 2.7,
+      "delta_pct": -100,
+      "trend": "cooling",
+      "confidence": 56,
+      "source_diversity_7d": 0,
+      "explanation": "Tần suất candidate events giảm: 0 trong 7 ngày so với baseline 2.7."
     },
     {
       "category": "fdi_industrial",
-      "recent_7d": 3,
-      "baseline_21d": 2,
-      "baseline_expected_7d": 0.7,
+      "recent_7d": 4,
+      "baseline_21d": 1,
+      "baseline_expected_7d": 0.3,
       "delta_pct": null,
       "trend": "insufficient_sample",
       "confidence": 63,
       "source_diversity_7d": 2,
+      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
+    },
+    {
+      "category": "monetary",
+      "recent_7d": 2,
+      "baseline_21d": 4,
+      "baseline_expected_7d": 1.3,
+      "delta_pct": null,
+      "trend": "insufficient_sample",
+      "confidence": 55,
+      "source_diversity_7d": 1,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
@@ -122,11 +122,11 @@
     {
       "category": "data_ai",
       "recent_7d": 0,
-      "baseline_21d": 4,
-      "baseline_expected_7d": 1.3,
+      "baseline_21d": 3,
+      "baseline_expected_7d": 1.0,
       "delta_pct": null,
       "trend": "insufficient_sample",
-      "confidence": 48,
+      "confidence": 46,
       "source_diversity_7d": 0,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
@@ -144,16 +144,36 @@
     {
       "category": "consumer_services",
       "recent_7d": 0,
-      "baseline_21d": 1,
-      "baseline_expected_7d": 0.3,
+      "baseline_21d": 0,
+      "baseline_expected_7d": 0.0,
       "delta_pct": null,
       "trend": "insufficient_sample",
-      "confidence": 42,
+      "confidence": 40,
       "source_diversity_7d": 0,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     }
   ],
   "top_new_events": [
+    {
+      "id": "650ace2663e728d8",
+      "source_id": "evn-system",
+      "publisher": "EVN - Vận hành hệ thống điện",
+      "title": "“Trao đổi giải pháp giảm phát thải các-bon trong công nghiệp và dân dụng 2026”",
+      "url": "https://www.evn.com.vn/d/vi-VN/news/Trao-doi-giai-phap-giam-phat-thai-cac-bon-trong-cong-nghiep-va-dan-dung-2026-60-635-510615",
+      "categories": [
+        "fdi_industrial"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "market_data",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2026
+      ],
+      "first_seen_at": "2026-12-09T11:19:52.713326+00:00"
+    },
     {
       "id": "47f1958b23a53bb1",
       "source_id": "gov",
@@ -170,7 +190,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-08T18:23:03.970155+00:00"
+      "first_seen_at": "2026-12-08T18:23:03.970155+00:00",
+      "collected_at": "2026-12-08T18:23:03.970155+00:00",
+      "last_seen_at": null
     },
     {
       "id": "6079e40f790b5bed",
@@ -190,7 +212,9 @@
         "Gia Lai"
       ],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-08T18:23:03.970155+00:00"
+      "first_seen_at": "2026-12-08T18:23:03.970155+00:00",
+      "collected_at": "2026-12-08T18:23:03.970155+00:00",
+      "last_seen_at": null
     },
     {
       "id": "c3d501424f6cdc7c",
@@ -209,7 +233,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-08T18:23:03.970155+00:00"
+      "first_seen_at": "2026-12-08T18:23:03.970155+00:00",
+      "collected_at": "2026-12-08T18:23:03.970155+00:00",
+      "last_seen_at": null
     },
     {
       "id": "2f693ee5a1889b3c",
@@ -229,7 +255,9 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-12-08T18:23:03.970155+00:00"
+      "first_seen_at": "2026-12-08T18:23:03.970155+00:00",
+      "collected_at": "2026-12-08T18:23:03.970155+00:00",
+      "last_seen_at": null
     },
     {
       "id": "094119bdcd005493",
@@ -247,7 +275,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-08T18:23:03.970155+00:00"
+      "first_seen_at": "2026-12-08T18:23:03.970155+00:00",
+      "collected_at": "2026-12-08T18:23:03.970155+00:00",
+      "last_seen_at": null
     },
     {
       "id": "64f790038b268aa9",
@@ -268,98 +298,16 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-12-08T18:23:03.970155+00:00"
-    },
-    {
-      "id": "a58bbdb70d097f9a",
-      "source_id": "gov-policy",
-      "publisher": "Chính sách pháp luật - Chính phủ",
-      "title": "Thông tư 32/2026/TT-BNV hướng dẫn xếp lương với người được tuyển dụng, tiếp nhận vào công chức và khi thay đổi vị trí việc làm",
-      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-thong-tu-32-2026-tt-bnv-huong-dan-xep-luong-voi-nguoi-duoc-tuyen-dung-tiep-nhan-vao-cong-chuc-va-khi-thay-doi-vi-tri-viec-lam-119261128101921174.htm",
-      "categories": [
-        "labor"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "hiring",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [
-        2026
-      ],
-      "first_seen_at": "2026-12-08T01:58:54.921128+00:00",
-      "collected_at": "2026-12-08T01:58:54.921128+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "ea6eff4ddd91e86d",
-      "source_id": "business-registry",
-      "publisher": "Cổng ĐKKD Quốc gia",
-      "title": "Thống kê ngày 8/12/2026 về Đăng ký doanh nghiệp",
-      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
-      "categories": [
-        "sme"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "business_formation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [
-        2026
-      ],
-      "first_seen_at": "2026-12-08T01:58:54.921128+00:00",
-      "collected_at": "2026-12-08T01:58:54.921128+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "fc63e984be168158",
-      "source_id": "business-registry",
-      "publisher": "Cổng ĐKKD Quốc gia",
-      "title": "Top 4 ngành nghề kinh doanh ngày 8/12 về Đăng ký doanh nghiệp",
-      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
-      "categories": [
-        "sme"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "business_formation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-08T01:58:54.921128+00:00",
-      "collected_at": "2026-12-08T01:58:54.921128+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "8d1a2c89bd60ff46",
-      "source_id": "evn-invest",
-      "publisher": "EVN - Đầu tư xây dựng",
-      "title": "Đóng điện đường dây 500kV Đức Hòa – Chơn Thành, tăng năng lực truyền tải điện phía Nam",
-      "url": "https://www.evn.com.vn/d/vi-VN/news/Dong-dien-duong-day-500kV-Duc-Hoa-Chon-Thanh-tang-nang-luc-truyen-tai-dien-phia-Nam-60-13-510567",
-      "categories": [
-        "energy"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "market_data",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-08T01:58:54.921128+00:00",
-      "collected_at": "2026-12-08T01:58:54.921128+00:00",
+      "first_seen_at": "2026-12-08T18:23:03.970155+00:00",
+      "collected_at": "2026-12-08T18:23:03.970155+00:00",
       "last_seen_at": null
     }
   ],
   "event_types_7d": {
-    "business_formation": 16,
-    "policy_regulation": 11,
-    "hiring": 6,
-    "market_data": 5,
+    "business_formation": 14,
+    "policy_regulation": 8,
+    "market_data": 6,
+    "hiring": 5,
     "infrastructure_delivery": 1
   },
   "geographies_7d": {
@@ -367,9 +315,9 @@
     "Hải Phòng": 1
   },
   "coverage": {
-    "historical_events": 1534,
-    "candidate_events": 629,
-    "reference_events": 900,
+    "historical_events": 1542,
+    "candidate_events": 630,
+    "reference_events": 907,
     "unique_candidate_sources": 7,
     "source_errors_last_run": 1
   },
