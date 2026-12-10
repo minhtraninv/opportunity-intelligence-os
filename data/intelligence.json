@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T11:19:52.713326+00:00",
+    "generated_at": "2026-12-10T02:59:36.556480+00:00",
     "status": "active",
     "history_days": 102,
     "required_history_days": 14,
@@ -23,9 +23,9 @@
     {
       "category": "sme",
       "recent_7d": 15,
-      "baseline_21d": 48,
-      "baseline_expected_7d": 16.0,
-      "delta_pct": -6,
+      "baseline_21d": 46,
+      "baseline_expected_7d": 15.3,
+      "delta_pct": -2,
       "trend": "stable",
       "confidence": 93,
       "source_diversity_7d": 2,
@@ -43,6 +43,17 @@
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
+      "category": "energy",
+      "recent_7d": 3,
+      "baseline_21d": 9,
+      "baseline_expected_7d": 3.0,
+      "delta_pct": 0,
+      "trend": "stable",
+      "confidence": 77,
+      "source_diversity_7d": 2,
+      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
+    },
+    {
       "category": "infrastructure",
       "recent_7d": 2,
       "baseline_21d": 6,
@@ -51,17 +62,6 @@
       "trend": "stable",
       "confidence": 69,
       "source_diversity_7d": 2,
-      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
-    },
-    {
-      "category": "energy",
-      "recent_7d": 2,
-      "baseline_21d": 9,
-      "baseline_expected_7d": 3.0,
-      "delta_pct": -33,
-      "trend": "stable",
-      "confidence": 55,
-      "source_diversity_7d": 1,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
@@ -88,7 +88,7 @@
     },
     {
       "category": "monetary",
-      "recent_7d": 2,
+      "recent_7d": 3,
       "baseline_21d": 4,
       "baseline_expected_7d": 1.3,
       "delta_pct": null,
@@ -155,6 +155,44 @@
   ],
   "top_new_events": [
     {
+      "id": "34a3d3edc44bc8ed",
+      "source_id": "evn-system",
+      "publisher": "EVN - Vận hành hệ thống điện",
+      "title": "EVN công bố quyết định bổ nhiệm Trưởng ban Quản lý đấu thầu",
+      "url": "https://www.evn.com.vn/d/vi-VN/news/EVN-cong-bo-quyet-dinh-bo-nhiem-Truong-ban-Quan-ly-dau-thau-60-12-510503",
+      "categories": [
+        "energy"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "procurement",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-10T02:59:36.556480+00:00"
+    },
+    {
+      "id": "1cc266af4729fd7d",
+      "source_id": "sbv",
+      "publisher": "Ngân hàng Nhà nước Việt Nam",
+      "title": "Dự thảo Thông tư Hướng dẫn về quản lý ngoại hối đối với hoạt động kinh doanh casino (10/12/2026)",
+      "url": "https://sbv.gov.vn/w/d%E1%BB%B1-th%E1%BA%A3o-th%C3%B4ng-t%C6%B0-h%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-v%E1%BB%81-qu%E1%BA%A3n-l%C3%BD-ngo%E1%BA%A1i-h%E1%BB%91i-%C4%91%E1%BB%91i-v%E1%BB%9Bi-ho%E1%BA%A1t-%C4%91%E1%BB%99ng-kinh-doanh-casino",
+      "categories": [
+        "monetary"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2026
+      ],
+      "first_seen_at": "2026-12-10T02:59:36.556480+00:00"
+    },
+    {
       "id": "650ace2663e728d8",
       "source_id": "evn-system",
       "publisher": "EVN - Vận hành hệ thống điện",
@@ -172,142 +210,17 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-12-09T11:19:52.713326+00:00"
-    },
-    {
-      "id": "47f1958b23a53bb1",
-      "source_id": "gov",
-      "publisher": "Báo Chính phủ",
-      "title": "Kết luận của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Hội nghị toàn quốc về hoàn thiện hệ thống vị trí việc làm, quản lý biên chế",
-      "url": "https://baochinhphu.vn/ket-luan-cua-tong-bi-thu-chu-tich-nuoc-to-lam-tai-hoi-nghi-toan-quoc-ve-hoan-thien-he-thong-vi-tri-viec-lam-quan-ly-bien-che-102261208114859579.htm",
-      "categories": [
-        "labor"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "hiring",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-08T18:23:03.970155+00:00",
-      "collected_at": "2026-12-08T18:23:03.970155+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "6079e40f790b5bed",
-      "source_id": "gov",
-      "publisher": "Báo Chính phủ",
-      "title": "Gia Lai công bố 10 chính sách đột phá thu hút đầu tư, hướng tới trung tâm sản xuất, thương mại có sức cạnh tranh",
-      "url": "https://baochinhphu.vn/gia-lai-cong-bo-10-chinh-sach-dot-pha-thu-hut-dau-tu-huong-toi-trung-tam-san-xuat-thuong-mai-co-suc-canh-tranh-10226120817553581.htm",
-      "categories": [
-        "fdi_industrial"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "policy_regulation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [
-        "Gia Lai"
-      ],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-08T18:23:03.970155+00:00",
-      "collected_at": "2026-12-08T18:23:03.970155+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "c3d501424f6cdc7c",
-      "source_id": "gov-policy",
-      "publisher": "Chính sách pháp luật - Chính phủ",
-      "title": "Kết luận của đồng chí Tổng Bí thư, Chủ tịch nước tại Hội nghị trực tuyến toàn quốc về hoàn thiện hệ thống vị trí việc làm trong hệ thống chính trị gắn với xây dựng đội ngũ cán bộ và quản lý biên chế",
-      "url": "https://xaydungchinhsach.chinhphu.vn/ket-luan-cua-dong-chi-tong-bi-thu-chu-tich-nuoc-tai-hoi-nghi-truc-tuyen-toan-quoc-ve-hoan-thien-he-thong-vi-tri-viec-lam-trong-he-thong-chinh-tri-gan-voi-xay-dung-doi-ngu-can-bo-va-quan-ly-bien-che-119261208115508042.htm",
-      "categories": [
-        "construction",
-        "labor"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "hiring",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-08T18:23:03.970155+00:00",
-      "collected_at": "2026-12-08T18:23:03.970155+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "2f693ee5a1889b3c",
-      "source_id": "business-registry",
-      "publisher": "Cổng ĐKKD Quốc gia",
-      "title": "Thống kê ngày 9/12/2026 về Đăng ký doanh nghiệp",
-      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
-      "categories": [
-        "sme"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "business_formation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [
-        2026
-      ],
-      "first_seen_at": "2026-12-08T18:23:03.970155+00:00",
-      "collected_at": "2026-12-08T18:23:03.970155+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "094119bdcd005493",
-      "source_id": "business-registry",
-      "publisher": "Cổng ĐKKD Quốc gia",
-      "title": "Top 4 ngành nghề kinh doanh ngày 9/12 về Đăng ký doanh nghiệp",
-      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
-      "categories": [
-        "sme"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "business_formation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-08T18:23:03.970155+00:00",
-      "collected_at": "2026-12-08T18:23:03.970155+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "64f790038b268aa9",
-      "source_id": "sbv",
-      "publisher": "Ngân hàng Nhà nước Việt Nam",
-      "title": "NHNN lấy ý kiến dự thảo Thông tư quy định khóa sổ kế toán và lập báo cáo quyết toán năm của Ngân hàng Nhà nước Việt Nam (08/12/2026)",
-      "url": "https://sbv.gov.vn/w/nhnn-l%E1%BA%A5y-%C3%BD-ki%E1%BA%BFn-d%E1%BB%B1-th%E1%BA%A3o-th%C3%B4ng-t%C6%B0-quy-%C4%91%E1%BB%8Bnh-kh%C3%B3a-s%E1%BB%95-k%E1%BA%BF-to%C3%A1n-v%C3%A0-l%E1%BA%ADp-b%C3%A1o-c%C3%A1o-quy%E1%BA%BFt-to%C3%A1n-n%C4%83m-c%E1%BB%A7a-ng%C3%A2n-h%C3%A0ng-nh%C3%A0",
-      "categories": [
-        "monetary",
-        "sme"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "policy_regulation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [
-        2026
-      ],
-      "first_seen_at": "2026-12-08T18:23:03.970155+00:00",
-      "collected_at": "2026-12-08T18:23:03.970155+00:00",
+      "first_seen_at": "2026-12-09T11:19:52.713326+00:00",
+      "collected_at": "2026-12-09T11:19:52.713326+00:00",
       "last_seen_at": null
     }
   ],
   "event_types_7d": {
     "business_formation": 14,
-    "policy_regulation": 8,
+    "policy_regulation": 9,
     "market_data": 6,
     "hiring": 5,
+    "procurement": 1,
     "infrastructure_delivery": 1
   },
   "geographies_7d": {
@@ -315,9 +228,9 @@
     "Hải Phòng": 1
   },
   "coverage": {
-    "historical_events": 1542,
-    "candidate_events": 630,
-    "reference_events": 907,
+    "historical_events": 1545,
+    "candidate_events": 632,
+    "reference_events": 908,
     "unique_candidate_sources": 7,
     "source_errors_last_run": 1
   },
