@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T02:59:36.556480+00:00",
+    "generated_at": "2026-12-10T22:40:23.233908+00:00",
     "status": "active",
-    "history_days": 102,
+    "history_days": 103,
     "required_history_days": 14,
     "recent_window_days": 7,
     "baseline_window_days": 21,
@@ -10,22 +10,22 @@
   },
   "category_changes": [
     {
-      "category": "labor",
-      "recent_7d": 7,
-      "baseline_21d": 24,
-      "baseline_expected_7d": 8.0,
-      "delta_pct": -12,
+      "category": "sme",
+      "recent_7d": 15,
+      "baseline_21d": 44,
+      "baseline_expected_7d": 14.7,
+      "delta_pct": 2,
       "trend": "stable",
-      "confidence": 100,
-      "source_diversity_7d": 3,
+      "confidence": 93,
+      "source_diversity_7d": 2,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
-      "category": "sme",
-      "recent_7d": 15,
-      "baseline_21d": 46,
-      "baseline_expected_7d": 15.3,
-      "delta_pct": -2,
+      "category": "labor",
+      "recent_7d": 6,
+      "baseline_21d": 25,
+      "baseline_expected_7d": 8.3,
+      "delta_pct": -28,
       "trend": "stable",
       "confidence": 93,
       "source_diversity_7d": 2,
@@ -33,12 +33,12 @@
     },
     {
       "category": "construction",
-      "recent_7d": 3,
+      "recent_7d": 4,
       "baseline_21d": 14,
       "baseline_expected_7d": 4.7,
-      "delta_pct": -36,
+      "delta_pct": -14,
       "trend": "stable",
-      "confidence": 87,
+      "confidence": 89,
       "source_diversity_7d": 2,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
@@ -54,17 +54,6 @@
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
-      "category": "infrastructure",
-      "recent_7d": 2,
-      "baseline_21d": 6,
-      "baseline_expected_7d": 2.0,
-      "delta_pct": 0,
-      "trend": "stable",
-      "confidence": 69,
-      "source_diversity_7d": 2,
-      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
-    },
-    {
       "category": "policy",
       "recent_7d": 0,
       "baseline_21d": 8,
@@ -74,6 +63,17 @@
       "confidence": 56,
       "source_diversity_7d": 0,
       "explanation": "Tần suất candidate events giảm: 0 trong 7 ngày so với baseline 2.7."
+    },
+    {
+      "category": "infrastructure",
+      "recent_7d": 2,
+      "baseline_21d": 4,
+      "baseline_expected_7d": 1.3,
+      "delta_pct": null,
+      "trend": "insufficient_sample",
+      "confidence": 65,
+      "source_diversity_7d": 2,
+      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
       "category": "fdi_industrial",
@@ -88,9 +88,9 @@
     },
     {
       "category": "monetary",
-      "recent_7d": 3,
-      "baseline_21d": 4,
-      "baseline_expected_7d": 1.3,
+      "recent_7d": 2,
+      "baseline_21d": 5,
+      "baseline_expected_7d": 1.7,
       "delta_pct": null,
       "trend": "insufficient_sample",
       "confidence": 55,
@@ -155,6 +155,62 @@
   ],
   "top_new_events": [
     {
+      "id": "d612fa6da0df0ce2",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Quy định mới về xây dựng, quản lý và khai thác Cơ sở dữ liệu về di cư",
+      "url": "https://baochinhphu.vn/quy-dinh-moi-ve-xay-dung-quan-ly-va-khai-thac-co-so-du-lieu-ve-di-cu-102261210121410892.htm",
+      "categories": [
+        "construction"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-10T22:40:23.233908+00:00"
+    },
+    {
+      "id": "967cefe76dc33ace",
+      "source_id": "business-registry",
+      "publisher": "Cổng ĐKKD Quốc gia",
+      "title": "Thống kê ngày 11/12/2026 về Đăng ký doanh nghiệp",
+      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
+      "categories": [
+        "sme"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "business_formation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2026
+      ],
+      "first_seen_at": "2026-12-10T22:40:23.233908+00:00"
+    },
+    {
+      "id": "164190787d55e0bd",
+      "source_id": "business-registry",
+      "publisher": "Cổng ĐKKD Quốc gia",
+      "title": "Top 4 ngành nghề kinh doanh ngày 11/12 về Đăng ký doanh nghiệp",
+      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
+      "categories": [
+        "sme"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "business_formation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-10T22:40:23.233908+00:00"
+    },
+    {
       "id": "34a3d3edc44bc8ed",
       "source_id": "evn-system",
       "publisher": "EVN - Vận hành hệ thống điện",
@@ -170,7 +226,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-10T02:59:36.556480+00:00"
+      "first_seen_at": "2026-12-10T02:59:36.556480+00:00",
+      "collected_at": "2026-12-10T02:59:36.556480+00:00",
+      "last_seen_at": null
     },
     {
       "id": "1cc266af4729fd7d",
@@ -190,34 +248,14 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-12-10T02:59:36.556480+00:00"
-    },
-    {
-      "id": "650ace2663e728d8",
-      "source_id": "evn-system",
-      "publisher": "EVN - Vận hành hệ thống điện",
-      "title": "“Trao đổi giải pháp giảm phát thải các-bon trong công nghiệp và dân dụng 2026”",
-      "url": "https://www.evn.com.vn/d/vi-VN/news/Trao-doi-giai-phap-giam-phat-thai-cac-bon-trong-cong-nghiep-va-dan-dung-2026-60-635-510615",
-      "categories": [
-        "fdi_industrial"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "market_data",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [
-        2026
-      ],
-      "first_seen_at": "2026-12-09T11:19:52.713326+00:00",
-      "collected_at": "2026-12-09T11:19:52.713326+00:00",
+      "first_seen_at": "2026-12-10T02:59:36.556480+00:00",
+      "collected_at": "2026-12-10T02:59:36.556480+00:00",
       "last_seen_at": null
     }
   ],
   "event_types_7d": {
     "business_formation": 14,
-    "policy_regulation": 9,
+    "policy_regulation": 8,
     "market_data": 6,
     "hiring": 5,
     "procurement": 1,
@@ -228,9 +266,9 @@
     "Hải Phòng": 1
   },
   "coverage": {
-    "historical_events": 1545,
-    "candidate_events": 632,
-    "reference_events": 908,
+    "historical_events": 1560,
+    "candidate_events": 635,
+    "reference_events": 920,
     "unique_candidate_sources": 7,
     "source_errors_last_run": 1
   },
