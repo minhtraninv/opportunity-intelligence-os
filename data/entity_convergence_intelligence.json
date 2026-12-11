@@ -1,23 +1,23 @@
 {
   "meta": {
     "version": "2.7.0",
-    "generated_at": "2026-12-10T22:41:54.616658+00:00",
+    "generated_at": "2026-12-11T15:05:14.948112+00:00",
     "mode": "open_world_cross_domain_entity_convergence",
     "principle": "unknown_entities_may_enter_but_importance_requires_independent_evidence",
     "trust_patch": "3.0.1",
-    "trust_hardened_at": "2026-12-10T22:41:55.128243+00:00"
+    "trust_hardened_at": "2026-12-11T15:05:15.450259+00:00"
   },
   "thesis": "Entity Convergence không còn bị giới hạn bởi danh sách biết trước: candidate mới có thể tự xuất hiện từ dòng tin. Media giúp giảm blind spot; high convergence vẫn cần primary evidence. Mục tiêu là 'đừng bỏ qua', không phải 'hãy mua/làm'.",
   "coverage": {
     "registry_entities": 11,
     "auto_discovered_entities": 100,
     "candidate_entities_total": 111,
-    "observed_entities": 61,
-    "observed_auto_entities": 50,
+    "observed_entities": 63,
+    "observed_auto_entities": 52,
     "high_convergence": 0,
     "converging": 0,
     "discovery_convergence": 24,
-    "watch": 26,
+    "watch": 28,
     "window_days": 120,
     "public_verified_entities": 0,
     "discovery_candidates": 17,
@@ -50,7 +50,7 @@
       "event_count": 8,
       "primary_evidence_count": 0,
       "media_evidence_count": 8,
-      "newest_evidence_age_days": 0,
+      "newest_evidence_age_days": 1,
       "anomaly_flags": [
         "capital_execution_alignment",
         "strategy_execution_alignment",
@@ -563,6 +563,126 @@
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     },
     {
+      "entity_id": "long_thanh_airport",
+      "label": "Cảng hàng không quốc tế Long Thành",
+      "entity_type": "strategic_project",
+      "entity_origin": "curated_registry",
+      "status": "discovery_convergence",
+      "convergence_score": 18,
+      "why_now": "Cảng hàng không quốc tế Long Thành đã có ít nhất hai loại bằng chứng khác nhau cùng chỉ tới, trong đó có evidence primary. Cần kiểm tra đây là thay đổi cấu trúc hay chỉ là nhiều biểu hiện của cùng một sự kiện.",
+      "evidence_families": [
+        "policy",
+        "project_execution"
+      ],
+      "independent_publishers": [
+        "Chính sách pháp luật - Chính phủ",
+        "Tuổi Trẻ Kinh doanh",
+        "VietnamPlus Kinh tế",
+        "VnExpress Kinh doanh"
+      ],
+      "event_count": 4,
+      "primary_evidence_count": 0,
+      "media_evidence_count": 3,
+      "newest_evidence_age_days": 0,
+      "anomaly_flags": [
+        "policy_execution_alignment",
+        "persistent_multi_period_attention"
+      ],
+      "theme_context": [
+        {
+          "theme_id": "logistics_trade",
+          "label": "logistics_trade",
+          "score": null,
+          "status": null
+        }
+      ],
+      "regional_context": [],
+      "evidence": [
+        {
+          "id": "85640c53739322e6",
+          "event_signature": "88be2f5e4814b15c",
+          "family": "project_execution",
+          "title": "Sân bay Long Thành cùng cảng biển làm hạt nhân phát triển logistics phía nam",
+          "publisher": "VnExpress Kinh doanh",
+          "source_url": "https://vnexpress.net/san-bay-long-thanh-cung-cang-bien-lam-hat-nhan-phat-trien-logistics-phia-nam-5155021.html",
+          "observed_at": "2026-12-11T10:22:38+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "2e4485df228d302a",
+          "event_signature": "dab0cb61248061f2",
+          "family": "project_execution",
+          "title": "Sân bay Long Thành lùi khai thác tác động ra sao tới ACV, SCS, Vietjet...?",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/san-bay-long-thanh-lui-khai-thac-tac-dong-ra-sao-toi-acv-scs-vietjet-100261209155632333.htm",
+          "observed_at": "2026-12-10T22:41:31.653483+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "a79e9dd89dd754c8",
+          "event_signature": "20d89fd2eda72247",
+          "family": "project_execution",
+          "title": "Đồng Nai thông qua chủ trương thành lập Khu kinh tế đặc biệt Long Thành",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/dong-nai-thong-qua-chu-truong-thanh-lap-khu-kinh-te-dac-biet-long-thanh-post1153540.vnp",
+          "observed_at": "2026-12-09T17:09:34+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "e6dcd3748a139401",
+          "family": "policy",
+          "title": "Quy định mức giá dịch vụ phục vụ hành khách tại Cảng hàng không quốc tế Long Thành",
+          "publisher": "Chính sách pháp luật - Chính phủ",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-muc-gia-dich-vu-phuc-vu-hanh-khach-tai-cang-hang-khong-quoc-te-long-thanh-119260929171329073.htm",
+          "observed_at": "2026-09-29T12:51:54.496115+00:00",
+          "categories": [
+            "logistics"
+          ],
+          "geography": [
+            "Đồng Nai"
+          ],
+          "quality": "candidate",
+          "origin": "official_headline_discovery",
+          "evidence_grade": "official_headline_discovery"
+        }
+      ],
+      "investigation_questions": [
+        "Các bằng chứng này có thật sự độc lập hay chỉ là nhiều bài viết về cùng một sự kiện?",
+        "Entity này đang nhận lợi ích trực tiếp, chịu chi phí, hay chỉ xuất hiện cạnh dòng tiền lớn?",
+        "Có bằng chứng vận hành/CAPEX/khách hàng/doanh thu nào xác nhận câu chuyện không?",
+        "Nếu hiện chỉ là media discovery, nguồn primary nào cần mở để xác minh?",
+        "Điều gì phải xảy ra để thesis bị hạ cấp?",
+        "Người nhìn từ tài chính, kinh doanh, nghề nghiệp hoặc công nghệ có thể rút ra câu hỏi nghiên cứu nào khác nhau?"
+      ],
+      "do_not_infer": [
+        "convergence không đồng nghĩa cơ hội đầu tư",
+        "xuất hiện nhiều không đồng nghĩa được ưu ái hoặc chắc chắn hưởng lợi",
+        "media discovery không phải bằng chứng primary",
+        "auto-discovered entity chỉ là candidate tên tổ chức, không phải xác nhận pháp nhân",
+        "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
+        "procurement được giới hạn trọng số và không thể tự tạo high convergence"
+      ],
+      "official_headline_discovery_count": 1,
+      "verified_evidence_families": [],
+      "discovery_evidence_families": [
+        "policy",
+        "project_execution"
+      ],
+      "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
+    },
+    {
       "entity_id": "auto-luật-kinh-814f8eb5",
       "label": "Luật Kinh",
       "entity_type": "organization_candidate",
@@ -583,7 +703,7 @@
       "event_count": 4,
       "primary_evidence_count": 0,
       "media_evidence_count": 2,
-      "newest_evidence_age_days": 18,
+      "newest_evidence_age_days": 19,
       "anomaly_flags": [
         "policy_execution_alignment",
         "persistent_multi_period_attention"
@@ -701,7 +821,7 @@
         "Tuổi Trẻ Kinh doanh",
         "VnExpress Kinh doanh"
       ],
-      "event_count": 9,
+      "event_count": 11,
       "primary_evidence_count": 0,
       "media_evidence_count": 8,
       "newest_evidence_age_days": 0,
@@ -713,6 +833,48 @@
       "theme_context": [],
       "regional_context": [],
       "evidence": [
+        {
+          "id": "d6edd5c8da5f63d9",
+          "event_signature": "64d61db1757714d9",
+          "family": "strategy",
+          "title": "Tập đoàn Mitsubishi của Nhật Bản trở thành cổ đông Masan Consumer",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/tap-doan-mitsubishi-cua-nhat-ban-tro-thanh-co-dong-masan-consumer-100261211112220665.htm",
+          "observed_at": "2026-12-11T15:04:59.004291+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "e5fd3103bc7deca1",
+          "event_signature": "0f4ac1fbed57dfaf",
+          "family": "project_execution",
+          "title": "WinMart giảm giá thực phẩm tươi sống, thêm lựa chọn tiết kiệm dịp cuối năm",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/winmart-giam-gia-thuc-pham-tuoi-song-them-lua-chon-tiet-kiem-dip-cuoi-nam-100261210175332368.htm",
+          "observed_at": "2026-12-11T15:04:59.004291+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "a45cc679f20f7613",
+          "event_signature": "ddea790b280669a4",
+          "family": "capital",
+          "title": "Mitsubishi rót vốn vào hệ sinh thái của tỷ phú Nguyễn Đăng Quang",
+          "publisher": "VnExpress Kinh doanh",
+          "source_url": "https://vnexpress.net/mitsubishi-rot-von-vao-he-sinh-thai-cua-ty-phu-nguyen-dang-quang-5154955.html",
+          "observed_at": "2026-12-11T03:28:13+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
         {
           "id": "dd68a23a201054fb",
           "event_signature": "a6555934bbb61a21",
@@ -782,48 +944,6 @@
           "quality": "media_discovery",
           "origin": "media_discovery",
           "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "c5bab931b14bce7b",
-          "event_signature": "2d6ad5019a217075",
-          "family": "project_execution",
-          "title": "Cửa hàng tiện lợi 24/7 mở rộng không gian tiêu dùng đô thị",
-          "publisher": "Thanh Niên Kinh tế",
-          "source_url": "https://thanhnien.vn/cua-hang-tien-loi-24-7-mo-rong-khong-gian-tieu-dung-do-thi-185261127150454854.htm",
-          "observed_at": "2026-11-27T07:55:00+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "afabcd2c79c9f6a4",
-          "event_signature": "50e7de9c77ea3f26",
-          "family": "operating",
-          "title": "Masan tăng tốc về đích năm 2026 với đà tăng trưởng trên toàn hệ sinh thái",
-          "publisher": "Thanh Niên Kinh tế",
-          "source_url": "https://thanhnien.vn/masan-tang-toc-ve-dich-nam-2026-voi-da-tang-truong-tren-toan-he-sinh-thai-185261126162146222.htm",
-          "observed_at": "2026-11-27T01:00:00+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "0a743c0396730ae2",
-          "event_signature": "5b885be5e3ccf10c",
-          "family": "strategy",
-          "title": "Masan đưa chuỗi WiN ON gia nhập ‘đường đua’ cửa hàng tiện lợi",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/masan-dua-chuoi-win-on-gia-nhap-duong-dua-cua-hang-tien-loi-100261125221833506.htm",
-          "observed_at": "2026-11-26T08:17:02.099785+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
         }
       ],
       "investigation_questions": [
@@ -874,7 +994,7 @@
       "event_count": 8,
       "primary_evidence_count": 0,
       "media_evidence_count": 8,
-      "newest_evidence_age_days": 1,
+      "newest_evidence_age_days": 2,
       "anomaly_flags": [
         "strategy_execution_alignment",
         "media_only_needs_primary_verification"
@@ -1043,7 +1163,7 @@
       "event_count": 7,
       "primary_evidence_count": 0,
       "media_evidence_count": 7,
-      "newest_evidence_age_days": 1,
+      "newest_evidence_age_days": 2,
       "anomaly_flags": [
         "media_only_needs_primary_verification"
       ],
@@ -1177,150 +1297,6 @@
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     },
     {
-      "entity_id": "auto-vietcombank-23e586d9",
-      "label": "Vietcombank",
-      "entity_type": "organization_candidate",
-      "entity_origin": "auto_discovered",
-      "status": "discovery_convergence",
-      "convergence_score": 17,
-      "why_now": "Vietcombank đang xuất hiện trong nhiều loại câu chuyện kinh tế từ media discovery. Đây là tín hiệu 'đừng bỏ qua', nhưng chưa được nâng cấp cho tới khi có nguồn primary/official xác nhận.",
-      "evidence_families": [
-        "capital",
-        "labor",
-        "operating",
-        "policy",
-        "project_execution"
-      ],
-      "independent_publishers": [
-        "Thanh Niên Kinh tế",
-        "Tuổi Trẻ Kinh doanh",
-        "VietnamPlus Kinh tế"
-      ],
-      "event_count": 6,
-      "primary_evidence_count": 0,
-      "media_evidence_count": 6,
-      "newest_evidence_age_days": 5,
-      "anomaly_flags": [
-        "policy_execution_alignment",
-        "capital_execution_alignment",
-        "media_only_needs_primary_verification"
-      ],
-      "theme_context": [],
-      "regional_context": [],
-      "evidence": [
-        {
-          "id": "f94ccc8baa72e09d",
-          "event_signature": "24bbe04e7afefa56",
-          "family": "capital",
-          "title": "Vietcombank dự kiến huy động hơn 17.800 tỷ đồng từ phát hành riêng lẻ",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/vietcombank-du-kien-huy-dong-hon-17800-ty-dong-tu-phat-hanh-rieng-le-post1152571.vnp",
-          "observed_at": "2026-12-05T11:40:17+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "54686c65682ad20b",
-          "event_signature": "c6617e36111a2831",
-          "family": "operating",
-          "title": "Vietcombank dành 1.360 vé Fan Meeting và đặc quyền Soundcheck tại TP.HCM cho khách hàng",
-          "publisher": "Thanh Niên Kinh tế",
-          "source_url": "https://thanhnien.vn/vietcombank-danh-1360-ve-fan-meeting-va-dac-quyen-soundcheck-tai-tphcm-cho-khach-hang-185261201142133096.htm",
-          "observed_at": "2026-12-01T07:12:00+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "be2479d74925b9dc",
-          "event_signature": "5ff0ffc48d639837",
-          "family": "project_execution",
-          "title": "Vietcombank và KN Holdings ký kết thỏa thuận hợp tác toàn diện",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/vietcombank-va-kn-holdings-ky-ket-thoa-thuan-hop-tac-toan-dien-post1150707.vnp",
-          "observed_at": "2026-11-26T15:34:07+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "dd3196e8bb17d305",
-          "event_signature": "302cbc0519d54b3a",
-          "family": "policy",
-          "title": "Vietcombank ra mắt ứng dụng thanh toán đa phương thức, quản trị kinh doanh VCB Merchant Up",
-          "publisher": "Thanh Niên Kinh tế",
-          "source_url": "https://thanhnien.vn/vietcombank-ra-mat-ung-dung-thanh-toan-da-phuong-thuc-quan-tri-kinh-doanh-vcb-merchant-up-185261125162830373.htm",
-          "observed_at": "2026-11-25T09:23:00+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "e45ff8c83eb830b9",
-          "event_signature": "eb11bf6c86640684",
-          "family": "labor",
-          "title": "Vietcombank ra mắt ứng dụng thanh toán và quản lý doanh thu",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/vietcombank-ra-mat-ung-dung-thanh-toan-va-quan-ly-doanh-thu-post1150111.vnp",
-          "observed_at": "2026-11-23T14:26:35+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "da6ff22e4e9fc611",
-          "event_signature": "222e4df16509b893",
-          "family": "labor",
-          "title": "Vietcombank chi nhánh TP.HCM nhận Huân chương Lao động hạng Nhất",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/vietcombank-chi-nhanh-tphcm-nhan-huan-chuong-lao-dong-hang-nhat-100261116102638293.htm",
-          "observed_at": "2026-11-17T07:54:45.473230+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        }
-      ],
-      "investigation_questions": [
-        "Các bằng chứng này có thật sự độc lập hay chỉ là nhiều bài viết về cùng một sự kiện?",
-        "Entity này đang nhận lợi ích trực tiếp, chịu chi phí, hay chỉ xuất hiện cạnh dòng tiền lớn?",
-        "Có bằng chứng vận hành/CAPEX/khách hàng/doanh thu nào xác nhận câu chuyện không?",
-        "Nếu hiện chỉ là media discovery, nguồn primary nào cần mở để xác minh?",
-        "Điều gì phải xảy ra để thesis bị hạ cấp?",
-        "Người nhìn từ tài chính, kinh doanh, nghề nghiệp hoặc công nghệ có thể rút ra câu hỏi nghiên cứu nào khác nhau?"
-      ],
-      "do_not_infer": [
-        "convergence không đồng nghĩa cơ hội đầu tư",
-        "xuất hiện nhiều không đồng nghĩa được ưu ái hoặc chắc chắn hưởng lợi",
-        "media discovery không phải bằng chứng primary",
-        "auto-discovered entity chỉ là candidate tên tổ chức, không phải xác nhận pháp nhân",
-        "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
-        "procurement được giới hạn trọng số và không thể tự tạo high convergence"
-      ],
-      "official_headline_discovery_count": 0,
-      "verified_evidence_families": [],
-      "discovery_evidence_families": [
-        "capital",
-        "labor",
-        "operating",
-        "policy",
-        "project_execution"
-      ],
-      "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
-    },
-    {
       "entity_id": "auto-vietinbank-52208e14",
       "label": "VietinBank",
       "entity_type": "organization_candidate",
@@ -1341,7 +1317,7 @@
       "event_count": 6,
       "primary_evidence_count": 0,
       "media_evidence_count": 6,
-      "newest_evidence_age_days": 1,
+      "newest_evidence_age_days": 0,
       "anomaly_flags": [
         "capital_execution_alignment",
         "media_only_needs_primary_verification"
@@ -1349,6 +1325,20 @@
       "theme_context": [],
       "regional_context": [],
       "evidence": [
+        {
+          "id": "e1fc3abded2d3c62",
+          "event_signature": "290c86f5d28465ac",
+          "family": "operating",
+          "title": "VietinBank nhận giải thưởng Best Bank Digital Transformation-Vietnam 2026",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/vietinbank-nhan-giai-thuong-best-bank-digital-transformation-vietnam-2026-post1153961.vnp",
+          "observed_at": "2026-12-11T14:18:29+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
         {
           "id": "0f21c7efe983e395",
           "event_signature": "38df4b67f7266b38",
@@ -1418,20 +1408,6 @@
           "quality": "media_discovery",
           "origin": "media_discovery",
           "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "234c7a669ce657f2",
-          "event_signature": "4119b6bc050874cf",
-          "family": "operating",
-          "title": "VietinBank được vinh danh về dịch vụ ngân hàng ưu tiên",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/vietinbank-duoc-vinh-danh-ve-dich-vu-ngan-hang-uu-tien-100261126181429215.htm",
-          "observed_at": "2026-11-27T08:31:12.061399+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
         }
       ],
       "investigation_questions": [
@@ -1480,7 +1456,7 @@
       "event_count": 6,
       "primary_evidence_count": 0,
       "media_evidence_count": 6,
-      "newest_evidence_age_days": 1,
+      "newest_evidence_age_days": 2,
       "anomaly_flags": [
         "capital_execution_alignment",
         "media_only_needs_primary_verification"
@@ -1619,7 +1595,7 @@
       "event_count": 5,
       "primary_evidence_count": 0,
       "media_evidence_count": 5,
-      "newest_evidence_age_days": 5,
+      "newest_evidence_age_days": 6,
       "anomaly_flags": [
         "capital_execution_alignment",
         "media_only_needs_primary_verification"
@@ -1724,48 +1700,41 @@
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     },
     {
-      "entity_id": "long_thanh_airport",
-      "label": "Cảng hàng không quốc tế Long Thành",
-      "entity_type": "strategic_project",
-      "entity_origin": "curated_registry",
+      "entity_id": "auto-vietlott-894515e9",
+      "label": "Vietlott",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
       "status": "discovery_convergence",
-      "convergence_score": 14,
-      "why_now": "Cảng hàng không quốc tế Long Thành đã có ít nhất hai loại bằng chứng khác nhau cùng chỉ tới, trong đó có evidence primary. Cần kiểm tra đây là thay đổi cấu trúc hay chỉ là nhiều biểu hiện của cùng một sự kiện.",
+      "convergence_score": 17,
+      "why_now": "Vietlott đang xuất hiện trong nhiều loại câu chuyện kinh tế từ media discovery. Đây là tín hiệu 'đừng bỏ qua', nhưng chưa được nâng cấp cho tới khi có nguồn primary/official xác nhận.",
       "evidence_families": [
-        "policy",
-        "project_execution"
+        "labor",
+        "operating",
+        "strategy"
       ],
       "independent_publishers": [
-        "Chính sách pháp luật - Chính phủ",
+        "Thanh Niên Kinh tế",
         "Tuổi Trẻ Kinh doanh",
-        "VietnamPlus Kinh tế"
+        "VnExpress Kinh doanh"
       ],
-      "event_count": 4,
+      "event_count": 5,
       "primary_evidence_count": 0,
-      "media_evidence_count": 3,
-      "newest_evidence_age_days": 0,
+      "media_evidence_count": 5,
+      "newest_evidence_age_days": 5,
       "anomaly_flags": [
-        "policy_execution_alignment",
-        "persistent_multi_period_attention"
+        "media_only_needs_primary_verification"
       ],
-      "theme_context": [
-        {
-          "theme_id": "logistics_trade",
-          "label": "logistics_trade",
-          "score": null,
-          "status": null
-        }
-      ],
+      "theme_context": [],
       "regional_context": [],
       "evidence": [
         {
-          "id": "2e4485df228d302a",
-          "event_signature": "dab0cb61248061f2",
-          "family": "project_execution",
-          "title": "Sân bay Long Thành lùi khai thác tác động ra sao tới ACV, SCS, Vietjet...?",
+          "id": "9295dd237dd281b8",
+          "event_signature": "d1fd40b5d31ed953",
+          "family": "strategy",
+          "title": "Vietlott nhận Cờ thi đua của Chính phủ sau 10 năm kinh doanh",
           "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/san-bay-long-thanh-lui-khai-thac-tac-dong-ra-sao-toi-acv-scs-vietjet-100261209155632333.htm",
-          "observed_at": "2026-12-10T22:41:31.653483+00:00",
+          "source_url": "https://tuoitre.vn/vietlott-nhan-co-thi-dua-cua-chinh-phu-sau-10-nam-kinh-doanh-100261205121535209.htm",
+          "observed_at": "2026-12-06T07:31:08.465663+00:00",
           "categories": [],
           "geography": [],
           "quality": "media_discovery",
@@ -1773,13 +1742,13 @@
           "evidence_grade": "media_discovery"
         },
         {
-          "id": "a79e9dd89dd754c8",
-          "event_signature": "20d89fd2eda72247",
-          "family": "project_execution",
-          "title": "Đồng Nai thông qua chủ trương thành lập Khu kinh tế đặc biệt Long Thành",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/dong-nai-thong-qua-chu-truong-thanh-lap-khu-kinh-te-dac-biet-long-thanh-post1153540.vnp",
-          "observed_at": "2026-12-09T17:09:34+00:00",
+          "id": "4427ddfbd4ef0922",
+          "event_signature": "308d594b1dfdbcd1",
+          "family": "operating",
+          "title": "Vietlott đặt mục tiêu doanh thu tỉ USD vào năm 2030",
+          "publisher": "Thanh Niên Kinh tế",
+          "source_url": "https://thanhnien.vn/vietlott-dat-muc-tieu-doanh-thu-ti-usd-vao-nam-2030-185261204155958705.htm",
+          "observed_at": "2026-12-04T09:06:00+00:00",
           "categories": [],
           "geography": [],
           "quality": "media_discovery",
@@ -1787,13 +1756,27 @@
           "evidence_grade": "media_discovery"
         },
         {
-          "id": "ea1a7591c2f23e9c",
-          "event_signature": "ab09804af8d31eac",
-          "family": "project_execution",
-          "title": "Bộ Chính trị đồng ý chủ trương thành lập Khu kinh tế đặc biệt Long Thành, Đồng Nai",
+          "id": "b42e386b7fdb2537",
+          "event_signature": "f5e53814c30928ed",
+          "family": "operating",
+          "title": "Vietlott cần đạt doanh thu tỷ USD vào 2030",
+          "publisher": "VnExpress Kinh doanh",
+          "source_url": "https://vnexpress.net/vietlott-can-dat-doanh-thu-ty-usd-vao-2030-5152343.html",
+          "observed_at": "2026-12-04T07:27:16+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "27ae55bd21f4db7d",
+          "event_signature": "9bd1dc2ac846bd61",
+          "family": "labor",
+          "title": "Vietlott và hành trình 15 năm đồng hành cùng cộng đồng",
           "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/bo-chinh-tri-dong-y-chu-truong-thanh-lap-khu-kinh-te-dac-biet-long-thanh-dong-nai-100261207181731371.htm",
-          "observed_at": "2026-12-08T18:24:22.726822+00:00",
+          "source_url": "https://tuoitre.vn/vietlott-va-hanh-trinh-15-nam-dong-hanh-cung-cong-dong-100261125170640373.htm",
+          "observed_at": "2026-11-26T08:17:02.099785+00:00",
           "categories": [],
           "geography": [],
           "quality": "media_discovery",
@@ -1801,21 +1784,18 @@
           "evidence_grade": "media_discovery"
         },
         {
-          "id": "e6dcd3748a139401",
-          "family": "policy",
-          "title": "Quy định mức giá dịch vụ phục vụ hành khách tại Cảng hàng không quốc tế Long Thành",
-          "publisher": "Chính sách pháp luật - Chính phủ",
-          "source_url": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-muc-gia-dich-vu-phuc-vu-hanh-khach-tai-cang-hang-khong-quoc-te-long-thanh-119260929171329073.htm",
-          "observed_at": "2026-09-29T12:51:54.496115+00:00",
-          "categories": [
-            "logistics"
-          ],
-          "geography": [
-            "Đồng Nai"
-          ],
-          "quality": "candidate",
-          "origin": "official_headline_discovery",
-          "evidence_grade": "official_headline_discovery"
+          "id": "0b195790b3bd4d53",
+          "event_signature": "ee2b82418d27df77",
+          "family": "operating",
+          "title": "Vietlott và các 'ông lớn' xổ số miền Nam được thanh tra dịp này đang kinh doanh ra sao?",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/vietlott-va-cac-ong-lon-xo-so-mien-nam-duoc-thanh-tra-dip-nay-dang-kinh-doanh-ra-sao-100261119101918392.htm",
+          "observed_at": "2026-11-19T07:24:49.545086+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
         }
       ],
       "investigation_questions": [
@@ -1834,9 +1814,139 @@
         "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
         "procurement được giới hạn trọng số và không thể tự tạo high convergence"
       ],
-      "official_headline_discovery_count": 1,
+      "official_headline_discovery_count": 0,
       "verified_evidence_families": [],
       "discovery_evidence_families": [
+        "labor",
+        "operating",
+        "strategy"
+      ],
+      "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
+    },
+    {
+      "entity_id": "auto-vietcombank-23e586d9",
+      "label": "Vietcombank",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
+      "status": "discovery_convergence",
+      "convergence_score": 13,
+      "why_now": "Vietcombank đang xuất hiện trong nhiều loại câu chuyện kinh tế từ media discovery. Đây là tín hiệu 'đừng bỏ qua', nhưng chưa được nâng cấp cho tới khi có nguồn primary/official xác nhận.",
+      "evidence_families": [
+        "capital",
+        "labor",
+        "operating",
+        "policy",
+        "project_execution"
+      ],
+      "independent_publishers": [
+        "Thanh Niên Kinh tế",
+        "VietnamPlus Kinh tế"
+      ],
+      "event_count": 5,
+      "primary_evidence_count": 0,
+      "media_evidence_count": 5,
+      "newest_evidence_age_days": 6,
+      "anomaly_flags": [
+        "policy_execution_alignment",
+        "capital_execution_alignment",
+        "media_only_needs_primary_verification"
+      ],
+      "theme_context": [],
+      "regional_context": [],
+      "evidence": [
+        {
+          "id": "f94ccc8baa72e09d",
+          "event_signature": "24bbe04e7afefa56",
+          "family": "capital",
+          "title": "Vietcombank dự kiến huy động hơn 17.800 tỷ đồng từ phát hành riêng lẻ",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/vietcombank-du-kien-huy-dong-hon-17800-ty-dong-tu-phat-hanh-rieng-le-post1152571.vnp",
+          "observed_at": "2026-12-05T11:40:17+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "54686c65682ad20b",
+          "event_signature": "c6617e36111a2831",
+          "family": "operating",
+          "title": "Vietcombank dành 1.360 vé Fan Meeting và đặc quyền Soundcheck tại TP.HCM cho khách hàng",
+          "publisher": "Thanh Niên Kinh tế",
+          "source_url": "https://thanhnien.vn/vietcombank-danh-1360-ve-fan-meeting-va-dac-quyen-soundcheck-tai-tphcm-cho-khach-hang-185261201142133096.htm",
+          "observed_at": "2026-12-01T07:12:00+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "be2479d74925b9dc",
+          "event_signature": "5ff0ffc48d639837",
+          "family": "project_execution",
+          "title": "Vietcombank và KN Holdings ký kết thỏa thuận hợp tác toàn diện",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/vietcombank-va-kn-holdings-ky-ket-thoa-thuan-hop-tac-toan-dien-post1150707.vnp",
+          "observed_at": "2026-11-26T15:34:07+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "dd3196e8bb17d305",
+          "event_signature": "302cbc0519d54b3a",
+          "family": "policy",
+          "title": "Vietcombank ra mắt ứng dụng thanh toán đa phương thức, quản trị kinh doanh VCB Merchant Up",
+          "publisher": "Thanh Niên Kinh tế",
+          "source_url": "https://thanhnien.vn/vietcombank-ra-mat-ung-dung-thanh-toan-da-phuong-thuc-quan-tri-kinh-doanh-vcb-merchant-up-185261125162830373.htm",
+          "observed_at": "2026-11-25T09:23:00+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "e45ff8c83eb830b9",
+          "event_signature": "eb11bf6c86640684",
+          "family": "labor",
+          "title": "Vietcombank ra mắt ứng dụng thanh toán và quản lý doanh thu",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/vietcombank-ra-mat-ung-dung-thanh-toan-va-quan-ly-doanh-thu-post1150111.vnp",
+          "observed_at": "2026-11-23T14:26:35+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        }
+      ],
+      "investigation_questions": [
+        "Các bằng chứng này có thật sự độc lập hay chỉ là nhiều bài viết về cùng một sự kiện?",
+        "Entity này đang nhận lợi ích trực tiếp, chịu chi phí, hay chỉ xuất hiện cạnh dòng tiền lớn?",
+        "Có bằng chứng vận hành/CAPEX/khách hàng/doanh thu nào xác nhận câu chuyện không?",
+        "Nếu hiện chỉ là media discovery, nguồn primary nào cần mở để xác minh?",
+        "Điều gì phải xảy ra để thesis bị hạ cấp?",
+        "Người nhìn từ tài chính, kinh doanh, nghề nghiệp hoặc công nghệ có thể rút ra câu hỏi nghiên cứu nào khác nhau?"
+      ],
+      "do_not_infer": [
+        "convergence không đồng nghĩa cơ hội đầu tư",
+        "xuất hiện nhiều không đồng nghĩa được ưu ái hoặc chắc chắn hưởng lợi",
+        "media discovery không phải bằng chứng primary",
+        "auto-discovered entity chỉ là candidate tên tổ chức, không phải xác nhận pháp nhân",
+        "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
+        "procurement được giới hạn trọng số và không thể tự tạo high convergence"
+      ],
+      "official_headline_discovery_count": 0,
+      "verified_evidence_families": [],
+      "discovery_evidence_families": [
+        "capital",
+        "labor",
+        "operating",
         "policy",
         "project_execution"
       ],
@@ -1862,7 +1972,7 @@
       "event_count": 5,
       "primary_evidence_count": 0,
       "media_evidence_count": 5,
-      "newest_evidence_age_days": 1,
+      "newest_evidence_age_days": 2,
       "anomaly_flags": [
         "strategy_execution_alignment",
         "media_only_needs_primary_verification"
@@ -1986,7 +2096,7 @@
       "event_count": 4,
       "primary_evidence_count": 0,
       "media_evidence_count": 4,
-      "newest_evidence_age_days": 1,
+      "newest_evidence_age_days": 2,
       "anomaly_flags": [
         "capital_execution_alignment",
         "media_only_needs_primary_verification"
@@ -2077,117 +2187,6 @@
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     },
     {
-      "entity_id": "auto-novaland-eaa8c17a",
-      "label": "Novaland",
-      "entity_type": "organization_candidate",
-      "entity_origin": "auto_discovered",
-      "status": "discovery_convergence",
-      "convergence_score": 13,
-      "why_now": "Novaland đang xuất hiện trong nhiều loại câu chuyện kinh tế từ media discovery. Đây là tín hiệu 'đừng bỏ qua', nhưng chưa được nâng cấp cho tới khi có nguồn primary/official xác nhận.",
-      "evidence_families": [
-        "capital",
-        "project_execution",
-        "strategy"
-      ],
-      "independent_publishers": [
-        "Tuổi Trẻ Kinh doanh",
-        "VnExpress Kinh doanh"
-      ],
-      "event_count": 4,
-      "primary_evidence_count": 0,
-      "media_evidence_count": 4,
-      "newest_evidence_age_days": 10,
-      "anomaly_flags": [
-        "capital_execution_alignment",
-        "strategy_execution_alignment",
-        "media_only_needs_primary_verification"
-      ],
-      "theme_context": [],
-      "regional_context": [],
-      "evidence": [
-        {
-          "id": "169abb18c0fb2332",
-          "event_signature": "b42b1d5427f0d13a",
-          "family": "project_execution",
-          "title": "Novaland dùng vốn tại chủ dự án Taekwang để vay gần 2.200 tỷ đồng",
-          "publisher": "VnExpress Kinh doanh",
-          "source_url": "https://vnexpress.net/novaland-dung-von-tai-chu-du-an-taekwang-de-vay-gan-2-200-ty-dong-5150541.html",
-          "observed_at": "2026-11-30T07:16:39+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "8bee18a974fa85ac",
-          "event_signature": "528eb461ce286581",
-          "family": "strategy",
-          "title": "Novaland rút hết vốn khỏi công ty địa ốc của cựu diễn viên Chi Bảo, thu về 51 triệu đồng",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/novaland-rut-het-von-khoi-cong-ty-dia-oc-cua-cuu-dien-vien-chi-bao-thu-ve-51-trieu-dong-100261124150805149.htm",
-          "observed_at": "2026-11-24T22:26:36.717638+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "05c8068777754814",
-          "event_signature": "14c6135d55dbb262",
-          "family": "strategy",
-          "title": "Novaland muốn rút vốn tại hai công ty con khi cổ phiếu 'thủng' mệnh giá",
-          "publisher": "VnExpress Kinh doanh",
-          "source_url": "https://vnexpress.net/novaland-muon-rut-von-tai-hai-cong-ty-con-khi-co-phieu-thung-menh-gia-5148096.html",
-          "observed_at": "2026-11-23T09:19:19+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "2c2eccc362137906",
-          "event_signature": "b83b042f7a0b9f3b",
-          "family": "capital",
-          "title": "Novaland chuyển đổi 16 trái phiếu thành 2,8 triệu cổ phiếu cho nhà đầu tư nước ngoài",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/novaland-chuyen-doi-16-trai-phieu-thanh-28-trieu-co-phieu-cho-nha-dau-tu-nuoc-ngoai-100261116100920006.htm",
-          "observed_at": "2026-11-17T07:54:45.473230+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        }
-      ],
-      "investigation_questions": [
-        "Các bằng chứng này có thật sự độc lập hay chỉ là nhiều bài viết về cùng một sự kiện?",
-        "Entity này đang nhận lợi ích trực tiếp, chịu chi phí, hay chỉ xuất hiện cạnh dòng tiền lớn?",
-        "Có bằng chứng vận hành/CAPEX/khách hàng/doanh thu nào xác nhận câu chuyện không?",
-        "Nếu hiện chỉ là media discovery, nguồn primary nào cần mở để xác minh?",
-        "Điều gì phải xảy ra để thesis bị hạ cấp?",
-        "Người nhìn từ tài chính, kinh doanh, nghề nghiệp hoặc công nghệ có thể rút ra câu hỏi nghiên cứu nào khác nhau?"
-      ],
-      "do_not_infer": [
-        "convergence không đồng nghĩa cơ hội đầu tư",
-        "xuất hiện nhiều không đồng nghĩa được ưu ái hoặc chắc chắn hưởng lợi",
-        "media discovery không phải bằng chứng primary",
-        "auto-discovered entity chỉ là candidate tên tổ chức, không phải xác nhận pháp nhân",
-        "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
-        "procurement được giới hạn trọng số và không thể tự tạo high convergence"
-      ],
-      "official_headline_discovery_count": 0,
-      "verified_evidence_families": [],
-      "discovery_evidence_families": [
-        "capital",
-        "project_execution",
-        "strategy"
-      ],
-      "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
-    },
-    {
       "entity_id": "auto-phó-thủ-041fcc3a",
       "label": "Phó Thủ",
       "entity_type": "organization_candidate",
@@ -2210,7 +2209,7 @@
       "event_count": 12,
       "primary_evidence_count": 0,
       "media_evidence_count": 2,
-      "newest_evidence_age_days": 6,
+      "newest_evidence_age_days": 7,
       "anomaly_flags": [
         "policy_execution_alignment",
         "capital_execution_alignment",
@@ -2408,7 +2407,7 @@
       "event_count": 3,
       "primary_evidence_count": 0,
       "media_evidence_count": 2,
-      "newest_evidence_age_days": 21,
+      "newest_evidence_age_days": 22,
       "anomaly_flags": [
         "persistent_multi_period_attention"
       ],
@@ -2508,6 +2507,12 @@
       "reason": "geography_belongs_in_regional_radar"
     },
     {
+      "entity_id": "auto-gia-lai-f5d3ac1a",
+      "label": "Gia Lai",
+      "entity_type": "location",
+      "reason": "geography_belongs_in_regional_radar"
+    },
+    {
       "entity_id": "auto-bắc-ninh-a1c0d701",
       "label": "Bắc Ninh",
       "entity_type": "location",
@@ -2530,12 +2535,6 @@
       "label": "Cục Thuế",
       "entity_type": "public_body",
       "reason": "truncated_public_body_name"
-    },
-    {
-      "entity_id": "auto-gia-lai-f5d3ac1a",
-      "label": "Gia Lai",
-      "entity_type": "location",
-      "reason": "geography_belongs_in_regional_radar"
     },
     {
       "entity_id": "auto-quảng-trị-3b0b65db",

@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T22:40:23.233908+00:00",
+    "generated_at": "2026-12-11T15:03:50.589391+00:00",
     "status": "active",
-    "history_days": 103,
+    "history_days": 104,
     "required_history_days": 14,
     "recent_window_days": 7,
     "baseline_window_days": 21,
@@ -11,21 +11,10 @@
   "category_changes": [
     {
       "category": "sme",
-      "recent_7d": 15,
-      "baseline_21d": 44,
-      "baseline_expected_7d": 14.7,
-      "delta_pct": 2,
-      "trend": "stable",
-      "confidence": 93,
-      "source_diversity_7d": 2,
-      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
-    },
-    {
-      "category": "labor",
-      "recent_7d": 6,
-      "baseline_21d": 25,
-      "baseline_expected_7d": 8.3,
-      "delta_pct": -28,
+      "recent_7d": 13,
+      "baseline_21d": 46,
+      "baseline_expected_7d": 15.3,
+      "delta_pct": -15,
       "trend": "stable",
       "confidence": 93,
       "source_diversity_7d": 2,
@@ -34,24 +23,35 @@
     {
       "category": "construction",
       "recent_7d": 4,
-      "baseline_21d": 14,
-      "baseline_expected_7d": 4.7,
-      "delta_pct": -14,
+      "baseline_21d": 15,
+      "baseline_expected_7d": 5.0,
+      "delta_pct": -20,
       "trend": "stable",
-      "confidence": 89,
+      "confidence": 91,
       "source_diversity_7d": 2,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
       "category": "energy",
-      "recent_7d": 3,
-      "baseline_21d": 9,
-      "baseline_expected_7d": 3.0,
-      "delta_pct": 0,
+      "recent_7d": 2,
+      "baseline_21d": 8,
+      "baseline_expected_7d": 2.7,
+      "delta_pct": -25,
       "trend": "stable",
-      "confidence": 77,
+      "confidence": 73,
       "source_diversity_7d": 2,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
+    },
+    {
+      "category": "labor",
+      "recent_7d": 5,
+      "baseline_21d": 26,
+      "baseline_expected_7d": 8.7,
+      "delta_pct": -42,
+      "trend": "cooling",
+      "confidence": 93,
+      "source_diversity_7d": 2,
+      "explanation": "Tần suất candidate events giảm: 5 trong 7 ngày so với baseline 8.7."
     },
     {
       "category": "policy",
@@ -63,17 +63,6 @@
       "confidence": 56,
       "source_diversity_7d": 0,
       "explanation": "Tần suất candidate events giảm: 0 trong 7 ngày so với baseline 2.7."
-    },
-    {
-      "category": "infrastructure",
-      "recent_7d": 2,
-      "baseline_21d": 4,
-      "baseline_expected_7d": 1.3,
-      "delta_pct": null,
-      "trend": "insufficient_sample",
-      "confidence": 65,
-      "source_diversity_7d": 2,
-      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
       "category": "fdi_industrial",
@@ -98,10 +87,10 @@
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
-      "category": "logistics",
+      "category": "infrastructure",
       "recent_7d": 1,
-      "baseline_21d": 4,
-      "baseline_expected_7d": 1.3,
+      "baseline_21d": 5,
+      "baseline_expected_7d": 1.7,
       "delta_pct": null,
       "trend": "insufficient_sample",
       "confidence": 55,
@@ -109,14 +98,25 @@
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
-      "category": "trade_flow",
-      "recent_7d": 1,
-      "baseline_21d": 4,
-      "baseline_expected_7d": 1.3,
+      "category": "logistics",
+      "recent_7d": 0,
+      "baseline_21d": 5,
+      "baseline_expected_7d": 1.7,
       "delta_pct": null,
       "trend": "insufficient_sample",
-      "confidence": 55,
-      "source_diversity_7d": 1,
+      "confidence": 50,
+      "source_diversity_7d": 0,
+      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
+    },
+    {
+      "category": "trade_flow",
+      "recent_7d": 0,
+      "baseline_21d": 5,
+      "baseline_expected_7d": 1.7,
+      "delta_pct": null,
+      "trend": "insufficient_sample",
+      "confidence": 50,
+      "source_diversity_7d": 0,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
@@ -133,11 +133,11 @@
     {
       "category": "capital_market",
       "recent_7d": 0,
-      "baseline_21d": 2,
-      "baseline_expected_7d": 0.7,
+      "baseline_21d": 0,
+      "baseline_expected_7d": 0.0,
       "delta_pct": null,
       "trend": "insufficient_sample",
-      "confidence": 44,
+      "confidence": 40,
       "source_diversity_7d": 0,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
@@ -155,6 +155,24 @@
   ],
   "top_new_events": [
     {
+      "id": "748387db0e06f98e",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Công bố thêm 19 luật: Những thay đổi quan trọng về giá thuốc, giá đất và bồi thường khi thu hồi đất",
+      "url": "https://baochinhphu.vn/cong-bo-them-19-luat-nhung-thay-doi-quan-trong-ve-gia-thuoc-gia-dat-va-boi-thuong-khi-thu-hoi-dat-102261211172509113.htm",
+      "categories": [
+        "construction"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-11T15:03:50.589391+00:00"
+    },
+    {
       "id": "d612fa6da0df0ce2",
       "source_id": "gov",
       "publisher": "Báo Chính phủ",
@@ -170,7 +188,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-10T22:40:23.233908+00:00"
+      "first_seen_at": "2026-12-10T22:40:23.233908+00:00",
+      "collected_at": "2026-12-10T22:40:23.233908+00:00",
+      "last_seen_at": null
     },
     {
       "id": "967cefe76dc33ace",
@@ -190,7 +210,9 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-12-10T22:40:23.233908+00:00"
+      "first_seen_at": "2026-12-10T22:40:23.233908+00:00",
+      "collected_at": "2026-12-10T22:40:23.233908+00:00",
+      "last_seen_at": null
     },
     {
       "id": "164190787d55e0bd",
@@ -208,67 +230,25 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-10T22:40:23.233908+00:00"
-    },
-    {
-      "id": "34a3d3edc44bc8ed",
-      "source_id": "evn-system",
-      "publisher": "EVN - Vận hành hệ thống điện",
-      "title": "EVN công bố quyết định bổ nhiệm Trưởng ban Quản lý đấu thầu",
-      "url": "https://www.evn.com.vn/d/vi-VN/news/EVN-cong-bo-quyet-dinh-bo-nhiem-Truong-ban-Quan-ly-dau-thau-60-12-510503",
-      "categories": [
-        "energy"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "procurement",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-10T02:59:36.556480+00:00",
-      "collected_at": "2026-12-10T02:59:36.556480+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "1cc266af4729fd7d",
-      "source_id": "sbv",
-      "publisher": "Ngân hàng Nhà nước Việt Nam",
-      "title": "Dự thảo Thông tư Hướng dẫn về quản lý ngoại hối đối với hoạt động kinh doanh casino (10/12/2026)",
-      "url": "https://sbv.gov.vn/w/d%E1%BB%B1-th%E1%BA%A3o-th%C3%B4ng-t%C6%B0-h%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-v%E1%BB%81-qu%E1%BA%A3n-l%C3%BD-ngo%E1%BA%A1i-h%E1%BB%91i-%C4%91%E1%BB%91i-v%E1%BB%9Bi-ho%E1%BA%A1t-%C4%91%E1%BB%99ng-kinh-doanh-casino",
-      "categories": [
-        "monetary"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "policy_regulation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [
-        2026
-      ],
-      "first_seen_at": "2026-12-10T02:59:36.556480+00:00",
-      "collected_at": "2026-12-10T02:59:36.556480+00:00",
+      "first_seen_at": "2026-12-10T22:40:23.233908+00:00",
+      "collected_at": "2026-12-10T22:40:23.233908+00:00",
       "last_seen_at": null
     }
   ],
   "event_types_7d": {
-    "business_formation": 14,
+    "business_formation": 12,
     "policy_regulation": 8,
-    "market_data": 6,
-    "hiring": 5,
-    "procurement": 1,
-    "infrastructure_delivery": 1
+    "market_data": 4,
+    "hiring": 4,
+    "procurement": 1
   },
   "geographies_7d": {
-    "Gia Lai": 1,
-    "Hải Phòng": 1
+    "Gia Lai": 1
   },
   "coverage": {
-    "historical_events": 1560,
-    "candidate_events": 635,
-    "reference_events": 920,
+    "historical_events": 1571,
+    "candidate_events": 636,
+    "reference_events": 930,
     "unique_candidate_sources": 7,
     "source_errors_last_run": 1
   },
