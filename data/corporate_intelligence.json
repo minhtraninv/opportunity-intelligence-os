@@ -1,14 +1,14 @@
 {
   "meta": {
     "version": "3.0.0",
-    "generated_at": "2026-12-11T15:05:10.331524+00:00",
+    "generated_at": "2026-12-12T09:36:33.847498+00:00",
     "mode": "official_corporate_action_discovery",
     "principle": "corporate_disclosure_is_an_execution_trigger_not_a_buy_signal"
   },
   "coverage": {
     "sources": 2,
-    "healthy_sources": 2,
-    "source_errors": 0,
+    "healthy_sources": 1,
+    "source_errors": 1,
     "events_this_run": 0,
     "historical_events": 0,
     "recent_events_45d": 0,
@@ -18,9 +18,9 @@
     {
       "source_id": "hnx-listed",
       "source_name": "HNX - công bố niêm yết",
-      "status": "ok",
+      "status": "error",
       "items_this_run": 0,
-      "error": null
+      "error": "HNX - công bố niêm yết: ConnectionError: HTTPSConnectionPool(host='hnx.vn', port=443): Read timed out."
     },
     {
       "source_id": "hnx-upcom",
