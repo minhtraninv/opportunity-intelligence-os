@@ -1,25 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T21:33:10.921298+00:00",
+    "generated_at": "2026-12-14T14:01:46.361871+00:00",
     "status": "active",
-    "history_days": 106,
+    "history_days": 107,
     "required_history_days": 14,
     "recent_window_days": 7,
     "baseline_window_days": 21,
     "method": "normalized_candidate_frequency_change_v2"
   },
   "category_changes": [
-    {
-      "category": "fdi_industrial",
-      "recent_7d": 5,
-      "baseline_21d": 1,
-      "baseline_expected_7d": 0.3,
-      "delta_pct": null,
-      "trend": "emerging",
-      "confidence": 65,
-      "source_diversity_7d": 2,
-      "explanation": "Xuất hiện 5 candidate events từ 2 nguồn trong 7 ngày trong khi baseline trước đó gần như trống."
-    },
     {
       "category": "sme",
       "recent_7d": 13,
@@ -34,9 +23,9 @@
     {
       "category": "labor",
       "recent_7d": 12,
-      "baseline_21d": 26,
-      "baseline_expected_7d": 8.7,
-      "delta_pct": 38,
+      "baseline_21d": 27,
+      "baseline_expected_7d": 9.0,
+      "delta_pct": 33,
       "trend": "stable",
       "confidence": 93,
       "source_diversity_7d": 2,
@@ -44,12 +33,12 @@
     },
     {
       "category": "construction",
-      "recent_7d": 5,
-      "baseline_21d": 13,
-      "baseline_expected_7d": 4.3,
-      "delta_pct": 15,
+      "recent_7d": 6,
+      "baseline_21d": 14,
+      "baseline_expected_7d": 4.7,
+      "delta_pct": 29,
       "trend": "stable",
-      "confidence": 89,
+      "confidence": 93,
       "source_diversity_7d": 2,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
@@ -66,14 +55,25 @@
     },
     {
       "category": "policy",
-      "recent_7d": 1,
+      "recent_7d": 2,
       "baseline_21d": 8,
       "baseline_expected_7d": 2.7,
-      "delta_pct": -62,
+      "delta_pct": -25,
       "trend": "stable",
       "confidence": 55,
       "source_diversity_7d": 1,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
+    },
+    {
+      "category": "fdi_industrial",
+      "recent_7d": 3,
+      "baseline_21d": 3,
+      "baseline_expected_7d": 1.0,
+      "delta_pct": null,
+      "trend": "insufficient_sample",
+      "confidence": 65,
+      "source_diversity_7d": 2,
+      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
       "category": "monetary",
@@ -155,6 +155,78 @@
   ],
   "top_new_events": [
     {
+      "id": "beda0967d88cc793",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Rút ngắn thời gian giải quyết hồ sơ tại Quỹ Hỗ trợ việc làm ngoài nước",
+      "url": "https://baochinhphu.vn/rut-ngan-thoi-gian-giai-quyet-ho-so-tai-quy-ho-tro-viec-lam-ngoai-nuoc-102261213221205597.htm",
+      "categories": [
+        "labor"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "hiring",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-14T14:01:46.361871+00:00"
+    },
+    {
+      "id": "ec38f4cbce455644",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Đề xuất quy định xây dựng, ban hành nghị quyết của Hội đồng nhân dân cấp xã",
+      "url": "https://xaydungchinhsach.chinhphu.vn/de-xuat-quy-dinh-xay-dung-ban-hanh-nghi-quyet-cua-hoi-dong-nhan-dan-cap-xa-119261214165154774.htm",
+      "categories": [
+        "construction"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-14T14:01:46.361871+00:00"
+    },
+    {
+      "id": "cbb74957618425c3",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Đề xuất quy định xây dựng, ban hành quyết định của UBND cấp xã",
+      "url": "https://xaydungchinhsach.chinhphu.vn/de-xuat-quy-dinh-xay-dung-ban-hanh-quyet-dinh-cua-ubnd-cap-xa-119261214163351883.htm",
+      "categories": [
+        "construction"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-14T14:01:46.361871+00:00"
+    },
+    {
+      "id": "12a306c7ad2414f8",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Kiến nghị tăng cường phối hợp quản lý, bảo vệ không gian biển gắn với phát triển kinh tế biển",
+      "url": "https://xaydungchinhsach.chinhphu.vn/kien-nghi-tang-cuong-phoi-hop-quan-ly-bao-ve-khong-gian-bien-gan-voi-phat-trien-kinh-te-bien-11926121416064621.htm",
+      "categories": [
+        "policy"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "market_data",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-14T14:01:46.361871+00:00"
+    },
+    {
       "id": "2b2c2f0ce8fb41a2",
       "source_id": "gov",
       "publisher": "Báo Chính phủ",
@@ -170,7 +242,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-13T21:33:10.921298+00:00"
+      "first_seen_at": "2026-12-13T21:33:10.921298+00:00",
+      "collected_at": "2026-12-13T21:33:10.921298+00:00",
+      "last_seen_at": null
     },
     {
       "id": "16c45bee7dab0f35",
@@ -188,7 +262,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-13T21:33:10.921298+00:00"
+      "first_seen_at": "2026-12-13T21:33:10.921298+00:00",
+      "collected_at": "2026-12-13T21:33:10.921298+00:00",
+      "last_seen_at": null
     },
     {
       "id": "52697f698186178d",
@@ -206,7 +282,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-13T21:33:10.921298+00:00"
+      "first_seen_at": "2026-12-13T21:33:10.921298+00:00",
+      "collected_at": "2026-12-13T21:33:10.921298+00:00",
+      "last_seen_at": null
     },
     {
       "id": "08d44333d84b5c18",
@@ -225,7 +303,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-13T21:33:10.921298+00:00"
+      "first_seen_at": "2026-12-13T21:33:10.921298+00:00",
+      "collected_at": "2026-12-13T21:33:10.921298+00:00",
+      "last_seen_at": null
     },
     {
       "id": "2b2a49d24e231101",
@@ -245,7 +325,9 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-12-13T21:33:10.921298+00:00"
+      "first_seen_at": "2026-12-13T21:33:10.921298+00:00",
+      "collected_at": "2026-12-13T21:33:10.921298+00:00",
+      "last_seen_at": null
     },
     {
       "id": "dc87b51ee7e24281",
@@ -263,68 +345,8 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-13T21:33:10.921298+00:00"
-    },
-    {
-      "id": "628eff6430110ddb",
-      "source_id": "gov-policy",
-      "publisher": "Chính sách pháp luật - Chính phủ",
-      "title": "Khẩn trương chuẩn hóa dữ liệu vị trí việc làm, sắp xếp đơn vị sự nghiệp",
-      "url": "https://xaydungchinhsach.chinhphu.vn/khan-truong-chuan-hoa-du-lieu-vi-tri-viec-lam-sap-xep-don-vi-su-nghiep-119261212190831603.htm",
-      "categories": [
-        "labor"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "hiring",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-13T04:24:14.978579+00:00",
-      "collected_at": "2026-12-13T04:24:14.978579+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "f2db8cf3dfcde8a8",
-      "source_id": "business-registry",
-      "publisher": "Cổng ĐKKD Quốc gia",
-      "title": "Thống kê ngày 13/12/2026 về Đăng ký doanh nghiệp",
-      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
-      "categories": [
-        "sme"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "business_formation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [
-        2026
-      ],
-      "first_seen_at": "2026-12-13T04:24:14.978579+00:00",
-      "collected_at": "2026-12-13T04:24:14.978579+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "9c875f2ca820b246",
-      "source_id": "business-registry",
-      "publisher": "Cổng ĐKKD Quốc gia",
-      "title": "Top 4 ngành nghề kinh doanh ngày 13/12 về Đăng ký doanh nghiệp",
-      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
-      "categories": [
-        "sme"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "business_formation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-13T04:24:14.978579+00:00",
-      "collected_at": "2026-12-13T04:24:14.978579+00:00",
+      "first_seen_at": "2026-12-13T21:33:10.921298+00:00",
+      "collected_at": "2026-12-13T21:33:10.921298+00:00",
       "last_seen_at": null
     }
   ],
@@ -340,9 +362,9 @@
     "Gia Lai": 1
   },
   "coverage": {
-    "historical_events": 1599,
-    "candidate_events": 653,
-    "reference_events": 941,
+    "historical_events": 1607,
+    "candidate_events": 657,
+    "reference_events": 945,
     "unique_candidate_sources": 7,
     "source_errors_last_run": 1
   },
