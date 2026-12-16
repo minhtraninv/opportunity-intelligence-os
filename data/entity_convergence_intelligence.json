@@ -1,28 +1,28 @@
 {
   "meta": {
     "version": "2.7.0",
-    "generated_at": "2026-12-16T08:34:06.328667+00:00",
+    "generated_at": "2026-12-16T21:04:37.253508+00:00",
     "mode": "open_world_cross_domain_entity_convergence",
     "principle": "unknown_entities_may_enter_but_importance_requires_independent_evidence",
     "trust_patch": "3.0.1",
-    "trust_hardened_at": "2026-12-16T08:34:06.733937+00:00"
+    "trust_hardened_at": "2026-12-16T21:04:37.790009+00:00"
   },
   "thesis": "Entity Convergence không còn bị giới hạn bởi danh sách biết trước: candidate mới có thể tự xuất hiện từ dòng tin. Media giúp giảm blind spot; high convergence vẫn cần primary evidence. Mục tiêu là 'đừng bỏ qua', không phải 'hãy mua/làm'.",
   "coverage": {
     "registry_entities": 11,
     "auto_discovered_entities": 100,
     "candidate_entities_total": 111,
-    "observed_entities": 62,
-    "observed_auto_entities": 52,
+    "observed_entities": 64,
+    "observed_auto_entities": 53,
     "high_convergence": 0,
     "converging": 0,
     "discovery_convergence": 24,
-    "watch": 27,
+    "watch": 29,
     "window_days": 120,
     "public_verified_entities": 0,
-    "discovery_candidates": 14,
+    "discovery_candidates": 15,
     "verified_watchlist": 0,
-    "suppressed_non_organizations": 14
+    "suppressed_non_organizations": 13
   },
   "entities": [],
   "reading_rule": "Public Entity Convergence contains only rows with true primary evidence and cross-family confirmation. Media/headline-only candidates remain available separately for discovery and cannot pose as verified convergence.",
@@ -231,6 +231,20 @@
       "regional_context": [],
       "evidence": [
         {
+          "id": "088738c73478cc7f",
+          "event_signature": "4a0d28b895a6690f",
+          "family": "project_execution",
+          "title": "Sân bay Phú Quốc đón 7,6 triệu lượt khách từ khi Sun Group vận hành",
+          "publisher": "VnExpress Kinh doanh",
+          "source_url": "https://vnexpress.net/san-bay-phu-quoc-don-7-6-trieu-luot-khach-tu-khi-sun-group-van-hanh-5156856.html",
+          "observed_at": "2026-12-16T09:00:00+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
           "id": "4c7e158e092efa23",
           "event_signature": "b013660f92f9a3b3",
           "family": "operating",
@@ -280,20 +294,6 @@
           "publisher": "Thanh Niên Kinh tế",
           "source_url": "https://thanhnien.vn/hon-186000-ti-dong-cho-apec-phu-quoc-mot-dong-von-cong-hon-bay-dong-von-tu-185261209155348382.htm",
           "observed_at": "2026-12-09T09:35:00+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "c892c150c24ac17d",
-          "event_signature": "1962d50baddbef12",
-          "family": "project_execution",
-          "title": "Chuyên gia quốc tế nói gì về những siêu công trình đón APEC 2027?",
-          "publisher": "Thanh Niên Kinh tế",
-          "source_url": "https://thanhnien.vn/chuyen-gia-quoc-te-noi-gi-ve-nhung-sieu-cong-trinh-don-apec-2027-185261203194150995.htm",
-          "observed_at": "2026-12-03T12:45:00+00:00",
           "categories": [],
           "geography": [],
           "quality": "media_discovery",
@@ -356,6 +356,160 @@
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     },
     {
+      "entity_id": "thaco_group",
+      "label": "THACO",
+      "entity_type": "business_group",
+      "entity_origin": "curated_registry",
+      "status": "discovery_convergence",
+      "convergence_score": 21,
+      "why_now": "THACO đang xuất hiện trong nhiều loại câu chuyện kinh tế từ media discovery. Đây là tín hiệu 'đừng bỏ qua', nhưng chưa được nâng cấp cho tới khi có nguồn primary/official xác nhận.",
+      "evidence_families": [
+        "capital",
+        "operating",
+        "project_execution"
+      ],
+      "independent_publishers": [
+        "Thanh Niên Kinh tế",
+        "Tuổi Trẻ Kinh doanh",
+        "VietnamPlus Kinh tế",
+        "VnExpress Kinh doanh"
+      ],
+      "event_count": 7,
+      "primary_evidence_count": 0,
+      "media_evidence_count": 7,
+      "newest_evidence_age_days": 0,
+      "anomaly_flags": [
+        "capital_execution_alignment",
+        "media_only_needs_primary_verification"
+      ],
+      "theme_context": [],
+      "regional_context": [],
+      "evidence": [
+        {
+          "id": "320c73526b31d642",
+          "event_signature": "35cd7f527b08ef1e",
+          "family": "project_execution",
+          "title": "Ông Trần Bá Dương tiết lộ tham vọng đưa Chu Lai thành cứ điểm công nghiệp nặng",
+          "publisher": "Thanh Niên Kinh tế",
+          "source_url": "https://thanhnien.vn/ong-tran-ba-duong-tiet-lo-tham-vong-dua-chu-lai-thanh-cu-diem-cong-nghiep-nang-185261216183921167.htm",
+          "observed_at": "2026-12-16T13:10:00+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "6aa9aaed10c3e744",
+          "event_signature": "e68eaed2cabf5dd4",
+          "family": "operating",
+          "title": "Nhiều tập đoàn lớn cam kết đầu tư nguồn lực vào Đà Nẵng",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/nhieu-tap-doan-lon-cam-ket-dau-tu-nguon-luc-vao-da-nang-post1154776.vnp",
+          "observed_at": "2026-12-15T17:29:41+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "65ff782c54cdadbb",
+          "event_signature": "22490f9d64b3f699",
+          "family": "project_execution",
+          "title": "Thaco đề xuất làm khu công nghiệp 4,8 tỷ USD ở Đà Nẵng",
+          "publisher": "VnExpress Kinh doanh",
+          "source_url": "https://vnexpress.net/thaco-de-xuat-lam-khu-cong-nghiep-4-8-ty-usd-o-da-nang-5156335.html",
+          "observed_at": "2026-12-15T06:20:38+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "29148c284728d902",
+          "event_signature": "560113f80ea42e06",
+          "family": "project_execution",
+          "title": "THACO muốn 'bơm' 43.500 tỉ đồng xây dựng xã biên giới kiểu mẫu",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/thaco-muon-bom-43500-ti-dong-xay-dung-xa-bien-gioi-kieu-mau-100261208215157266.htm",
+          "observed_at": "2026-12-09T11:20:59.822813+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "d5c35145587eb49d",
+          "event_signature": "3e1084499209dafb",
+          "family": "operating",
+          "title": "Chuối trồng ra không đủ bán, Thaco mang 'công thức' nông nghiệp quy mô lớn về Việt Nam",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/chuoi-trong-ra-khong-du-ban-thaco-mang-cong-thuc-nong-nghiep-quy-mo-lon-ve-viet-nam-100261125123610183.htm",
+          "observed_at": "2026-11-26T08:17:02.099785+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "3bc03bec216f1d3e",
+          "event_signature": "7a56b3eb1e72c915",
+          "family": "capital",
+          "title": "THACO AGRI tăng vốn 'khủng' trước khi 'đại gia' 'Khoa Khàn' làm chủ tịch",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/thaco-agri-tang-von-khung-truoc-khi-dai-gia-khoa-khan-lam-chu-tich-100261122143518122.htm",
+          "observed_at": "2026-11-23T07:37:22.196810+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "ffea16c9b1f2e060",
+          "event_signature": "7213abc1c1362546",
+          "family": "capital",
+          "title": "Công ty ông Trần Bá Dương trả lãi trái phiếu 12,5% một năm",
+          "publisher": "VnExpress Kinh doanh",
+          "source_url": "https://vnexpress.net/cong-ty-ong-tran-ba-duong-tra-lai-trai-phieu-12-5-mot-nam-5147939.html",
+          "observed_at": "2026-11-23T05:35:52+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        }
+      ],
+      "investigation_questions": [
+        "Các bằng chứng này có thật sự độc lập hay chỉ là nhiều bài viết về cùng một sự kiện?",
+        "Entity này đang nhận lợi ích trực tiếp, chịu chi phí, hay chỉ xuất hiện cạnh dòng tiền lớn?",
+        "Có bằng chứng vận hành/CAPEX/khách hàng/doanh thu nào xác nhận câu chuyện không?",
+        "Nếu hiện chỉ là media discovery, nguồn primary nào cần mở để xác minh?",
+        "Điều gì phải xảy ra để thesis bị hạ cấp?",
+        "Người nhìn từ tài chính, kinh doanh, nghề nghiệp hoặc công nghệ có thể rút ra câu hỏi nghiên cứu nào khác nhau?"
+      ],
+      "do_not_infer": [
+        "convergence không đồng nghĩa cơ hội đầu tư",
+        "xuất hiện nhiều không đồng nghĩa được ưu ái hoặc chắc chắn hưởng lợi",
+        "media discovery không phải bằng chứng primary",
+        "auto-discovered entity chỉ là candidate tên tổ chức, không phải xác nhận pháp nhân",
+        "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
+        "procurement được giới hạn trọng số và không thể tự tạo high convergence"
+      ],
+      "official_headline_discovery_count": 0,
+      "verified_evidence_families": [],
+      "discovery_evidence_families": [
+        "capital",
+        "operating",
+        "project_execution"
+      ],
+      "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
+    },
+    {
       "entity_id": "evn_power_system",
       "label": "EVN / hệ thống điện quốc gia",
       "entity_type": "strategic_operator",
@@ -379,7 +533,7 @@
       "event_count": 12,
       "primary_evidence_count": 0,
       "media_evidence_count": 4,
-      "newest_evidence_age_days": 0,
+      "newest_evidence_age_days": 1,
       "anomaly_flags": [
         "policy_execution_alignment",
         "strategy_execution_alignment",
@@ -732,7 +886,7 @@
       "event_count": 7,
       "primary_evidence_count": 0,
       "media_evidence_count": 7,
-      "newest_evidence_age_days": 0,
+      "newest_evidence_age_days": 1,
       "anomaly_flags": [
         "media_only_needs_primary_verification"
       ],
@@ -1039,7 +1193,7 @@
       "event_count": 7,
       "primary_evidence_count": 0,
       "media_evidence_count": 7,
-      "newest_evidence_age_days": 0,
+      "newest_evidence_age_days": 1,
       "anomaly_flags": [
         "strategy_execution_alignment",
         "media_only_needs_primary_verification"
@@ -1172,145 +1326,6 @@
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     },
     {
-      "entity_id": "thaco_group",
-      "label": "THACO",
-      "entity_type": "business_group",
-      "entity_origin": "curated_registry",
-      "status": "discovery_convergence",
-      "convergence_score": 17,
-      "why_now": "THACO đang xuất hiện trong nhiều loại câu chuyện kinh tế từ media discovery. Đây là tín hiệu 'đừng bỏ qua', nhưng chưa được nâng cấp cho tới khi có nguồn primary/official xác nhận.",
-      "evidence_families": [
-        "capital",
-        "operating",
-        "project_execution"
-      ],
-      "independent_publishers": [
-        "Tuổi Trẻ Kinh doanh",
-        "VietnamPlus Kinh tế",
-        "VnExpress Kinh doanh"
-      ],
-      "event_count": 6,
-      "primary_evidence_count": 0,
-      "media_evidence_count": 6,
-      "newest_evidence_age_days": 0,
-      "anomaly_flags": [
-        "capital_execution_alignment",
-        "media_only_needs_primary_verification"
-      ],
-      "theme_context": [],
-      "regional_context": [],
-      "evidence": [
-        {
-          "id": "6aa9aaed10c3e744",
-          "event_signature": "e68eaed2cabf5dd4",
-          "family": "operating",
-          "title": "Nhiều tập đoàn lớn cam kết đầu tư nguồn lực vào Đà Nẵng",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/nhieu-tap-doan-lon-cam-ket-dau-tu-nguon-luc-vao-da-nang-post1154776.vnp",
-          "observed_at": "2026-12-15T17:29:41+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "65ff782c54cdadbb",
-          "event_signature": "22490f9d64b3f699",
-          "family": "project_execution",
-          "title": "Thaco đề xuất làm khu công nghiệp 4,8 tỷ USD ở Đà Nẵng",
-          "publisher": "VnExpress Kinh doanh",
-          "source_url": "https://vnexpress.net/thaco-de-xuat-lam-khu-cong-nghiep-4-8-ty-usd-o-da-nang-5156335.html",
-          "observed_at": "2026-12-15T06:20:38+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "29148c284728d902",
-          "event_signature": "560113f80ea42e06",
-          "family": "project_execution",
-          "title": "THACO muốn 'bơm' 43.500 tỉ đồng xây dựng xã biên giới kiểu mẫu",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/thaco-muon-bom-43500-ti-dong-xay-dung-xa-bien-gioi-kieu-mau-100261208215157266.htm",
-          "observed_at": "2026-12-09T11:20:59.822813+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "d5c35145587eb49d",
-          "event_signature": "3e1084499209dafb",
-          "family": "operating",
-          "title": "Chuối trồng ra không đủ bán, Thaco mang 'công thức' nông nghiệp quy mô lớn về Việt Nam",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/chuoi-trong-ra-khong-du-ban-thaco-mang-cong-thuc-nong-nghiep-quy-mo-lon-ve-viet-nam-100261125123610183.htm",
-          "observed_at": "2026-11-26T08:17:02.099785+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "3bc03bec216f1d3e",
-          "event_signature": "7a56b3eb1e72c915",
-          "family": "capital",
-          "title": "THACO AGRI tăng vốn 'khủng' trước khi 'đại gia' 'Khoa Khàn' làm chủ tịch",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/thaco-agri-tang-von-khung-truoc-khi-dai-gia-khoa-khan-lam-chu-tich-100261122143518122.htm",
-          "observed_at": "2026-11-23T07:37:22.196810+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "ffea16c9b1f2e060",
-          "event_signature": "7213abc1c1362546",
-          "family": "capital",
-          "title": "Công ty ông Trần Bá Dương trả lãi trái phiếu 12,5% một năm",
-          "publisher": "VnExpress Kinh doanh",
-          "source_url": "https://vnexpress.net/cong-ty-ong-tran-ba-duong-tra-lai-trai-phieu-12-5-mot-nam-5147939.html",
-          "observed_at": "2026-11-23T05:35:52+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        }
-      ],
-      "investigation_questions": [
-        "Các bằng chứng này có thật sự độc lập hay chỉ là nhiều bài viết về cùng một sự kiện?",
-        "Entity này đang nhận lợi ích trực tiếp, chịu chi phí, hay chỉ xuất hiện cạnh dòng tiền lớn?",
-        "Có bằng chứng vận hành/CAPEX/khách hàng/doanh thu nào xác nhận câu chuyện không?",
-        "Nếu hiện chỉ là media discovery, nguồn primary nào cần mở để xác minh?",
-        "Điều gì phải xảy ra để thesis bị hạ cấp?",
-        "Người nhìn từ tài chính, kinh doanh, nghề nghiệp hoặc công nghệ có thể rút ra câu hỏi nghiên cứu nào khác nhau?"
-      ],
-      "do_not_infer": [
-        "convergence không đồng nghĩa cơ hội đầu tư",
-        "xuất hiện nhiều không đồng nghĩa được ưu ái hoặc chắc chắn hưởng lợi",
-        "media discovery không phải bằng chứng primary",
-        "auto-discovered entity chỉ là candidate tên tổ chức, không phải xác nhận pháp nhân",
-        "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
-        "procurement được giới hạn trọng số và không thể tự tạo high convergence"
-      ],
-      "official_headline_discovery_count": 0,
-      "verified_evidence_families": [],
-      "discovery_evidence_families": [
-        "capital",
-        "operating",
-        "project_execution"
-      ],
-      "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
-    },
-    {
       "entity_id": "auto-tổng-bí-012dc539",
       "label": "Tổng Bí",
       "entity_type": "organization_candidate",
@@ -1332,7 +1347,7 @@
       "event_count": 14,
       "primary_evidence_count": 0,
       "media_evidence_count": 5,
-      "newest_evidence_age_days": 1,
+      "newest_evidence_age_days": 2,
       "anomaly_flags": [
         "policy_execution_alignment",
         "strategy_execution_alignment",
@@ -1510,7 +1525,7 @@
       "event_count": 4,
       "primary_evidence_count": 0,
       "media_evidence_count": 3,
-      "newest_evidence_age_days": 0,
+      "newest_evidence_age_days": 1,
       "anomaly_flags": [
         "policy_execution_alignment",
         "persistent_multi_period_attention"
@@ -1797,7 +1812,7 @@
       "event_count": 5,
       "primary_evidence_count": 0,
       "media_evidence_count": 5,
-      "newest_evidence_age_days": 10,
+      "newest_evidence_age_days": 11,
       "anomaly_flags": [
         "policy_execution_alignment",
         "capital_execution_alignment",
@@ -2031,6 +2046,116 @@
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     },
     {
+      "entity_id": "auto-hdbank-851e1d3d",
+      "label": "HDBank",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
+      "status": "discovery_convergence",
+      "convergence_score": 13,
+      "why_now": "HDBank đang xuất hiện trong nhiều loại câu chuyện kinh tế từ media discovery. Đây là tín hiệu 'đừng bỏ qua', nhưng chưa được nâng cấp cho tới khi có nguồn primary/official xác nhận.",
+      "evidence_families": [
+        "capital",
+        "operating",
+        "project_execution"
+      ],
+      "independent_publishers": [
+        "VietnamPlus Kinh tế",
+        "VnExpress Kinh doanh"
+      ],
+      "event_count": 4,
+      "primary_evidence_count": 0,
+      "media_evidence_count": 4,
+      "newest_evidence_age_days": 0,
+      "anomaly_flags": [
+        "capital_execution_alignment",
+        "media_only_needs_primary_verification"
+      ],
+      "theme_context": [],
+      "regional_context": [],
+      "evidence": [
+        {
+          "id": "dbc3c407285ce71d",
+          "event_signature": "e0bfff80753dbc30",
+          "family": "project_execution",
+          "title": "HDBank mở rộng dịch vụ ngân hàng qua mạng lưới đại lý thanh toán",
+          "publisher": "VnExpress Kinh doanh",
+          "source_url": "https://vnexpress.net/hdbank-mo-rong-dich-vu-ngan-hang-qua-mang-luoi-dai-ly-thanh-toan-5156860.html",
+          "observed_at": "2026-12-16T10:00:00+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "b2a72a6f52889146",
+          "event_signature": "3f34710c66cae756",
+          "family": "capital",
+          "title": "HDBank xin ý kiến cổ đông tăng vốn điều lệ lên gần 74.837 tỷ đồng",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/hdbank-xin-y-kien-co-dong-tang-von-dieu-le-len-gan-74837-ty-dong-post1154519.vnp",
+          "observed_at": "2026-12-14T15:42:59+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "748c8f15053745a1",
+          "event_signature": "f3a97b10f6e1fbf3",
+          "family": "capital",
+          "title": "HDBank 8 năm liên tiếp vào tốp 100 Doanh nghiệp Phát triển bền vững",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/hdbank-8-nam-lien-tiep-vao-top-100-doanh-nghiep-phat-trien-ben-vung-post1153697.vnp",
+          "observed_at": "2026-12-10T11:27:08+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "cb62d2d0e23be06a",
+          "event_signature": "d594ec9c7550dad8",
+          "family": "operating",
+          "title": "HDBank mở rộng quy mô giải thưởng 'Tiết kiệm tỷ phú'",
+          "publisher": "VnExpress Kinh doanh",
+          "source_url": "https://vnexpress.net/hdbank-mo-rong-quy-mo-giai-thuong-tiet-kiem-ty-phu-5151473.html",
+          "observed_at": "2026-12-02T07:30:00+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        }
+      ],
+      "investigation_questions": [
+        "Các bằng chứng này có thật sự độc lập hay chỉ là nhiều bài viết về cùng một sự kiện?",
+        "Entity này đang nhận lợi ích trực tiếp, chịu chi phí, hay chỉ xuất hiện cạnh dòng tiền lớn?",
+        "Có bằng chứng vận hành/CAPEX/khách hàng/doanh thu nào xác nhận câu chuyện không?",
+        "Nếu hiện chỉ là media discovery, nguồn primary nào cần mở để xác minh?",
+        "Điều gì phải xảy ra để thesis bị hạ cấp?",
+        "Người nhìn từ tài chính, kinh doanh, nghề nghiệp hoặc công nghệ có thể rút ra câu hỏi nghiên cứu nào khác nhau?"
+      ],
+      "do_not_infer": [
+        "convergence không đồng nghĩa cơ hội đầu tư",
+        "xuất hiện nhiều không đồng nghĩa được ưu ái hoặc chắc chắn hưởng lợi",
+        "media discovery không phải bằng chứng primary",
+        "auto-discovered entity chỉ là candidate tên tổ chức, không phải xác nhận pháp nhân",
+        "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
+        "procurement được giới hạn trọng số và không thể tự tạo high convergence"
+      ],
+      "official_headline_discovery_count": 0,
+      "verified_evidence_families": [],
+      "discovery_evidence_families": [
+        "capital",
+        "operating",
+        "project_execution"
+      ],
+      "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
+    },
+    {
       "entity_id": "auto-phó-thủ-041fcc3a",
       "label": "Phó Thủ",
       "entity_type": "organization_candidate",
@@ -2052,8 +2177,8 @@
       ],
       "event_count": 12,
       "primary_evidence_count": 0,
-      "media_evidence_count": 2,
-      "newest_evidence_age_days": 3,
+      "media_evidence_count": 1,
+      "newest_evidence_age_days": 4,
       "anomaly_flags": [
         "policy_execution_alignment",
         "capital_execution_alignment",
@@ -2149,20 +2274,6 @@
           "evidence_grade": "official_headline_discovery"
         },
         {
-          "id": "c3f1670e7f19a229",
-          "event_signature": "a8e3635e118021f9",
-          "family": "project_execution",
-          "title": "Phó Thủ tướng Chính phủ Lê Tiến Châu khảo sát công trình trọng điểm tại Cà Mau",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/pho-thu-tuong-chinh-phu-le-tien-chau-khao-sat-cong-trinh-trong-diem-tai-ca-mau-post1149879.vnp",
-          "observed_at": "2026-11-21T19:12:34+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
           "id": "b36c6853d4043374",
           "family": "policy",
           "title": "Phó Thủ tướng Lê Tiến Châu: Thiết lập cơ chế phòng ngừa rủi ro giá, phát triển thị trường hàng hóa phái sinh",
@@ -2206,6 +2317,21 @@
           "quality": "candidate",
           "origin": "official_headline_discovery",
           "evidence_grade": "official_headline_discovery"
+        },
+        {
+          "id": "949996a6ee878960",
+          "family": "policy",
+          "title": "Phó Thủ tướng Phạm Thị Thanh Trà: Chính sách đặc thù cho du lịch hướng tới tạo giá trị, tránh ưu đãi dàn trải",
+          "publisher": "Báo Chính phủ",
+          "source_url": "https://baochinhphu.vn/pho-thu-tuong-pham-thi-thanh-tra-chinh-sach-dac-thu-cho-du-lich-huong-toi-tao-gia-tri-tranh-uu-dai-dan-trai-102261107171101556.htm",
+          "observed_at": "2026-11-07T12:59:10.803851+00:00",
+          "categories": [
+            "consumer_services"
+          ],
+          "geography": [],
+          "quality": "candidate",
+          "origin": "official_headline_discovery",
+          "evidence_grade": "official_headline_discovery"
         }
       ],
       "investigation_questions": [
@@ -2224,7 +2350,7 @@
         "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
         "procurement được giới hạn trọng số và không thể tự tạo high convergence"
       ],
-      "official_headline_discovery_count": 6,
+      "official_headline_discovery_count": 7,
       "verified_evidence_families": [],
       "discovery_evidence_families": [
         "capital",
@@ -2257,12 +2383,6 @@
       "reason": "geography_belongs_in_regional_radar"
     },
     {
-      "entity_id": "auto-quảng-trị-3b0b65db",
-      "label": "Quảng Trị",
-      "entity_type": "location",
-      "reason": "geography_belongs_in_regional_radar"
-    },
-    {
       "entity_id": "auto-bắc-ninh-a1c0d701",
       "label": "Bắc Ninh",
       "entity_type": "location",
@@ -2285,6 +2405,12 @@
       "label": "Cục Thuế",
       "entity_type": "public_body",
       "reason": "truncated_public_body_name"
+    },
+    {
+      "entity_id": "auto-quảng-trị-3b0b65db",
+      "label": "Quảng Trị",
+      "entity_type": "location",
+      "reason": "geography_belongs_in_regional_radar"
     },
     {
       "entity_id": "auto-cà-mau-5be786d4",
@@ -2313,12 +2439,6 @@
     {
       "entity_id": "auto-thanh-hóa-f0c23044",
       "label": "Thanh Hóa",
-      "entity_type": "location",
-      "reason": "geography_belongs_in_regional_radar"
-    },
-    {
-      "entity_id": "auto-lạng-sơn-761d1ae9",
-      "label": "Lạng Sơn",
       "entity_type": "location",
       "reason": "geography_belongs_in_regional_radar"
     }
