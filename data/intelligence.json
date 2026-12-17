@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T05:50:53.819315+00:00",
+    "generated_at": "2026-12-17T13:01:15.872583+00:00",
     "status": "active",
-    "history_days": 109,
+    "history_days": 110,
     "required_history_days": 14,
     "recent_window_days": 7,
     "baseline_window_days": 21,
@@ -11,34 +11,34 @@
   "category_changes": [
     {
       "category": "labor",
-      "recent_7d": 15,
-      "baseline_21d": 28,
-      "baseline_expected_7d": 9.3,
-      "delta_pct": 61,
+      "recent_7d": 16,
+      "baseline_21d": 27,
+      "baseline_expected_7d": 9.0,
+      "delta_pct": 78,
       "trend": "accelerating",
       "confidence": 93,
       "source_diversity_7d": 2,
-      "explanation": "7 ngày gần nhất có 15 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 9.3."
-    },
-    {
-      "category": "sme",
-      "recent_7d": 17,
-      "baseline_21d": 45,
-      "baseline_expected_7d": 15.0,
-      "delta_pct": 13,
-      "trend": "stable",
-      "confidence": 93,
-      "source_diversity_7d": 2,
-      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
+      "explanation": "7 ngày gần nhất có 16 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 9.0."
     },
     {
       "category": "construction",
-      "recent_7d": 5,
-      "baseline_21d": 13,
-      "baseline_expected_7d": 4.3,
-      "delta_pct": 15,
-      "trend": "stable",
+      "recent_7d": 6,
+      "baseline_21d": 12,
+      "baseline_expected_7d": 4.0,
+      "delta_pct": 50,
+      "trend": "accelerating",
       "confidence": 89,
+      "source_diversity_7d": 2,
+      "explanation": "7 ngày gần nhất có 6 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 4.0."
+    },
+    {
+      "category": "sme",
+      "recent_7d": 18,
+      "baseline_21d": 45,
+      "baseline_expected_7d": 15.0,
+      "delta_pct": 20,
+      "trend": "stable",
+      "confidence": 93,
       "source_diversity_7d": 2,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
@@ -66,12 +66,12 @@
     },
     {
       "category": "fdi_industrial",
-      "recent_7d": 2,
+      "recent_7d": 3,
       "baseline_21d": 5,
       "baseline_expected_7d": 1.7,
       "delta_pct": null,
       "trend": "insufficient_sample",
-      "confidence": 67,
+      "confidence": 69,
       "source_diversity_7d": 2,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
@@ -88,6 +88,17 @@
     },
     {
       "category": "infrastructure",
+      "recent_7d": 2,
+      "baseline_21d": 5,
+      "baseline_expected_7d": 1.7,
+      "delta_pct": null,
+      "trend": "insufficient_sample",
+      "confidence": 55,
+      "source_diversity_7d": 1,
+      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
+    },
+    {
+      "category": "logistics",
       "recent_7d": 1,
       "baseline_21d": 5,
       "baseline_expected_7d": 1.7,
@@ -106,17 +117,6 @@
       "trend": "insufficient_sample",
       "confidence": 55,
       "source_diversity_7d": 1,
-      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
-    },
-    {
-      "category": "logistics",
-      "recent_7d": 0,
-      "baseline_21d": 5,
-      "baseline_expected_7d": 1.7,
-      "delta_pct": null,
-      "trend": "insufficient_sample",
-      "confidence": 50,
-      "source_diversity_7d": 0,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
@@ -155,6 +155,80 @@
   ],
   "top_new_events": [
     {
+      "id": "c40ea8b7971e15f1",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Đề xuất quy định mới về quản lý nạo vét vùng nước cảng biển và đường thủy nội địa",
+      "url": "https://baochinhphu.vn/de-xuat-quy-dinh-moi-ve-quan-ly-nao-vet-vung-nuoc-cang-bien-va-duong-thuy-noi-dia-102261217173816211.htm",
+      "categories": [
+        "infrastructure",
+        "logistics"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-17T13:01:15.872583+00:00"
+    },
+    {
+      "id": "cc882894a557794c",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "TOÀN VĂN: Luật Kinh doanh bất động sản",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-kinh-doanh-bat-dong-san-119261217170822265.htm",
+      "categories": [
+        "construction"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-17T13:01:15.872583+00:00"
+    },
+    {
+      "id": "9ad02de791c2f9b8",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Quy định về tiếp cận mặt bằng sản xuất đối với doanh nghiệp nhỏ và vừa",
+      "url": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-ve-tiep-can-mat-bang-san-xuat-doi-voi-doanh-nghiep-nho-va-vua-119261217171955314.htm",
+      "categories": [
+        "fdi_industrial",
+        "sme"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-17T13:01:15.872583+00:00"
+    },
+    {
+      "id": "b36dd42422e7b91c",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Đề xuất DANH MỤC VỊ TRÍ VIỆC LÀM VIÊN CHỨC",
+      "url": "https://xaydungchinhsach.chinhphu.vn/de-xuat-danh-muc-vi-tri-viec-lam-vien-chuc-119261217080447589.htm",
+      "categories": [
+        "labor"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "hiring",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-17T13:01:15.872583+00:00"
+    },
+    {
       "id": "0f8170d665011eac",
       "source_id": "gov",
       "publisher": "Báo Chính phủ",
@@ -173,7 +247,9 @@
         2026,
         2035
       ],
-      "first_seen_at": "2026-12-17T05:50:53.819315+00:00"
+      "first_seen_at": "2026-12-17T05:50:53.819315+00:00",
+      "collected_at": "2026-12-17T05:50:53.819315+00:00",
+      "last_seen_at": null
     },
     {
       "id": "89a9c2476352e1f6",
@@ -191,7 +267,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-17T05:50:53.819315+00:00"
+      "first_seen_at": "2026-12-17T05:50:53.819315+00:00",
+      "collected_at": "2026-12-17T05:50:53.819315+00:00",
+      "last_seen_at": null
     },
     {
       "id": "09690c04dab7e66b",
@@ -209,7 +287,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-17T05:50:53.819315+00:00"
+      "first_seen_at": "2026-12-17T05:50:53.819315+00:00",
+      "collected_at": "2026-12-17T05:50:53.819315+00:00",
+      "last_seen_at": null
     },
     {
       "id": "f9c32113e4348277",
@@ -358,124 +438,20 @@
       "first_seen_at": "2026-12-16T21:02:55.437321+00:00",
       "collected_at": "2026-12-16T21:02:55.437321+00:00",
       "last_seen_at": null
-    },
-    {
-      "id": "a5f299ebb26df662",
-      "source_id": "gov-policy",
-      "publisher": "Chính sách pháp luật - Chính phủ",
-      "title": "Kết luận số 139-KL/TW về cơ sở dữ liệu vị trí việc làm, phương án biên chế",
-      "url": "https://xaydungchinhsach.chinhphu.vn/ket-luan-so-139-kl-tw-ve-thuc-hien-ket-luan-so-107-kl-tw-tien-do-hoan-thien-co-so-du-lieu-vi-tri-viec-lam-va-phuong-an-bien-che-giai-doan-2027-2031-119261212092430702.htm",
-      "categories": [
-        "labor"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "hiring",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-16T08:32:44.470759+00:00",
-      "collected_at": "2026-12-16T08:32:44.470759+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "63c47da5d141f2c3",
-      "source_id": "gov-policy",
-      "publisher": "Chính sách pháp luật - Chính phủ",
-      "title": "Dự thảo Thông tư quy định chi tiết, hướng dẫn thi hành Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng",
-      "url": "https://xaydungchinhsach.chinhphu.vn/du-thao-thong-tu-quy-dinh-chi-tiet-huong-dan-thi-hanh-luat-nguoi-lao-dong-viet-nam-di-lam-viec-o-nuoc-ngoai-theo-hop-dong-119261216090259779.htm",
-      "categories": [
-        "labor"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "policy_regulation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-16T08:32:44.470759+00:00",
-      "collected_at": "2026-12-16T08:32:44.470759+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "8565f1f9d16a3875",
-      "source_id": "business-registry",
-      "publisher": "Cổng ĐKKD Quốc gia",
-      "title": "Thống kê ngày 16/12/2026 về Đăng ký doanh nghiệp",
-      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
-      "categories": [
-        "sme"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "business_formation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [
-        2026
-      ],
-      "first_seen_at": "2026-12-16T08:32:44.470759+00:00",
-      "collected_at": "2026-12-16T08:32:44.470759+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "880143964adba018",
-      "source_id": "business-registry",
-      "publisher": "Cổng ĐKKD Quốc gia",
-      "title": "Top 4 ngành nghề kinh doanh ngày 16/12 về Đăng ký doanh nghiệp",
-      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
-      "categories": [
-        "sme"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "business_formation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-16T08:32:44.470759+00:00",
-      "collected_at": "2026-12-16T08:32:44.470759+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "48a221b629fbcca4",
-      "source_id": "sbv",
-      "publisher": "Ngân hàng Nhà nước Việt Nam",
-      "title": "Nghị định số 436/2026/NĐ-CP: Đẩy mạnh cắt giảm thủ tục hành chính, tạo thuận lợi cho hoạt động thanh toán không dùng tiền mặt",
-      "url": "https://sbv.gov.vn/w/ngh%E1%BB%8B-%C4%91%E1%BB%8Bnh-s%E1%BB%91-436/2026/n%C4%91-cp-%C4%91%E1%BA%A9y-m%E1%BA%A1nh-c%E1%BA%AFt-gi%E1%BA%A3m-th%E1%BB%A7-t%E1%BB%A5c-h%C3%A0nh-ch%C3%ADnh-t%E1%BA%A1o-thu%E1%BA%ADn-l%E1%BB%A3i-cho-ho%E1%BA%A1t-%C4%91%E1%BB%99ng-thanh-to%C3%A1n-kh-1",
-      "categories": [
-        "policy"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "policy_regulation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [
-        2026
-      ],
-      "first_seen_at": "2026-12-16T08:32:44.470759+00:00",
-      "collected_at": "2026-12-16T08:32:44.470759+00:00",
-      "last_seen_at": null
     }
   ],
   "event_types_7d": {
-    "hiring": 14,
+    "policy_regulation": 15,
+    "hiring": 15,
     "business_formation": 14,
-    "policy_regulation": 12,
     "market_data": 2,
     "infrastructure_delivery": 1
   },
   "geographies_7d": {},
   "coverage": {
-    "historical_events": 1651,
-    "candidate_events": 675,
-    "reference_events": 971,
+    "historical_events": 1661,
+    "candidate_events": 679,
+    "reference_events": 977,
     "unique_candidate_sources": 7,
     "source_errors_last_run": 1
   },
