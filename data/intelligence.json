@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T21:02:55.437321+00:00",
+    "generated_at": "2026-12-17T05:50:53.819315+00:00",
     "status": "active",
     "history_days": 109,
     "required_history_days": 14,
@@ -10,22 +10,22 @@
   },
   "category_changes": [
     {
+      "category": "labor",
+      "recent_7d": 15,
+      "baseline_21d": 28,
+      "baseline_expected_7d": 9.3,
+      "delta_pct": 61,
+      "trend": "accelerating",
+      "confidence": 93,
+      "source_diversity_7d": 2,
+      "explanation": "7 ngày gần nhất có 15 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 9.3."
+    },
+    {
       "category": "sme",
       "recent_7d": 17,
       "baseline_21d": 45,
       "baseline_expected_7d": 15.0,
       "delta_pct": 13,
-      "trend": "stable",
-      "confidence": 93,
-      "source_diversity_7d": 2,
-      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
-    },
-    {
-      "category": "labor",
-      "recent_7d": 13,
-      "baseline_21d": 28,
-      "baseline_expected_7d": 9.3,
-      "delta_pct": 39,
       "trend": "stable",
       "confidence": 93,
       "source_diversity_7d": 2,
@@ -55,14 +55,14 @@
     },
     {
       "category": "energy",
-      "recent_7d": 1,
-      "baseline_21d": 8,
-      "baseline_expected_7d": 2.7,
-      "delta_pct": -62,
-      "trend": "stable",
-      "confidence": 55,
-      "source_diversity_7d": 1,
-      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
+      "recent_7d": 0,
+      "baseline_21d": 9,
+      "baseline_expected_7d": 3.0,
+      "delta_pct": -100,
+      "trend": "cooling",
+      "confidence": 58,
+      "source_diversity_7d": 0,
+      "explanation": "Tần suất candidate events giảm: 0 trong 7 ngày so với baseline 3.0."
     },
     {
       "category": "fdi_industrial",
@@ -76,14 +76,14 @@
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
-      "category": "monetary",
-      "recent_7d": 1,
-      "baseline_21d": 3,
-      "baseline_expected_7d": 1.0,
+      "category": "consumer_services",
+      "recent_7d": 2,
+      "baseline_21d": 0,
+      "baseline_expected_7d": 0.0,
       "delta_pct": null,
       "trend": "insufficient_sample",
-      "confidence": 55,
-      "source_diversity_7d": 1,
+      "confidence": 57,
+      "source_diversity_7d": 2,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
@@ -120,14 +120,14 @@
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
-      "category": "consumer_services",
-      "recent_7d": 1,
-      "baseline_21d": 0,
-      "baseline_expected_7d": 0.0,
+      "category": "monetary",
+      "recent_7d": 0,
+      "baseline_21d": 4,
+      "baseline_expected_7d": 1.3,
       "delta_pct": null,
       "trend": "insufficient_sample",
-      "confidence": 49,
-      "source_diversity_7d": 1,
+      "confidence": 48,
+      "source_diversity_7d": 0,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
@@ -155,6 +155,63 @@
   ],
   "top_new_events": [
     {
+      "id": "0f8170d665011eac",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Phê duyệt Chương trình xúc tiến du lịch quốc gia giai đoạn 2026 - 2035",
+      "url": "https://baochinhphu.vn/phe-duyet-chuong-trinh-xuc-tien-du-lich-quoc-gia-giai-doan-2026-2035-102261217102032476.htm",
+      "categories": [
+        "consumer_services"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2026,
+        2035
+      ],
+      "first_seen_at": "2026-12-17T05:50:53.819315+00:00"
+    },
+    {
+      "id": "89a9c2476352e1f6",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Đề xuất quy định mới về quản lý công chức, viên chức và vị trí việc làm",
+      "url": "https://xaydungchinhsach.chinhphu.vn/de-xuat-quy-dinh-moi-ve-quan-ly-cong-chuc-vien-chuc-va-vi-tri-viec-lam-119261217074513915.htm",
+      "categories": [
+        "labor"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "hiring",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-17T05:50:53.819315+00:00"
+    },
+    {
+      "id": "09690c04dab7e66b",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Đề xuất DANH MỤC VỊ TRÍ VIỆC LÀM CÔNG CHỨC",
+      "url": "https://xaydungchinhsach.chinhphu.vn/de-xuat-danh-muc-vi-tri-viec-lam-cong-chuc-119261217075924538.htm",
+      "categories": [
+        "labor"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "hiring",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-17T05:50:53.819315+00:00"
+    },
+    {
       "id": "f9c32113e4348277",
       "source_id": "gov",
       "publisher": "Báo Chính phủ",
@@ -172,7 +229,9 @@
       "mentioned_years": [
         2027
       ],
-      "first_seen_at": "2026-12-16T21:02:55.437321+00:00"
+      "first_seen_at": "2026-12-16T21:02:55.437321+00:00",
+      "collected_at": "2026-12-16T21:02:55.437321+00:00",
+      "last_seen_at": null
     },
     {
       "id": "d709d8f1182a916d",
@@ -190,7 +249,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-16T21:02:55.437321+00:00"
+      "first_seen_at": "2026-12-16T21:02:55.437321+00:00",
+      "collected_at": "2026-12-16T21:02:55.437321+00:00",
+      "last_seen_at": null
     },
     {
       "id": "40886a9259106177",
@@ -210,7 +271,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-16T21:02:55.437321+00:00"
+      "first_seen_at": "2026-12-16T21:02:55.437321+00:00",
+      "collected_at": "2026-12-16T21:02:55.437321+00:00",
+      "last_seen_at": null
     },
     {
       "id": "3e61258101db1cd5",
@@ -228,7 +291,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-16T21:02:55.437321+00:00"
+      "first_seen_at": "2026-12-16T21:02:55.437321+00:00",
+      "collected_at": "2026-12-16T21:02:55.437321+00:00",
+      "last_seen_at": null
     },
     {
       "id": "a18467c50a19e70b",
@@ -248,7 +313,9 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-12-16T21:02:55.437321+00:00"
+      "first_seen_at": "2026-12-16T21:02:55.437321+00:00",
+      "collected_at": "2026-12-16T21:02:55.437321+00:00",
+      "last_seen_at": null
     },
     {
       "id": "925365f82607822e",
@@ -268,7 +335,9 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-12-16T21:02:55.437321+00:00"
+      "first_seen_at": "2026-12-16T21:02:55.437321+00:00",
+      "collected_at": "2026-12-16T21:02:55.437321+00:00",
+      "last_seen_at": null
     },
     {
       "id": "0864d2dcc459513d",
@@ -286,7 +355,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-16T21:02:55.437321+00:00"
+      "first_seen_at": "2026-12-16T21:02:55.437321+00:00",
+      "collected_at": "2026-12-16T21:02:55.437321+00:00",
+      "last_seen_at": null
     },
     {
       "id": "a5f299ebb26df662",
@@ -394,18 +465,17 @@
     }
   ],
   "event_types_7d": {
+    "hiring": 14,
     "business_formation": 14,
-    "hiring": 12,
     "policy_regulation": 12,
     "market_data": 2,
-    "infrastructure_delivery": 1,
-    "procurement": 1
+    "infrastructure_delivery": 1
   },
   "geographies_7d": {},
   "coverage": {
-    "historical_events": 1644,
-    "candidate_events": 672,
-    "reference_events": 967,
+    "historical_events": 1651,
+    "candidate_events": 675,
+    "reference_events": 971,
     "unique_candidate_sources": 7,
     "source_errors_last_run": 1
   },
