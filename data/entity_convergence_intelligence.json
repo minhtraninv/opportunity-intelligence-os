@@ -1,11 +1,11 @@
 {
   "meta": {
     "version": "2.7.0",
-    "generated_at": "2026-12-18T12:45:04.007922+00:00",
+    "generated_at": "2026-12-18T21:59:32.118300+00:00",
     "mode": "open_world_cross_domain_entity_convergence",
     "principle": "unknown_entities_may_enter_but_importance_requires_independent_evidence",
     "trust_patch": "3.0.1",
-    "trust_hardened_at": "2026-12-18T12:45:04.674272+00:00"
+    "trust_hardened_at": "2026-12-18T21:59:32.561300+00:00"
   },
   "thesis": "Entity Convergence không còn bị giới hạn bởi danh sách biết trước: candidate mới có thể tự xuất hiện từ dòng tin. Media giúp giảm blind spot; high convergence vẫn cần primary evidence. Mục tiêu là 'đừng bỏ qua', không phải 'hãy mua/làm'.",
   "coverage": {
@@ -634,6 +634,126 @@
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     },
     {
+      "entity_id": "long_thanh_airport",
+      "label": "Cảng hàng không quốc tế Long Thành",
+      "entity_type": "strategic_project",
+      "entity_origin": "curated_registry",
+      "status": "discovery_convergence",
+      "convergence_score": 18,
+      "why_now": "Cảng hàng không quốc tế Long Thành đã có ít nhất hai loại bằng chứng khác nhau cùng chỉ tới, trong đó có evidence primary. Cần kiểm tra đây là thay đổi cấu trúc hay chỉ là nhiều biểu hiện của cùng một sự kiện.",
+      "evidence_families": [
+        "policy",
+        "project_execution"
+      ],
+      "independent_publishers": [
+        "Chính sách pháp luật - Chính phủ",
+        "Thanh Niên Kinh tế",
+        "Tuổi Trẻ Kinh doanh",
+        "VietnamPlus Kinh tế"
+      ],
+      "event_count": 4,
+      "primary_evidence_count": 0,
+      "media_evidence_count": 3,
+      "newest_evidence_age_days": 0,
+      "anomaly_flags": [
+        "policy_execution_alignment",
+        "persistent_multi_period_attention"
+      ],
+      "theme_context": [
+        {
+          "theme_id": "logistics_trade",
+          "label": "logistics_trade",
+          "score": null,
+          "status": null
+        }
+      ],
+      "regional_context": [],
+      "evidence": [
+        {
+          "id": "800c8903ae4b8194",
+          "event_signature": "58329b90c5e573bd",
+          "family": "project_execution",
+          "title": "Lý do đề xuất lùi khai thác sân bay Long Thành đến tháng 10 năm sau?",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/ly-do-de-xuat-lui-khai-thac-san-bay-long-thanh-den-thang-10-nam-sau-100261218200707846.htm",
+          "observed_at": "2026-12-18T21:59:16.041373+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "88d1ae7a93c39c3c",
+          "event_signature": "9f0913472475f53e",
+          "family": "project_execution",
+          "title": "Chính thức báo cáo Chính phủ việc lùi khai thác sân bay Long Thành gần 1 năm",
+          "publisher": "Thanh Niên Kinh tế",
+          "source_url": "https://thanhnien.vn/chinh-thuc-bao-cao-chinh-phu-viec-lui-khai-thac-san-bay-long-thanh-gan-1-nam-185261218164124297.htm",
+          "observed_at": "2026-12-18T09:43:00+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "9e198a53a6743b74",
+          "event_signature": "d6c26641dd3318e6",
+          "family": "project_execution",
+          "title": "Đồng Nai đón cơ hội trở thành đầu mối logistics hàng không khu vực phía Nam",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/dong-nai-don-co-hoi-tro-thanh-dau-moi-logistics-hang-khong-khu-vuc-phia-nam-post1154766.vnp",
+          "observed_at": "2026-12-15T16:34:41+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "e6dcd3748a139401",
+          "family": "policy",
+          "title": "Quy định mức giá dịch vụ phục vụ hành khách tại Cảng hàng không quốc tế Long Thành",
+          "publisher": "Chính sách pháp luật - Chính phủ",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-muc-gia-dich-vu-phuc-vu-hanh-khach-tai-cang-hang-khong-quoc-te-long-thanh-119260929171329073.htm",
+          "observed_at": "2026-09-29T12:51:54.496115+00:00",
+          "categories": [
+            "logistics"
+          ],
+          "geography": [
+            "Đồng Nai"
+          ],
+          "quality": "candidate",
+          "origin": "official_headline_discovery",
+          "evidence_grade": "official_headline_discovery"
+        }
+      ],
+      "investigation_questions": [
+        "Các bằng chứng này có thật sự độc lập hay chỉ là nhiều bài viết về cùng một sự kiện?",
+        "Entity này đang nhận lợi ích trực tiếp, chịu chi phí, hay chỉ xuất hiện cạnh dòng tiền lớn?",
+        "Có bằng chứng vận hành/CAPEX/khách hàng/doanh thu nào xác nhận câu chuyện không?",
+        "Nếu hiện chỉ là media discovery, nguồn primary nào cần mở để xác minh?",
+        "Điều gì phải xảy ra để thesis bị hạ cấp?",
+        "Người nhìn từ tài chính, kinh doanh, nghề nghiệp hoặc công nghệ có thể rút ra câu hỏi nghiên cứu nào khác nhau?"
+      ],
+      "do_not_infer": [
+        "convergence không đồng nghĩa cơ hội đầu tư",
+        "xuất hiện nhiều không đồng nghĩa được ưu ái hoặc chắc chắn hưởng lợi",
+        "media discovery không phải bằng chứng primary",
+        "auto-discovered entity chỉ là candidate tên tổ chức, không phải xác nhận pháp nhân",
+        "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
+        "procurement được giới hạn trọng số và không thể tự tạo high convergence"
+      ],
+      "official_headline_discovery_count": 1,
+      "verified_evidence_families": [],
+      "discovery_evidence_families": [
+        "policy",
+        "project_execution"
+      ],
+      "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
+    },
+    {
       "entity_id": "masan_group",
       "label": "Masan",
       "entity_type": "business_group",
@@ -824,7 +944,7 @@
         "VietnamPlus Kinh tế",
         "VnExpress Kinh doanh"
       ],
-      "event_count": 9,
+      "event_count": 10,
       "primary_evidence_count": 0,
       "media_evidence_count": 8,
       "newest_evidence_age_days": 0,
@@ -836,6 +956,20 @@
       "theme_context": [],
       "regional_context": [],
       "evidence": [
+        {
+          "id": "307fd804438af860",
+          "event_signature": "b0548b360e827e40",
+          "family": "capital",
+          "title": "Tổng giám đốc Vin Oil & Gas bác tin đồn mua cổ phần BSR",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/tong-giam-doc-vin-oil-gas-bac-tin-don-mua-co-phan-bsr-100261218203100633.htm",
+          "observed_at": "2026-12-18T21:59:16.041373+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
         {
           "id": "ac231abb233fdaee",
           "event_signature": "56a5d76c6e752781",
@@ -928,20 +1062,6 @@
           "publisher": "Tuổi Trẻ Kinh doanh",
           "source_url": "https://tuoitre.vn/vinhomes-bac-thong-tin-gian-tien-do-loat-du-an-vi-thieu-tien-100261203151205674.htm",
           "observed_at": "2026-12-04T07:56:26.407618+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "d14caba229f43074",
-          "event_signature": "1512f02cf74b4b0b",
-          "family": "strategy",
-          "title": "Đọc nhanh 1-12: VinFast mua nhà máy ô tô của Mercedes-Benz và Nissan; Tin vui cho Vietcombank, BIDV...",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/doc-nhanh-1-12-vinfast-mua-nha-may-o-to-cua-mercedes-benz-va-nissan-tin-vui-cho-vietcombank-bidv-10026120106503738.htm",
-          "observed_at": "2026-12-02T02:26:55.687423+00:00",
           "categories": [],
           "geography": [],
           "quality": "media_discovery",
@@ -1188,7 +1308,7 @@
           "title": "Phó Thủ tướng Hồ Quốc Dũng: Hạn chế thu hồi đất của VRG để giao cho các dự án tư nhân",
           "publisher": "Tuổi Trẻ Kinh doanh",
           "source_url": "https://tuoitre.vn/pho-thu-tuong-ho-quoc-dung-han-che-thu-hoi-dat-cua-vrg-de-giao-cho-cac-du-an-tu-nhan-100261217135420472.htm",
-          "observed_at": "2026-12-18T12:44:44.779624+00:00",
+          "observed_at": "2026-12-18T21:59:16.041373+00:00",
           "categories": [],
           "geography": [],
           "quality": "media_discovery",
@@ -1202,7 +1322,7 @@
           "title": "Phó Thủ tướng yêu cầu nghiên cứu tạm dừng biện pháp tạm hoãn xuất cảnh do nợ thuế",
           "publisher": "Tuổi Trẻ Kinh doanh",
           "source_url": "https://tuoitre.vn/pho-thu-tuong-yeu-cau-nghien-cuu-tam-dung-bien-phap-tam-hoan-xuat-canh-do-no-thue-100261218162803236.htm",
-          "observed_at": "2026-12-18T12:44:44.779624+00:00",
+          "observed_at": "2026-12-18T21:59:16.041373+00:00",
           "categories": [],
           "geography": [],
           "quality": "media_discovery",
@@ -1346,7 +1466,7 @@
       "event_count": 14,
       "primary_evidence_count": 0,
       "media_evidence_count": 5,
-      "newest_evidence_age_days": 3,
+      "newest_evidence_age_days": 4,
       "anomaly_flags": [
         "policy_execution_alignment",
         "strategy_execution_alignment",
@@ -1526,7 +1646,7 @@
       "event_count": 5,
       "primary_evidence_count": 0,
       "media_evidence_count": 5,
-      "newest_evidence_age_days": 2,
+      "newest_evidence_age_days": 3,
       "anomaly_flags": [
         "media_only_needs_primary_verification"
       ],
@@ -1631,125 +1751,6 @@
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     },
     {
-      "entity_id": "long_thanh_airport",
-      "label": "Cảng hàng không quốc tế Long Thành",
-      "entity_type": "strategic_project",
-      "entity_origin": "curated_registry",
-      "status": "discovery_convergence",
-      "convergence_score": 14,
-      "why_now": "Cảng hàng không quốc tế Long Thành đã có ít nhất hai loại bằng chứng khác nhau cùng chỉ tới, trong đó có evidence primary. Cần kiểm tra đây là thay đổi cấu trúc hay chỉ là nhiều biểu hiện của cùng một sự kiện.",
-      "evidence_families": [
-        "policy",
-        "project_execution"
-      ],
-      "independent_publishers": [
-        "Chính sách pháp luật - Chính phủ",
-        "Thanh Niên Kinh tế",
-        "VietnamPlus Kinh tế"
-      ],
-      "event_count": 4,
-      "primary_evidence_count": 0,
-      "media_evidence_count": 3,
-      "newest_evidence_age_days": 0,
-      "anomaly_flags": [
-        "policy_execution_alignment",
-        "persistent_multi_period_attention"
-      ],
-      "theme_context": [
-        {
-          "theme_id": "logistics_trade",
-          "label": "logistics_trade",
-          "score": null,
-          "status": null
-        }
-      ],
-      "regional_context": [],
-      "evidence": [
-        {
-          "id": "88d1ae7a93c39c3c",
-          "event_signature": "9f0913472475f53e",
-          "family": "project_execution",
-          "title": "Chính thức báo cáo Chính phủ việc lùi khai thác sân bay Long Thành gần 1 năm",
-          "publisher": "Thanh Niên Kinh tế",
-          "source_url": "https://thanhnien.vn/chinh-thuc-bao-cao-chinh-phu-viec-lui-khai-thac-san-bay-long-thanh-gan-1-nam-185261218164124297.htm",
-          "observed_at": "2026-12-18T09:43:00+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "9e198a53a6743b74",
-          "event_signature": "d6c26641dd3318e6",
-          "family": "project_execution",
-          "title": "Đồng Nai đón cơ hội trở thành đầu mối logistics hàng không khu vực phía Nam",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/dong-nai-don-co-hoi-tro-thanh-dau-moi-logistics-hang-khong-khu-vuc-phia-nam-post1154766.vnp",
-          "observed_at": "2026-12-15T16:34:41+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "4bc75ac037a512c2",
-          "event_signature": "744590202dbd0a72",
-          "family": "project_execution",
-          "title": "Mở rộng không gian phát triển, đưa công nghiệp phía Bắc Đồng Nai bứt phá",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/mo-rong-khong-gian-phat-trien-dua-cong-nghiep-phia-bac-dong-nai-but-pha-post1154567.vnp",
-          "observed_at": "2026-12-14T18:19:12+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "e6dcd3748a139401",
-          "family": "policy",
-          "title": "Quy định mức giá dịch vụ phục vụ hành khách tại Cảng hàng không quốc tế Long Thành",
-          "publisher": "Chính sách pháp luật - Chính phủ",
-          "source_url": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-muc-gia-dich-vu-phuc-vu-hanh-khach-tai-cang-hang-khong-quoc-te-long-thanh-119260929171329073.htm",
-          "observed_at": "2026-09-29T12:51:54.496115+00:00",
-          "categories": [
-            "logistics"
-          ],
-          "geography": [
-            "Đồng Nai"
-          ],
-          "quality": "candidate",
-          "origin": "official_headline_discovery",
-          "evidence_grade": "official_headline_discovery"
-        }
-      ],
-      "investigation_questions": [
-        "Các bằng chứng này có thật sự độc lập hay chỉ là nhiều bài viết về cùng một sự kiện?",
-        "Entity này đang nhận lợi ích trực tiếp, chịu chi phí, hay chỉ xuất hiện cạnh dòng tiền lớn?",
-        "Có bằng chứng vận hành/CAPEX/khách hàng/doanh thu nào xác nhận câu chuyện không?",
-        "Nếu hiện chỉ là media discovery, nguồn primary nào cần mở để xác minh?",
-        "Điều gì phải xảy ra để thesis bị hạ cấp?",
-        "Người nhìn từ tài chính, kinh doanh, nghề nghiệp hoặc công nghệ có thể rút ra câu hỏi nghiên cứu nào khác nhau?"
-      ],
-      "do_not_infer": [
-        "convergence không đồng nghĩa cơ hội đầu tư",
-        "xuất hiện nhiều không đồng nghĩa được ưu ái hoặc chắc chắn hưởng lợi",
-        "media discovery không phải bằng chứng primary",
-        "auto-discovered entity chỉ là candidate tên tổ chức, không phải xác nhận pháp nhân",
-        "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
-        "procurement được giới hạn trọng số và không thể tự tạo high convergence"
-      ],
-      "official_headline_discovery_count": 1,
-      "verified_evidence_families": [],
-      "discovery_evidence_families": [
-        "policy",
-        "project_execution"
-      ],
-      "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
-    },
-    {
       "entity_id": "auto-vietjet-b0c33c77",
       "label": "Vietjet",
       "entity_type": "organization_candidate",
@@ -1769,7 +1770,7 @@
       "event_count": 8,
       "primary_evidence_count": 0,
       "media_evidence_count": 8,
-      "newest_evidence_age_days": 4,
+      "newest_evidence_age_days": 5,
       "anomaly_flags": [
         "strategy_execution_alignment",
         "media_only_needs_primary_verification"
