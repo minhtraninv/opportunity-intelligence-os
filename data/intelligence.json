@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T22:04:05.291448+00:00",
+    "generated_at": "2026-12-18T05:20:53.919268+00:00",
     "status": "active",
     "history_days": 110,
     "required_history_days": 14,
@@ -11,34 +11,34 @@
   "category_changes": [
     {
       "category": "labor",
-      "recent_7d": 16,
+      "recent_7d": 17,
       "baseline_21d": 27,
       "baseline_expected_7d": 9.0,
-      "delta_pct": 78,
+      "delta_pct": 89,
       "trend": "accelerating",
       "confidence": 93,
       "source_diversity_7d": 2,
-      "explanation": "7 ngày gần nhất có 16 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 9.0."
-    },
-    {
-      "category": "construction",
-      "recent_7d": 6,
-      "baseline_21d": 12,
-      "baseline_expected_7d": 4.0,
-      "delta_pct": 50,
-      "trend": "accelerating",
-      "confidence": 89,
-      "source_diversity_7d": 2,
-      "explanation": "7 ngày gần nhất có 6 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 4.0."
+      "explanation": "7 ngày gần nhất có 17 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 9.0."
     },
     {
       "category": "sme",
-      "recent_7d": 20,
-      "baseline_21d": 43,
-      "baseline_expected_7d": 14.3,
-      "delta_pct": 40,
+      "recent_7d": 18,
+      "baseline_21d": 45,
+      "baseline_expected_7d": 15.0,
+      "delta_pct": 20,
       "trend": "stable",
       "confidence": 93,
+      "source_diversity_7d": 2,
+      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
+    },
+    {
+      "category": "construction",
+      "recent_7d": 5,
+      "baseline_21d": 13,
+      "baseline_expected_7d": 4.3,
+      "delta_pct": 15,
+      "trend": "stable",
+      "confidence": 89,
       "source_diversity_7d": 2,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
@@ -155,6 +155,24 @@
   ],
   "top_new_events": [
     {
+      "id": "0538664f0baf730d",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Hoàn thiện đề án vị trí việc làm; bố trí nhân sự; thực hiện đầy đủ chế độ, chính sách đối với viên chức Trạm Y tế",
+      "url": "https://xaydungchinhsach.chinhphu.vn/hoan-thien-de-an-vi-tri-viec-lam-bo-tri-nhan-su-thuc-hien-day-du-che-do-chinh-sach-doi-voi-vien-chuc-tram-y-te-119261218102132361.htm",
+      "categories": [
+        "labor"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "hiring",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-18T05:20:53.919268+00:00"
+    },
+    {
       "id": "9e4a039c8b63c386",
       "source_id": "business-registry",
       "publisher": "Cổng ĐKKD Quốc gia",
@@ -172,7 +190,9 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-12-17T22:04:05.291448+00:00"
+      "first_seen_at": "2026-12-17T22:04:05.291448+00:00",
+      "collected_at": "2026-12-17T22:04:05.291448+00:00",
+      "last_seen_at": null
     },
     {
       "id": "e8af1c9d97dc3b6e",
@@ -190,7 +210,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-17T22:04:05.291448+00:00"
+      "first_seen_at": "2026-12-17T22:04:05.291448+00:00",
+      "collected_at": "2026-12-17T22:04:05.291448+00:00",
+      "last_seen_at": null
     },
     {
       "id": "c40ea8b7971e15f1",
@@ -339,17 +361,17 @@
     }
   ],
   "event_types_7d": {
-    "business_formation": 16,
-    "policy_regulation": 15,
-    "hiring": 15,
+    "hiring": 16,
+    "business_formation": 14,
+    "policy_regulation": 14,
     "market_data": 2,
     "infrastructure_delivery": 1
   },
   "geographies_7d": {},
   "coverage": {
-    "historical_events": 1663,
-    "candidate_events": 681,
-    "reference_events": 977,
+    "historical_events": 1669,
+    "candidate_events": 682,
+    "reference_events": 982,
     "unique_candidate_sources": 7,
     "source_errors_last_run": 2
   },
