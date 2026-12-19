@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T21:58:12.493104+00:00",
+    "generated_at": "2026-12-19T05:10:14.166556+00:00",
     "status": "active",
     "history_days": 111,
     "required_history_days": 14,
@@ -88,7 +88,7 @@
     },
     {
       "category": "infrastructure",
-      "recent_7d": 3,
+      "recent_7d": 4,
       "baseline_21d": 5,
       "baseline_expected_7d": 1.7,
       "delta_pct": null,
@@ -98,8 +98,8 @@
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
-      "category": "monetary",
-      "recent_7d": 1,
+      "category": "logistics",
+      "recent_7d": 2,
       "baseline_21d": 4,
       "baseline_expected_7d": 1.3,
       "delta_pct": null,
@@ -109,7 +109,7 @@
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
-      "category": "logistics",
+      "category": "monetary",
       "recent_7d": 1,
       "baseline_21d": 4,
       "baseline_expected_7d": 1.3,
@@ -155,6 +155,27 @@
   ],
   "top_new_events": [
     {
+      "id": "e0d44aa02fc88c8a",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Hơn 1,2 tỷ tấn hàng hóa qua cảng biển năm 2026, duy trì tăng trưởng hai con số",
+      "url": "https://baochinhphu.vn/hon-12-ty-tan-hang-hoa-qua-cang-bien-nam-2026-duy-tri-tang-truong-hai-con-so-102261218230501793.htm",
+      "categories": [
+        "logistics",
+        "infrastructure"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "market_data",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2026
+      ],
+      "first_seen_at": "2026-12-19T05:10:14.166556+00:00"
+    },
+    {
       "id": "550d4fc14b5dafde",
       "source_id": "business-registry",
       "publisher": "Cổng ĐKKD Quốc gia",
@@ -172,7 +193,9 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-12-18T21:58:12.493104+00:00"
+      "first_seen_at": "2026-12-18T21:58:12.493104+00:00",
+      "collected_at": "2026-12-18T21:58:12.493104+00:00",
+      "last_seen_at": null
     },
     {
       "id": "7aceb0ed61b34d47",
@@ -190,7 +213,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-18T21:58:12.493104+00:00"
+      "first_seen_at": "2026-12-18T21:58:12.493104+00:00",
+      "collected_at": "2026-12-18T21:58:12.493104+00:00",
+      "last_seen_at": null
     },
     {
       "id": "f6fb14141af19390",
@@ -316,55 +341,13 @@
       "first_seen_at": "2026-12-18T05:20:53.919268+00:00",
       "collected_at": "2026-12-18T05:20:53.919268+00:00",
       "last_seen_at": null
-    },
-    {
-      "id": "9e4a039c8b63c386",
-      "source_id": "business-registry",
-      "publisher": "Cổng ĐKKD Quốc gia",
-      "title": "Thống kê ngày 18/12/2026 về Đăng ký doanh nghiệp",
-      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
-      "categories": [
-        "sme"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "business_formation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [
-        2026
-      ],
-      "first_seen_at": "2026-12-17T22:04:05.291448+00:00",
-      "collected_at": "2026-12-17T22:04:05.291448+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "e8af1c9d97dc3b6e",
-      "source_id": "business-registry",
-      "publisher": "Cổng ĐKKD Quốc gia",
-      "title": "Top 4 ngành nghề kinh doanh ngày 18/12 về Đăng ký doanh nghiệp",
-      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
-      "categories": [
-        "sme"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "business_formation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-17T22:04:05.291448+00:00",
-      "collected_at": "2026-12-17T22:04:05.291448+00:00",
-      "last_seen_at": null
     }
   ],
   "event_types_7d": {
     "business_formation": 17,
     "hiring": 16,
     "policy_regulation": 15,
-    "market_data": 3,
+    "market_data": 4,
     "capital_flow": 1,
     "infrastructure_delivery": 1
   },
@@ -372,13 +355,13 @@
     "Huế": 1
   },
   "coverage": {
-    "historical_events": 1680,
-    "candidate_events": 689,
-    "reference_events": 986,
+    "historical_events": 1682,
+    "candidate_events": 690,
+    "reference_events": 987,
     "unique_candidate_sources": 7,
-    "source_errors_last_run": 1
+    "source_errors_last_run": 2
   },
   "warnings": [
-    "Có 1 nguồn lỗi ở lần thu thập gần nhất; độ phủ dữ liệu bị giảm."
+    "Có 2 nguồn lỗi ở lần thu thập gần nhất; độ phủ dữ liệu bị giảm."
   ]
 }

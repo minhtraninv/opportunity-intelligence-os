@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "2.7.0",
-    "generated_at": "2026-12-18T21:59:16.041373+00:00",
+    "generated_at": "2026-12-19T05:11:36.032193+00:00",
     "mode": "open_world_economic_entity_discovery",
     "principle": "known_registry_normalizes_aliases_but_unknown_entities_can_enter_as_conservative_candidates",
     "trust_patch": "3.0.1"
@@ -10,8 +10,8 @@
     "sources": 4,
     "healthy_sources": 4,
     "recent_events": 614,
-    "entities_seen_recently": 214,
-    "auto_discovered_entities": 203,
+    "entities_seen_recently": 216,
+    "auto_discovered_entities": 205,
     "history_events": 2000
   },
   "source_health": [
@@ -19,35 +19,35 @@
       "source_id": "vnexpress-business",
       "publisher": "VnExpress Kinh doanh",
       "status": "ok",
-      "items_this_run": 7,
+      "items_this_run": 8,
       "error": null
     },
     {
       "source_id": "tuoitre-business",
       "publisher": "Tuổi Trẻ Kinh doanh",
       "status": "ok",
-      "items_this_run": 7,
+      "items_this_run": 6,
       "error": null
     },
     {
       "source_id": "thanhnien-economy",
       "publisher": "Thanh Niên Kinh tế",
       "status": "ok",
-      "items_this_run": 10,
+      "items_this_run": 8,
       "error": null
     },
     {
       "source_id": "vietnamplus-economy",
       "publisher": "VietnamPlus Kinh tế",
       "status": "ok",
-      "items_this_run": 2,
+      "items_this_run": 3,
       "error": null
     }
   ],
   "entity_counts": [
     {
       "entity_id": "long_thanh_airport",
-      "recent_events": 33
+      "recent_events": 31
     },
     {
       "entity_id": "auto-apec-c4ad10a0",
@@ -66,11 +66,11 @@
       "recent_events": 16
     },
     {
-      "entity_id": "masan_group",
+      "entity_id": "auto-hải-phòng-48a73a83",
       "recent_events": 15
     },
     {
-      "entity_id": "auto-hải-phòng-48a73a83",
+      "entity_id": "masan_group",
       "recent_events": 14
     },
     {
@@ -278,6 +278,10 @@
       "recent_events": 3
     },
     {
+      "entity_id": "fpt_group",
+      "recent_events": 2
+    },
+    {
       "entity_id": "auto-việt-nam-argentina-59003288",
       "recent_events": 2
     },
@@ -406,10 +410,6 @@
       "recent_events": 2
     },
     {
-      "entity_id": "auto-việt-nam-trung-quốc-2790ec4b",
-      "recent_events": 2
-    },
-    {
       "entity_id": "auto-kn-holdings-c7c98923",
       "recent_events": 2
     },
@@ -442,11 +442,23 @@
       "recent_events": 2
     },
     {
-      "entity_id": "auto-việt-nam-lào-44a3b302",
+      "entity_id": "auto-phúc-sinh-43df97d5",
       "recent_events": 1
     },
     {
-      "entity_id": "auto-phúc-sinh-43df97d5",
+      "entity_id": "auto-bà-đặng-tuyết-dung-50461aa0",
+      "recent_events": 1
+    },
+    {
+      "entity_id": "auto-kienlongbank-177b75f0",
+      "recent_events": 1
+    },
+    {
+      "entity_id": "auto-viet-phoenix-air-9e424ecc",
+      "recent_events": 1
+    },
+    {
+      "entity_id": "auto-việt-nam-lào-44a3b302",
       "recent_events": 1
     },
     {
@@ -479,10 +491,6 @@
     },
     {
       "entity_id": "auto-quỹ-kiến-4f0afa8c",
-      "recent_events": 1
-    },
-    {
-      "entity_id": "fpt_group",
       "recent_events": 1
     },
     {
@@ -770,6 +778,10 @@
       "recent_events": 1
     },
     {
+      "entity_id": "auto-việt-nam-trung-quốc-2790ec4b",
+      "recent_events": 1
+    },
+    {
       "entity_id": "auto-openai-7d3bbb5c",
       "recent_events": 1
     },
@@ -896,10 +908,6 @@
     {
       "entity_id": "auto-ecb-a1c9c5f8",
       "recent_events": 1
-    },
-    {
-      "entity_id": "auto-winx-cf314d45",
-      "recent_events": 1
     }
   ],
   "auto_entities": [
@@ -955,7 +963,7 @@
       "aliases": [
         "Hải Phòng"
       ],
-      "recent_events": 14,
+      "recent_events": 15,
       "families": [
         "labor",
         "operating",
@@ -2650,24 +2658,6 @@
       "suppression_reason": null
     },
     {
-      "id": "auto-việt-nam-trung-quốc-2790ec4b",
-      "label": "Việt Nam-Trung Quốc",
-      "entity_type": "organization_candidate",
-      "aliases": [
-        "Việt Nam-Trung Quốc"
-      ],
-      "recent_events": 2,
-      "families": [
-        "strategy"
-      ],
-      "publishers": [
-        "VietnamPlus Kinh tế"
-      ],
-      "candidate_status": "needs_repeat_or_primary_verification",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
-    },
-    {
       "id": "auto-cptpp-bf6824b0",
       "label": "CPTPP",
       "entity_type": "organization_candidate",
@@ -2704,24 +2694,6 @@
       "suppression_reason": null
     },
     {
-      "id": "auto-việt-nam-lào-44a3b302",
-      "label": "Việt Nam-Lào",
-      "entity_type": "organization_candidate",
-      "aliases": [
-        "Việt Nam-Lào"
-      ],
-      "recent_events": 1,
-      "families": [
-        "project_execution"
-      ],
-      "publishers": [
-        "VietnamPlus Kinh tế"
-      ],
-      "candidate_status": "needs_repeat_or_primary_verification",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
-    },
-    {
       "id": "auto-phúc-sinh-43df97d5",
       "label": "Phúc Sinh",
       "entity_type": "organization_candidate",
@@ -2734,6 +2706,78 @@
       ],
       "publishers": [
         "Tuổi Trẻ Kinh doanh"
+      ],
+      "candidate_status": "needs_repeat_or_primary_verification",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
+      "id": "auto-bà-đặng-tuyết-dung-50461aa0",
+      "label": "Bà Đặng Tuyết Dung",
+      "entity_type": "organization_candidate",
+      "aliases": [
+        "Bà Đặng Tuyết Dung"
+      ],
+      "recent_events": 1,
+      "families": [
+        "operating"
+      ],
+      "publishers": [
+        "Thanh Niên Kinh tế"
+      ],
+      "candidate_status": "needs_repeat_or_primary_verification",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
+      "id": "auto-kienlongbank-177b75f0",
+      "label": "KienlongBank",
+      "entity_type": "organization_candidate",
+      "aliases": [
+        "KienlongBank"
+      ],
+      "recent_events": 1,
+      "families": [
+        "strategy"
+      ],
+      "publishers": [
+        "Thanh Niên Kinh tế"
+      ],
+      "candidate_status": "needs_repeat_or_primary_verification",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
+      "id": "auto-viet-phoenix-air-9e424ecc",
+      "label": "Viet Phoenix Air",
+      "entity_type": "organization_candidate",
+      "aliases": [
+        "Viet Phoenix Air"
+      ],
+      "recent_events": 1,
+      "families": [
+        "strategy"
+      ],
+      "publishers": [
+        "Thanh Niên Kinh tế"
+      ],
+      "candidate_status": "needs_repeat_or_primary_verification",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
+      "id": "auto-việt-nam-lào-44a3b302",
+      "label": "Việt Nam-Lào",
+      "entity_type": "organization_candidate",
+      "aliases": [
+        "Việt Nam-Lào"
+      ],
+      "recent_events": 1,
+      "families": [
+        "project_execution"
+      ],
+      "publishers": [
+        "VietnamPlus Kinh tế"
       ],
       "candidate_status": "needs_repeat_or_primary_verification",
       "eligible_for_entity_convergence": true,
@@ -2846,45 +2890,212 @@
       "candidate_status": "needs_repeat_or_primary_verification",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
-    },
-    {
-      "id": "auto-vrg-0e61e628",
-      "label": "VRG",
-      "entity_type": "organization_candidate",
-      "aliases": [
-        "VRG"
-      ],
-      "recent_events": 1,
-      "families": [
-        "project_execution"
-      ],
-      "publishers": [
-        "Tuổi Trẻ Kinh doanh"
-      ],
-      "candidate_status": "needs_repeat_or_primary_verification",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
-    },
-    {
-      "id": "auto-quỹ-kiến-4f0afa8c",
-      "label": "Quỹ Kiến",
-      "entity_type": "organization_candidate",
-      "aliases": [
-        "Quỹ Kiến"
-      ],
-      "recent_events": 1,
-      "families": [
-        "project_execution"
-      ],
-      "publishers": [
-        "Thanh Niên Kinh tế"
-      ],
-      "candidate_status": "needs_repeat_or_primary_verification",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
     }
   ],
   "events": [
+    {
+      "id": "c0627c0fa968e0cb",
+      "event_signature": "741c4d8d778d920f",
+      "entity_id": "auto-hải-phòng-48a73a83",
+      "entity_label": "Hải Phòng",
+      "entity_type": "location",
+      "entity_origin": "auto_discovered",
+      "family": "project_execution",
+      "title": "Hải Phòng hình thành chuỗi sản phẩm du lịch đô thị có chiều sâu",
+      "summary": "Tuyến đường sắt Hà Nội-Hải Phòng, Ga Hải Phòng, Cảng Hải Phòng và dải vườn hoa trung tâm là những thành tố quan trọng để hình thành chuỗi sản phẩm du lịch đô thị có chiều sâu, tạo sức hút du khách. Hải Phòng thí điểm tổ chức phố đi bộ, phát triển kinh tế đêm vào tối thứ 6, 7 Lễ hội Hoa Phượng Đỏ: Chuỗi hoạt động văn hóa, nghệ thuật đặc sắc tại Hải Phòng Hải ",
+      "publisher": "VietnamPlus Kinh tế",
+      "source_url": "https://www.vietnamplus.vn/hai-phong-hinh-thanh-chuoi-san-pham-du-lich-do-thi-co-chieu-sau-post1155536.vnp",
+      "published_at": "2026-12-19T09:00:43+00:00",
+      "first_seen_at": "2026-12-19T05:11:36.032193+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": false,
+      "suppression_reason": "geography_belongs_in_regional_radar"
+    },
+    {
+      "id": "ddaed1475e0473ec",
+      "event_signature": "5f43408ffdd67dbd",
+      "entity_id": "auto-phúc-sinh-43df97d5",
+      "entity_label": "Phúc Sinh",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
+      "family": "policy",
+      "title": "Phúc Sinh đầu tư 1.200 tỉ đồng xây nhà máy cà phê tinh chất",
+      "summary": "Nhà máy cà phê tinh chất của 'vua tiêu' Phúc Sinh có diện tích quy hoạch 60.000m², sử dụng công nghệ chiết xuất, cô đặc từ Bắc Âu và hệ thống rang xay của Ý, dự kiến vận hành vào cuối quý 1-2028.",
+      "publisher": "Tuổi Trẻ Kinh doanh",
+      "source_url": "https://tuoitre.vn/phuc-sinh-dau-tu-1200-ti-dong-xay-nha-may-ca-phe-tinh-chat-100261218001714411.htm",
+      "published_at": "2026-12-19T05:11:36.032193+00:00",
+      "first_seen_at": "2026-12-18T05:23:25.500039+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
+      "id": "c4e0205c6cf535b5",
+      "event_signature": "f8e6ff9dde5035d5",
+      "entity_id": "auto-phó-thủ-041fcc3a",
+      "entity_label": "Phó Thủ",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
+      "family": "project_execution",
+      "title": "Phó Thủ tướng yêu cầu nghiên cứu tạm dừng biện pháp tạm hoãn xuất cảnh do nợ thuế",
+      "summary": "Phó Thủ tướng Nguyễn Văn Thắng yêu cầu nghiên cứu giải pháp tạm dừng các biện pháp tạm hoãn xuất cảnh trong thời gian triển khai Nghị quyết 63/2026/QH16 về chính sách đặc thù xử lý nợ lệ phí môn bài và tiền chậm nộp để tháo gỡ khó khăn cho người nộp thuế (có hiệu lực thi hành đến hết tháng 6-2028).",
+      "publisher": "Tuổi Trẻ Kinh doanh",
+      "source_url": "https://tuoitre.vn/pho-thu-tuong-yeu-cau-nghien-cuu-tam-dung-bien-phap-tam-hoan-xuat-canh-do-no-thue-100261218162803236.htm",
+      "published_at": "2026-12-19T05:11:36.032193+00:00",
+      "first_seen_at": "2026-12-18T12:44:44.779624+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
+      "id": "e2a991bab15a9b0a",
+      "event_signature": "f7a66d938e05a69f",
+      "entity_id": "auto-thanh-hóa-f0c23044",
+      "entity_label": "Thanh Hóa",
+      "entity_type": "location",
+      "entity_origin": "auto_discovered",
+      "family": "labor",
+      "title": "Thanh Hóa khởi công khu công nghiệp gần 2.000 tỉ đồng, dự kiến hút 29.000 lao động",
+      "summary": "Khu công nghiệp Tân Cảng Thanh Hóa có quy mô gần 161ha, tổng vốn đầu tư gần 2.000 tỉ đồng, dự kiến thu hút khoảng 29.000 lao động khi đi vào hoạt động.",
+      "publisher": "Tuổi Trẻ Kinh doanh",
+      "source_url": "https://tuoitre.vn/thanh-hoa-khoi-cong-khu-cong-nghiep-gan-2000-ti-dong-du-kien-hut-29000-lao-dong-100261218142956705.htm",
+      "published_at": "2026-12-19T05:11:36.032193+00:00",
+      "first_seen_at": "2026-12-18T12:44:44.779624+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": false,
+      "suppression_reason": "geography_belongs_in_regional_radar"
+    },
+    {
+      "id": "c8dfae9cde964699",
+      "event_signature": "1afd7fc9994eca62",
+      "entity_id": "auto-quảng-ninh-3ed973db",
+      "entity_label": "Quảng Ninh",
+      "entity_type": "location",
+      "entity_origin": "auto_discovered",
+      "family": "project_execution",
+      "title": "Quảng Ninh xây cảng Sông Chanh 3 quy mô gần 4.000 tỉ đồng",
+      "summary": "Dự án cảng Sông Chanh 3 tại Quảng Ninh có tổng vốn đầu tư khoảng 3.937 tỉ đồng, công suất 12 triệu tấn hàng hóa mỗi năm, giúp hoàn thiện hệ thống cảng biển phục vụ các khu công nghiệp và hoạt động xuất nhập khẩu.",
+      "publisher": "Tuổi Trẻ Kinh doanh",
+      "source_url": "https://tuoitre.vn/quang-ninh-xay-cang-song-chanh-3-quy-mo-gan-4000-ti-dong-100261218104639228.htm",
+      "published_at": "2026-12-19T05:11:36.032193+00:00",
+      "first_seen_at": "2026-12-18T12:44:44.779624+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": false,
+      "suppression_reason": "geography_belongs_in_regional_radar"
+    },
+    {
+      "id": "800c8903ae4b8194",
+      "event_signature": "58329b90c5e573bd",
+      "entity_id": "long_thanh_airport",
+      "entity_label": "Cảng hàng không quốc tế Long Thành",
+      "entity_type": "strategic_project",
+      "entity_origin": "curated_registry",
+      "family": "project_execution",
+      "title": "Lý do đề xuất lùi khai thác sân bay Long Thành đến tháng 10 năm sau?",
+      "summary": "Bộ Xây dựng báo cáo Chính phủ phương án đưa sân bay Long Thành vào khai thác thương mại từ tháng 10-2027, thay vì ngày 24-12-2026 như kế hoạch ban đầu.",
+      "publisher": "Tuổi Trẻ Kinh doanh",
+      "source_url": "https://tuoitre.vn/ly-do-de-xuat-lui-khai-thac-san-bay-long-thanh-den-thang-10-nam-sau-100261218200707846.htm",
+      "published_at": "2026-12-19T05:11:36.032193+00:00",
+      "first_seen_at": "2026-12-18T21:59:16.041373+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
+      "evidence_grade": "media_discovery"
+    },
+    {
+      "id": "307fd804438af860",
+      "event_signature": "b0548b360e827e40",
+      "entity_id": "vingroup_ecosystem",
+      "entity_label": "Hệ sinh thái Vingroup",
+      "entity_type": "business_group",
+      "entity_origin": "curated_registry",
+      "family": "capital",
+      "title": "Tổng giám đốc Vin Oil & Gas bác tin đồn mua cổ phần BSR",
+      "summary": "Ông Trần Lê Phương - Tổng giám đốc Vin Oil & Gas, thuộc Tập đoàn Vingroup - vừa lên tiếng xác nhận việc doanh nghiệp này không tham gia mua cổ phần BSR.",
+      "publisher": "Tuổi Trẻ Kinh doanh",
+      "source_url": "https://tuoitre.vn/tong-giam-doc-vin-oil-gas-bac-tin-don-mua-co-phan-bsr-100261218203100633.htm",
+      "published_at": "2026-12-19T05:11:36.032193+00:00",
+      "first_seen_at": "2026-12-18T21:59:16.041373+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
+      "evidence_grade": "media_discovery"
+    },
+    {
+      "id": "226de15c626122b1",
+      "event_signature": "cdd11b6e7425af88",
+      "entity_id": "auto-bà-đặng-tuyết-dung-50461aa0",
+      "entity_label": "Bà Đặng Tuyết Dung",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
+      "family": "operating",
+      "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng giám đốc MDP",
+      "summary": "Hội đồng Quản trị Công ty Cổ phần Thanh toán số MobiFone (MDP) chính thức công bố quyết định bổ nhiệm Bà Đặng Tuyết Dung giữ chức vụ Tổng giám đốc kể từ ngày 10.12.2026. Quyết định này nằm trong lộ trình kiện toàn đội ngũ lãnh đạo cấp cao, nhằm chuẩn bị nền tảng quản trị và năng lực thực thi vững chắc cho chiến lược tăng trưởng giai đoạn mới của MDP, hướng t",
+      "publisher": "Thanh Niên Kinh tế",
+      "source_url": "https://thanhnien.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-mdp-185261219100940733.htm",
+      "published_at": "2026-12-19T03:02:00+00:00",
+      "first_seen_at": "2026-12-19T05:11:36.032193+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
+      "id": "efd83df1d0eebbe2",
+      "event_signature": "b146650fe1249c52",
+      "entity_id": "fpt_group",
+      "entity_label": "FPT",
+      "entity_type": "business_group",
+      "entity_origin": "curated_registry",
+      "family": "project_execution",
+      "title": "FPT Telecom được vinh danh tại hai giải thưởng Marketing năm 2026",
+      "summary": "FPT Telecom được trao giải tại Vietnam Marketing Awards 2026 và Vạn Xuân Awards 2026, ghi nhận dấu ấn trong các hoạt động tiếp thị, xây dựng thương hiệu và quảng cáo sáng tạo.",
+      "publisher": "VnExpress Kinh doanh",
+      "source_url": "https://vnexpress.net/fpt-telecom-duoc-vinh-danh-tai-hai-giai-thuong-marketing-nam-2026-5157850.html",
+      "published_at": "2026-12-19T03:00:00+00:00",
+      "first_seen_at": "2026-12-19T05:11:36.032193+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
+      "evidence_grade": "media_discovery"
+    },
+    {
+      "id": "339621713e10f611",
+      "event_signature": "b95859b2cb24ab79",
+      "entity_id": "auto-kienlongbank-177b75f0",
+      "entity_label": "KienlongBank",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
+      "family": "strategy",
+      "title": "KienlongBank và Daiichi Life ký kết hợp tác toàn diện, mở rộng hệ sinh thái tài chính",
+      "summary": "Ngân hàng TMCP Kiên Long (KienlongBank) và Công ty TNHH Bảo hiểm Nhân thọ Daiichi Việt Nam (Daiichi Life Việt Nam) chính thức ký kết Thỏa thuận hợp tác toàn diện, đánh dấu bước tiến mới trong chiến lược mở rộng quan hệ đối tác, kết nối nguồn lực và phát triển hệ sinh thái tài chính của hai doanh nghiệp.",
+      "publisher": "Thanh Niên Kinh tế",
+      "source_url": "https://thanhnien.vn/kienlongbank-va-daiichi-life-ky-ket-hop-tac-toan-dien-mo-rong-he-sinh-thai-tai-chinh-18526121909470593.htm",
+      "published_at": "2026-12-19T02:40:00+00:00",
+      "first_seen_at": "2026-12-19T05:11:36.032193+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
+      "id": "b1a136d343e35521",
+      "event_signature": "c0a48bcef5d7b8fe",
+      "entity_id": "auto-viet-phoenix-air-9e424ecc",
+      "entity_label": "Viet Phoenix Air",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
+      "family": "strategy",
+      "title": "Viet Phoenix Air - Dấu mốc mới trong chiến lược phát triển hàng không của T&T Group",
+      "summary": "Thực hiện lộ trình chuyển đổi thương hiệu và chiến lược phát triển dài hạn, hãng hàng không thuộc hệ sinh thái T&T Group chính thức thay đổi tên doanh nghiệp thành Viet Phoenix Air, đánh dấu bước tiến quan trọng trong hành trình phát triển của hãng.",
+      "publisher": "Thanh Niên Kinh tế",
+      "source_url": "https://thanhnien.vn/viet-phoenix-air-dau-moc-moi-trong-chien-luoc-phat-trien-hang-khong-cua-tt-group-185261218203219094.htm",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "first_seen_at": "2026-12-19T05:11:36.032193+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
     {
       "id": "63baff82796132de",
       "event_signature": "240b6d346b7db46f",
@@ -2899,7 +3110,7 @@
       "source_url": "https://www.vietnamplus.vn/viet-nam-lao-mo-rong-hop-tac-nang-luong-tai-tao-dien-mat-troi-post1155514.vnp",
       "published_at": "2026-12-18T23:55:13+00:00",
       "first_seen_at": "2026-12-18T21:59:16.041373+00:00",
-      "last_seen_at": "2026-12-18T21:59:16.041373+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -2924,116 +3135,6 @@
       "suppression_reason": null
     },
     {
-      "id": "ddaed1475e0473ec",
-      "event_signature": "5f43408ffdd67dbd",
-      "entity_id": "auto-phúc-sinh-43df97d5",
-      "entity_label": "Phúc Sinh",
-      "entity_type": "organization_candidate",
-      "entity_origin": "auto_discovered",
-      "family": "policy",
-      "title": "Phúc Sinh đầu tư 1.200 tỉ đồng xây nhà máy cà phê tinh chất",
-      "summary": "Nhà máy cà phê tinh chất của 'vua tiêu' Phúc Sinh có diện tích quy hoạch 60.000m², sử dụng công nghệ chiết xuất, cô đặc từ Bắc Âu và hệ thống rang xay của Ý, dự kiến vận hành vào cuối quý 1-2028.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/phuc-sinh-dau-tu-1200-ti-dong-xay-nha-may-ca-phe-tinh-chat-100261218001714411.htm",
-      "published_at": "2026-12-18T21:59:16.041373+00:00",
-      "first_seen_at": "2026-12-18T05:23:25.500039+00:00",
-      "last_seen_at": "2026-12-18T21:59:16.041373+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
-    },
-    {
-      "id": "c4e0205c6cf535b5",
-      "event_signature": "f8e6ff9dde5035d5",
-      "entity_id": "auto-phó-thủ-041fcc3a",
-      "entity_label": "Phó Thủ",
-      "entity_type": "organization_candidate",
-      "entity_origin": "auto_discovered",
-      "family": "project_execution",
-      "title": "Phó Thủ tướng yêu cầu nghiên cứu tạm dừng biện pháp tạm hoãn xuất cảnh do nợ thuế",
-      "summary": "Phó Thủ tướng Nguyễn Văn Thắng yêu cầu nghiên cứu giải pháp tạm dừng các biện pháp tạm hoãn xuất cảnh trong thời gian triển khai Nghị quyết 63/2026/QH16 về chính sách đặc thù xử lý nợ lệ phí môn bài và tiền chậm nộp để tháo gỡ khó khăn cho người nộp thuế (có hiệu lực thi hành đến hết tháng 6-2028).",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/pho-thu-tuong-yeu-cau-nghien-cuu-tam-dung-bien-phap-tam-hoan-xuat-canh-do-no-thue-100261218162803236.htm",
-      "published_at": "2026-12-18T21:59:16.041373+00:00",
-      "first_seen_at": "2026-12-18T12:44:44.779624+00:00",
-      "last_seen_at": "2026-12-18T21:59:16.041373+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
-    },
-    {
-      "id": "e2a991bab15a9b0a",
-      "event_signature": "f7a66d938e05a69f",
-      "entity_id": "auto-thanh-hóa-f0c23044",
-      "entity_label": "Thanh Hóa",
-      "entity_type": "location",
-      "entity_origin": "auto_discovered",
-      "family": "labor",
-      "title": "Thanh Hóa khởi công khu công nghiệp gần 2.000 tỉ đồng, dự kiến hút 29.000 lao động",
-      "summary": "Khu công nghiệp Tân Cảng Thanh Hóa có quy mô gần 161ha, tổng vốn đầu tư gần 2.000 tỉ đồng, dự kiến thu hút khoảng 29.000 lao động khi đi vào hoạt động.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/thanh-hoa-khoi-cong-khu-cong-nghiep-gan-2000-ti-dong-du-kien-hut-29000-lao-dong-100261218142956705.htm",
-      "published_at": "2026-12-18T21:59:16.041373+00:00",
-      "first_seen_at": "2026-12-18T12:44:44.779624+00:00",
-      "last_seen_at": "2026-12-18T21:59:16.041373+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": false,
-      "suppression_reason": "geography_belongs_in_regional_radar"
-    },
-    {
-      "id": "c8dfae9cde964699",
-      "event_signature": "1afd7fc9994eca62",
-      "entity_id": "auto-quảng-ninh-3ed973db",
-      "entity_label": "Quảng Ninh",
-      "entity_type": "location",
-      "entity_origin": "auto_discovered",
-      "family": "project_execution",
-      "title": "Quảng Ninh xây cảng Sông Chanh 3 quy mô gần 4.000 tỉ đồng",
-      "summary": "Dự án cảng Sông Chanh 3 tại Quảng Ninh có tổng vốn đầu tư khoảng 3.937 tỉ đồng, công suất 12 triệu tấn hàng hóa mỗi năm, giúp hoàn thiện hệ thống cảng biển phục vụ các khu công nghiệp và hoạt động xuất nhập khẩu.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/quang-ninh-xay-cang-song-chanh-3-quy-mo-gan-4000-ti-dong-100261218104639228.htm",
-      "published_at": "2026-12-18T21:59:16.041373+00:00",
-      "first_seen_at": "2026-12-18T12:44:44.779624+00:00",
-      "last_seen_at": "2026-12-18T21:59:16.041373+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": false,
-      "suppression_reason": "geography_belongs_in_regional_radar"
-    },
-    {
-      "id": "800c8903ae4b8194",
-      "event_signature": "58329b90c5e573bd",
-      "entity_id": "long_thanh_airport",
-      "entity_label": "Cảng hàng không quốc tế Long Thành",
-      "entity_type": "strategic_project",
-      "entity_origin": "curated_registry",
-      "family": "project_execution",
-      "title": "Lý do đề xuất lùi khai thác sân bay Long Thành đến tháng 10 năm sau?",
-      "summary": "Bộ Xây dựng báo cáo Chính phủ phương án đưa sân bay Long Thành vào khai thác thương mại từ tháng 10-2027, thay vì ngày 24-12-2026 như kế hoạch ban đầu.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/ly-do-de-xuat-lui-khai-thac-san-bay-long-thanh-den-thang-10-nam-sau-100261218200707846.htm",
-      "published_at": "2026-12-18T21:59:16.041373+00:00",
-      "first_seen_at": "2026-12-18T21:59:16.041373+00:00",
-      "last_seen_at": "2026-12-18T21:59:16.041373+00:00",
-      "evidence_grade": "media_discovery"
-    },
-    {
-      "id": "307fd804438af860",
-      "event_signature": "b0548b360e827e40",
-      "entity_id": "vingroup_ecosystem",
-      "entity_label": "Hệ sinh thái Vingroup",
-      "entity_type": "business_group",
-      "entity_origin": "curated_registry",
-      "family": "capital",
-      "title": "Tổng giám đốc Vin Oil & Gas bác tin đồn mua cổ phần BSR",
-      "summary": "Ông Trần Lê Phương - Tổng giám đốc Vin Oil & Gas, thuộc Tập đoàn Vingroup - vừa lên tiếng xác nhận việc doanh nghiệp này không tham gia mua cổ phần BSR.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/tong-giam-doc-vin-oil-gas-bac-tin-don-mua-co-phan-bsr-100261218203100633.htm",
-      "published_at": "2026-12-18T21:59:16.041373+00:00",
-      "first_seen_at": "2026-12-18T21:59:16.041373+00:00",
-      "last_seen_at": "2026-12-18T21:59:16.041373+00:00",
-      "evidence_grade": "media_discovery"
-    },
-    {
       "id": "54f1c000cf827667",
       "event_signature": "45bd1dd8dd0df3d9",
       "entity_id": "auto-vietinbank-52208e14",
@@ -3047,7 +3148,7 @@
       "source_url": "https://www.vietnamplus.vn/vietinbank-danh-hon-14100-ty-dong-loi-nhuan-giu-lai-de-chia-co-tuc-post1155428.vnp",
       "published_at": "2026-12-18T15:30:14+00:00",
       "first_seen_at": "2026-12-18T12:44:44.779624+00:00",
-      "last_seen_at": "2026-12-18T21:59:16.041373+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3142,7 +3243,7 @@
       "source_url": "https://thanhnien.vn/chinh-thuc-bao-cao-chinh-phu-viec-lui-khai-thac-san-bay-long-thanh-gan-1-nam-185261218164124297.htm",
       "published_at": "2026-12-18T09:43:00+00:00",
       "first_seen_at": "2026-12-18T12:44:44.779624+00:00",
-      "last_seen_at": "2026-12-18T21:59:16.041373+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
       "evidence_grade": "media_discovery"
     },
     {
@@ -3159,7 +3260,7 @@
       "source_url": "https://thanhnien.vn/aeon-mo-rong-kien-tao-gia-tri-cho-kinh-te-va-nguoi-tieu-dung-viet-nam-185261218154909163.htm",
       "published_at": "2026-12-18T08:41:00+00:00",
       "first_seen_at": "2026-12-18T12:44:44.779624+00:00",
-      "last_seen_at": "2026-12-18T21:59:16.041373+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3178,7 +3279,7 @@
       "source_url": "https://thanhnien.vn/acecook-viet-nam-lien-tiep-nhan-giai-thuong-uy-tin-khang-dinh-vi-the-va-niem-tin-thuong-hieu-185261218144005973.htm",
       "published_at": "2026-12-18T07:29:00+00:00",
       "first_seen_at": "2026-12-18T12:44:44.779624+00:00",
-      "last_seen_at": "2026-12-18T21:59:16.041373+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3254,7 +3355,7 @@
       "source_url": "https://vnexpress.net/vinfast-ky-hop-tac-voi-41-doi-tac-quoc-te-5157124.html",
       "published_at": "2026-12-18T03:00:00+00:00",
       "first_seen_at": "2026-12-18T05:23:25.500039+00:00",
-      "last_seen_at": "2026-12-18T21:59:16.041373+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
       "evidence_grade": "media_discovery"
     },
     {
@@ -3336,7 +3437,7 @@
       "event_signature": "128ab7ceb38dc495",
       "entity_id": "auto-vrg-0e61e628",
       "entity_label": "VRG",
-      "entity_type": "organization_candidate",
+      "entity_type": "auto_discovered_organization",
       "entity_origin": "auto_discovered",
       "family": "project_execution",
       "title": "VRG lãi hơn 13.300 tỉ đồng, mở rộng các trụ cột tăng trưởng",
@@ -3346,9 +3447,7 @@
       "published_at": "2026-12-17T13:02:16.164680+00:00",
       "first_seen_at": "2026-12-16T21:04:15.741262+00:00",
       "last_seen_at": "2026-12-17T13:02:16.164680+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
+      "evidence_grade": "media_discovery"
     },
     {
       "id": "71c37eb815551d2d",
@@ -3419,7 +3518,7 @@
       "source_url": "https://thanhnien.vn/tu-van-quoc-te-neu-thach-thuc-chon-cong-nghe-duong-sat-toc-do-cao-bac-nam-185261217164116235.htm",
       "published_at": "2026-12-17T10:34:00+00:00",
       "first_seen_at": "2026-12-17T13:02:16.164680+00:00",
-      "last_seen_at": "2026-12-18T21:59:16.041373+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
       "evidence_grade": "media_discovery"
     },
     {
@@ -3463,7 +3562,7 @@
       "event_signature": "332e088fda11bcb7",
       "entity_id": "auto-quỹ-kiến-4f0afa8c",
       "entity_label": "Quỹ Kiến",
-      "entity_type": "organization_candidate",
+      "entity_type": "auto_discovered_organization",
       "entity_origin": "auto_discovered",
       "family": "project_execution",
       "title": "Quỹ Kiến tạo Ước mơ hỗ trợ 3,7 tỉ đồng xây cầu và nhà tại Cần Thơ",
@@ -3472,10 +3571,8 @@
       "source_url": "https://thanhnien.vn/quy-kien-tao-uoc-mo-ho-tro-37-ti-dong-xay-cau-va-nha-tai-can-tho-185261217153352125.htm",
       "published_at": "2026-12-17T09:23:00+00:00",
       "first_seen_at": "2026-12-17T13:02:16.164680+00:00",
-      "last_seen_at": "2026-12-18T21:59:16.041373+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
+      "evidence_grade": "media_discovery"
     },
     {
       "id": "d12673699968935c",
@@ -3561,7 +3658,7 @@
       "source_url": "https://vnexpress.net/techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-5156949.html",
       "published_at": "2026-12-17T03:00:00+00:00",
       "first_seen_at": "2026-12-17T05:52:07.254226+00:00",
-      "last_seen_at": "2026-12-18T21:59:16.041373+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
       "evidence_grade": "media_discovery"
     },
     {
@@ -3874,7 +3971,7 @@
       "source_url": "https://vnexpress.net/hdbank-mo-rong-dich-vu-ngan-hang-qua-mang-luoi-dai-ly-thanh-toan-5156860.html",
       "published_at": "2026-12-16T10:00:00+00:00",
       "first_seen_at": "2026-12-16T21:04:15.741262+00:00",
-      "last_seen_at": "2026-12-18T21:59:16.041373+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3931,7 +4028,7 @@
       "source_url": "https://vnexpress.net/san-bay-phu-quoc-don-7-6-trieu-luot-khach-tu-khi-sun-group-van-hanh-5156856.html",
       "published_at": "2026-12-16T09:00:00+00:00",
       "first_seen_at": "2026-12-16T21:04:15.741262+00:00",
-      "last_seen_at": "2026-12-18T21:59:16.041373+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
       "evidence_grade": "media_discovery"
     },
     {
@@ -4041,7 +4138,7 @@
       "source_url": "https://vnexpress.net/agribank-ho-tro-30-ty-dong-xay-nha-van-hoa-cho-dong-bao-co-tu-5156825.html",
       "published_at": "2026-12-16T08:00:00+00:00",
       "first_seen_at": "2026-12-16T21:04:15.741262+00:00",
-      "last_seen_at": "2026-12-18T21:59:16.041373+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -4447,7 +4544,7 @@
       "source_url": "https://vnexpress.net/techcombank-chi-300-ty-cho-cong-ty-ai-do-pham-hy-hieu-lam-ceo-5156334.html",
       "published_at": "2026-12-15T06:37:27+00:00",
       "first_seen_at": "2026-12-15T13:56:18.856628+00:00",
-      "last_seen_at": "2026-12-18T21:59:16.041373+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -4466,7 +4563,7 @@
       "source_url": "https://vnexpress.net/thaco-de-xuat-lam-khu-cong-nghiep-4-8-ty-usd-o-da-nang-5156335.html",
       "published_at": "2026-12-15T06:20:38+00:00",
       "first_seen_at": "2026-12-15T13:56:18.856628+00:00",
-      "last_seen_at": "2026-12-18T21:59:16.041373+00:00",
+      "last_seen_at": "2026-12-19T05:11:36.032193+00:00",
       "evidence_grade": "media_discovery"
     },
     {
@@ -10710,7 +10807,7 @@
       "event_signature": "554274f31d58399a",
       "entity_id": "auto-việt-nam-trung-quốc-2790ec4b",
       "entity_label": "Việt Nam-Trung Quốc",
-      "entity_type": "organization_candidate",
+      "entity_type": "auto_discovered_organization",
       "entity_origin": "auto_discovered",
       "family": "strategy",
       "title": "Việt Nam-Trung Quốc thúc đẩy kết nối chuỗi cung ứng trái cây tươi",
@@ -10720,9 +10817,7 @@
       "published_at": "2026-11-28T17:51:46+00:00",
       "first_seen_at": "2026-11-28T20:01:36.272175+00:00",
       "last_seen_at": "2026-11-29T20:31:02.633270+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
+      "evidence_grade": "media_discovery"
     },
     {
       "id": "c4324272dd55326a",
@@ -11959,99 +12054,6 @@
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
-    },
-    {
-      "id": "15820513a109270d",
-      "event_signature": "7485ca9931830376",
-      "entity_id": "auto-trung-nguyên-legend-304d4cea",
-      "entity_label": "Trung Nguyên Legend",
-      "entity_type": "organization_candidate",
-      "entity_origin": "auto_discovered",
-      "family": "project_execution",
-      "title": "Trung Nguyên Legend liên tục mở rộng trên toàn cầu",
-      "summary": "Tháng 11, Trung Nguyên Legend khai trương nhiều không gian quán cà phê tại Việt Nam, Mỹ, Trung Quốc và triển khai hoạt động kinh doanh, quảng bá thương hiệu trên toàn cầu.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/trung-nguyen-legend-lien-tuc-mo-rong-tren-toan-cau-100261124093824254.htm",
-      "published_at": "2026-11-24T22:26:36.717638+00:00",
-      "first_seen_at": "2026-11-24T09:54:26.892019+00:00",
-      "last_seen_at": "2026-11-24T22:26:36.717638+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
-    },
-    {
-      "id": "c67807c7d0a99b60",
-      "event_signature": "421e9a47aaf97d8c",
-      "entity_id": "sun_group",
-      "entity_label": "Sun Group",
-      "entity_type": "business_group",
-      "entity_origin": "curated_registry",
-      "family": "capital",
-      "title": "Một công ty vận hành khách sạn, khu nghỉ dưỡng thuộc Sun Group tăng vốn gấp 1.800 lần",
-      "summary": "Từ mức vốn điều lệ vỏn vẹn 10 tỉ đồng, Sun Hospitality Group vừa nâng quy mô vốn lên 18.010 tỉ đồng, đồng thời mở rộng danh sách thành viên góp vốn từ 2 lên 15 thành viên.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/mot-cong-ty-van-hanh-khach-san-khu-nghi-duong-thuoc-sun-group-tang-von-gap-1800-lan-100261124200428735.htm",
-      "published_at": "2026-11-24T22:26:36.717638+00:00",
-      "first_seen_at": "2026-11-24T22:26:36.717638+00:00",
-      "last_seen_at": "2026-11-24T22:26:36.717638+00:00",
-      "evidence_grade": "media_discovery"
-    },
-    {
-      "id": "0ac5dc7e4cf10e28",
-      "event_signature": "d2c302e01ad1b83d",
-      "entity_id": "auto-bidv-0925568a",
-      "entity_label": "BIDV",
-      "entity_type": "organization_candidate",
-      "entity_origin": "auto_discovered",
-      "family": "project_execution",
-      "title": "BIDV phát hành gần 1,4 tỷ cổ phiếu để trả cổ tức, tăng vốn lên 92.000 tỷ đồng",
-      "summary": "Ngân hàng BIDV dự kiến phát hành gần 1,4 tỷ cổ phiếu để trả cổ tức, nâng vốn điều lệ từ 77.782 tỷ lên khoảng 91.755 tỷ đồng, củng cố năng lực tài chính. BIDV triển khai 14 chương trình tín dụng ưu đãi với quy mô 500.000 tỷ đồng BIDV giảm lãi suất cho vay tới 2% sau chỉ đạo của Chính phủ BIDV đẩy mạnh công tác chăm sóc khách hàng: Kiến tạo trải nghiệm cá nhân",
-      "publisher": "VietnamPlus Kinh tế",
-      "source_url": "https://www.vietnamplus.vn/bidv-phat-hanh-gan-14-ty-co-phieu-de-tra-co-tuc-tang-von-len-92000-ty-dong-post1150371.vnp",
-      "published_at": "2026-11-24T19:58:26+00:00",
-      "first_seen_at": "2026-11-24T22:26:36.717638+00:00",
-      "last_seen_at": "2026-11-25T21:41:44.216521+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
-    },
-    {
-      "id": "d689b87c2631f8ea",
-      "event_signature": "0650ce60e18c2568",
-      "entity_id": "auto-cptpp-bf6824b0",
-      "entity_label": "CPTPP",
-      "entity_type": "organization_candidate",
-      "entity_origin": "auto_discovered",
-      "family": "strategy",
-      "title": "CPTPP bàn nâng cấp hiệp định, mở rộng thành viên tại Hà Nội",
-      "summary": "Quan chức cấp cao 12 thành viên CPTPP thảo luận việc nâng cấp hiệp định, mở rộng thành viên và tăng hợp tác với EU, ASEAN trong chuỗi hội nghị do Việt Nam chủ trì.",
-      "publisher": "VnExpress Kinh doanh",
-      "source_url": "https://vnexpress.net/cptpp-ban-nang-cap-hiep-dinh-mo-rong-thanh-vien-tai-ha-noi-5148494.html",
-      "published_at": "2026-11-24T15:31:32+00:00",
-      "first_seen_at": "2026-11-24T22:26:36.717638+00:00",
-      "last_seen_at": "2026-11-27T08:31:12.061399+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
-    },
-    {
-      "id": "5561faaed6be070a",
-      "event_signature": "8549bb34c45960f5",
-      "entity_id": "auto-gamuda-land-5da6b0fe",
-      "entity_label": "Gamuda Land",
-      "entity_type": "organization_candidate",
-      "entity_origin": "auto_discovered",
-      "family": "project_execution",
-      "title": "Gamuda Land chính thức Kick-off dự án Central Park",
-      "summary": "Gamuda Land tổ chức sự kiện Kick-off dự án Central Park với chủ đề \"The Epitome of Refined Living\", đánh dấu cột mốc quan trọng trong hành trình đưa một chuẩn mực sống tinh tuyển giữa thiên nhiên đến gần hơn với thị trường bất động sản Thủ đô.",
-      "publisher": "Thanh Niên Kinh tế",
-      "source_url": "https://thanhnien.vn/gamuda-land-chinh-thuc-kick-off-du-an-central-park-185261124203126745.htm",
-      "published_at": "2026-11-24T13:20:00+00:00",
-      "first_seen_at": "2026-11-24T22:26:36.717638+00:00",
-      "last_seen_at": "2026-11-24T22:26:36.717638+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
     }
   ],
   "warnings": [
@@ -12061,7 +12063,7 @@
     "Không suy ra cơ hội đầu tư/kinh doanh chỉ vì một entity xuất hiện nhiều trên báo."
   ],
   "trust_semantics": {
-    "prepared_at": "2026-12-18T21:59:29.139309+00:00",
+    "prepared_at": "2026-12-19T05:11:45.709862+00:00",
     "auto_entities_typed": 100,
     "auto_entities_suppressed_from_entity_convergence": 32,
     "rule": "locations_and_public_bodies_remain_discovery_context_but_cannot_pose_as_open_world_companies"
