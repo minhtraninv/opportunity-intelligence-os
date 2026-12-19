@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T05:10:14.166556+00:00",
+    "generated_at": "2026-12-19T12:04:14.105414+00:00",
     "status": "active",
-    "history_days": 111,
+    "history_days": 112,
     "required_history_days": 14,
     "recent_window_days": 7,
     "baseline_window_days": 21,
@@ -10,33 +10,66 @@
   },
   "category_changes": [
     {
-      "category": "sme",
-      "recent_7d": 21,
-      "baseline_21d": 42,
-      "baseline_expected_7d": 14.0,
+      "category": "labor",
+      "recent_7d": 14,
+      "baseline_21d": 28,
+      "baseline_expected_7d": 9.3,
       "delta_pct": 50,
       "trend": "accelerating",
       "confidence": 93,
       "source_diversity_7d": 2,
-      "explanation": "7 ngày gần nhất có 21 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 14.0."
+      "explanation": "7 ngày gần nhất có 14 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 9.3."
     },
     {
-      "category": "labor",
-      "recent_7d": 17,
-      "baseline_21d": 26,
-      "baseline_expected_7d": 8.7,
-      "delta_pct": 96,
-      "trend": "accelerating",
+      "category": "sme",
+      "recent_7d": 19,
+      "baseline_21d": 44,
+      "baseline_expected_7d": 14.7,
+      "delta_pct": 30,
+      "trend": "stable",
       "confidence": 93,
       "source_diversity_7d": 2,
-      "explanation": "7 ngày gần nhất có 17 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 8.7."
+      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
+    },
+    {
+      "category": "policy",
+      "recent_7d": 3,
+      "baseline_21d": 6,
+      "baseline_expected_7d": 2.0,
+      "delta_pct": 50,
+      "trend": "stable",
+      "confidence": 71,
+      "source_diversity_7d": 2,
+      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
       "category": "construction",
       "recent_7d": 5,
-      "baseline_21d": 14,
-      "baseline_expected_7d": 4.7,
-      "delta_pct": 7,
+      "baseline_21d": 12,
+      "baseline_expected_7d": 4.0,
+      "delta_pct": 25,
+      "trend": "stable",
+      "confidence": 55,
+      "source_diversity_7d": 1,
+      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
+    },
+    {
+      "category": "infrastructure",
+      "recent_7d": 3,
+      "baseline_21d": 6,
+      "baseline_expected_7d": 2.0,
+      "delta_pct": 50,
+      "trend": "stable",
+      "confidence": 55,
+      "source_diversity_7d": 1,
+      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
+    },
+    {
+      "category": "fdi_industrial",
+      "recent_7d": 2,
+      "baseline_21d": 6,
+      "baseline_expected_7d": 2.0,
+      "delta_pct": 0,
       "trend": "stable",
       "confidence": 55,
       "source_diversity_7d": 1,
@@ -52,50 +85,6 @@
       "confidence": 55,
       "source_diversity_7d": 1,
       "explanation": "Tần suất candidate events giảm: 1 trong 7 ngày so với baseline 3.0."
-    },
-    {
-      "category": "policy",
-      "recent_7d": 4,
-      "baseline_21d": 5,
-      "baseline_expected_7d": 1.7,
-      "delta_pct": null,
-      "trend": "insufficient_sample",
-      "confidence": 71,
-      "source_diversity_7d": 2,
-      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
-    },
-    {
-      "category": "fdi_industrial",
-      "recent_7d": 3,
-      "baseline_21d": 5,
-      "baseline_expected_7d": 1.7,
-      "delta_pct": null,
-      "trend": "insufficient_sample",
-      "confidence": 69,
-      "source_diversity_7d": 2,
-      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
-    },
-    {
-      "category": "consumer_services",
-      "recent_7d": 2,
-      "baseline_21d": 0,
-      "baseline_expected_7d": 0.0,
-      "delta_pct": null,
-      "trend": "insufficient_sample",
-      "confidence": 57,
-      "source_diversity_7d": 2,
-      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
-    },
-    {
-      "category": "infrastructure",
-      "recent_7d": 4,
-      "baseline_21d": 5,
-      "baseline_expected_7d": 1.7,
-      "delta_pct": null,
-      "trend": "insufficient_sample",
-      "confidence": 55,
-      "source_diversity_7d": 1,
-      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
       "category": "logistics",
@@ -127,6 +116,17 @@
       "delta_pct": null,
       "trend": "insufficient_sample",
       "confidence": 55,
+      "source_diversity_7d": 1,
+      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
+    },
+    {
+      "category": "consumer_services",
+      "recent_7d": 1,
+      "baseline_21d": 1,
+      "baseline_expected_7d": 0.3,
+      "delta_pct": null,
+      "trend": "insufficient_sample",
+      "confidence": 51,
       "source_diversity_7d": 1,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
@@ -173,7 +173,9 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-12-19T05:10:14.166556+00:00"
+      "first_seen_at": "2026-12-19T05:10:14.166556+00:00",
+      "collected_at": "2026-12-19T05:10:14.166556+00:00",
+      "last_seen_at": null
     },
     {
       "id": "550d4fc14b5dafde",
@@ -321,47 +323,26 @@
       "first_seen_at": "2026-12-18T12:43:37.647762+00:00",
       "collected_at": "2026-12-18T12:43:37.647762+00:00",
       "last_seen_at": null
-    },
-    {
-      "id": "0538664f0baf730d",
-      "source_id": "gov-policy",
-      "publisher": "Chính sách pháp luật - Chính phủ",
-      "title": "Hoàn thiện đề án vị trí việc làm; bố trí nhân sự; thực hiện đầy đủ chế độ, chính sách đối với viên chức Trạm Y tế",
-      "url": "https://xaydungchinhsach.chinhphu.vn/hoan-thien-de-an-vi-tri-viec-lam-bo-tri-nhan-su-thuc-hien-day-du-che-do-chinh-sach-doi-voi-vien-chuc-tram-y-te-119261218102132361.htm",
-      "categories": [
-        "labor"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "hiring",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-18T05:20:53.919268+00:00",
-      "collected_at": "2026-12-18T05:20:53.919268+00:00",
-      "last_seen_at": null
     }
   ],
   "event_types_7d": {
-    "business_formation": 17,
-    "hiring": 16,
-    "policy_regulation": 15,
+    "business_formation": 15,
+    "policy_regulation": 13,
+    "hiring": 13,
     "market_data": 4,
-    "capital_flow": 1,
-    "infrastructure_delivery": 1
+    "capital_flow": 1
   },
   "geographies_7d": {
     "Huế": 1
   },
   "coverage": {
-    "historical_events": 1682,
+    "historical_events": 1683,
     "candidate_events": 690,
-    "reference_events": 987,
+    "reference_events": 988,
     "unique_candidate_sources": 7,
-    "source_errors_last_run": 2
+    "source_errors_last_run": 1
   },
   "warnings": [
-    "Có 2 nguồn lỗi ở lần thu thập gần nhất; độ phủ dữ liệu bị giảm."
+    "Có 1 nguồn lỗi ở lần thu thập gần nhất; độ phủ dữ liệu bị giảm."
   ]
 }
