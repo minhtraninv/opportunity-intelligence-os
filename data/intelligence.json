@@ -1,14 +1,25 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T04:58:21.850481+00:00",
+    "generated_at": "2026-12-20T12:13:40.807604+00:00",
     "status": "active",
-    "history_days": 112,
+    "history_days": 113,
     "required_history_days": 14,
     "recent_window_days": 7,
     "baseline_window_days": 21,
     "method": "normalized_candidate_frequency_change_v2"
   },
   "category_changes": [
+    {
+      "category": "construction",
+      "recent_7d": 7,
+      "baseline_21d": 11,
+      "baseline_expected_7d": 3.7,
+      "delta_pct": 91,
+      "trend": "single_source_spike",
+      "confidence": 55,
+      "source_diversity_7d": 1,
+      "explanation": "Tần suất tăng nhưng mới tập trung ở 1 nguồn. Đây là cảnh báo điều tra, chưa phải trend đa nguồn."
+    },
     {
       "category": "infrastructure",
       "recent_7d": 4,
@@ -43,17 +54,6 @@
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
-      "category": "construction",
-      "recent_7d": 5,
-      "baseline_21d": 11,
-      "baseline_expected_7d": 3.7,
-      "delta_pct": 36,
-      "trend": "stable",
-      "confidence": 55,
-      "source_diversity_7d": 1,
-      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
-    },
-    {
       "category": "fdi_industrial",
       "recent_7d": 2,
       "baseline_21d": 6,
@@ -67,9 +67,9 @@
     {
       "category": "energy",
       "recent_7d": 1,
-      "baseline_21d": 8,
-      "baseline_expected_7d": 2.7,
-      "delta_pct": -62,
+      "baseline_21d": 7,
+      "baseline_expected_7d": 2.3,
+      "delta_pct": -57,
       "trend": "stable",
       "confidence": 55,
       "source_diversity_7d": 1,
@@ -155,6 +155,42 @@
   ],
   "top_new_events": [
     {
+      "id": "7bcec1b60b7c3268",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Quy định mới về bán, cho thuê mua, cho thuê nhà ở xã hội",
+      "url": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-moi-ve-ban-cho-thue-mua-cho-thue-nha-o-xa-hoi-119261220114758919.htm",
+      "categories": [
+        "construction"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-20T12:13:40.807604+00:00"
+    },
+    {
+      "id": "1f2af888aa11e567",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Quy định đối tượng, điều kiện được hưởng chính sách hỗ trợ về nhà ở xã hội",
+      "url": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-doi-tuong-dieu-kien-duoc-huong-chinh-sach-ho-tro-ve-nha-o-xa-hoi-119261220115522151.htm",
+      "categories": [
+        "construction"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-20T12:13:40.807604+00:00"
+    },
+    {
       "id": "d3dec5fb126ac4ce",
       "source_id": "gov",
       "publisher": "Báo Chính phủ",
@@ -172,7 +208,9 @@
         "Cao Bằng"
       ],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-20T04:58:21.850481+00:00"
+      "first_seen_at": "2026-12-20T04:58:21.850481+00:00",
+      "collected_at": "2026-12-20T04:58:21.850481+00:00",
+      "last_seen_at": null
     },
     {
       "id": "8f1cd37318517dff",
@@ -190,7 +228,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-20T04:58:21.850481+00:00"
+      "first_seen_at": "2026-12-20T04:58:21.850481+00:00",
+      "collected_at": "2026-12-20T04:58:21.850481+00:00",
+      "last_seen_at": null
     },
     {
       "id": "783190f0ba11f794",
@@ -233,34 +273,11 @@
       "first_seen_at": "2026-12-19T21:16:32.918265+00:00",
       "collected_at": "2026-12-19T21:16:32.918265+00:00",
       "last_seen_at": null
-    },
-    {
-      "id": "e0d44aa02fc88c8a",
-      "source_id": "gov",
-      "publisher": "Báo Chính phủ",
-      "title": "Hơn 1,2 tỷ tấn hàng hóa qua cảng biển năm 2026, duy trì tăng trưởng hai con số",
-      "url": "https://baochinhphu.vn/hon-12-ty-tan-hang-hoa-qua-cang-bien-nam-2026-duy-tri-tang-truong-hai-con-so-102261218230501793.htm",
-      "categories": [
-        "logistics",
-        "infrastructure"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "market_data",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [
-        2026
-      ],
-      "first_seen_at": "2026-12-19T05:10:14.166556+00:00",
-      "collected_at": "2026-12-19T05:10:14.166556+00:00",
-      "last_seen_at": null
     }
   ],
   "event_types_7d": {
+    "policy_regulation": 15,
     "business_formation": 15,
-    "policy_regulation": 13,
     "hiring": 12,
     "market_data": 4,
     "infrastructure_delivery": 1,
@@ -272,9 +289,9 @@
     "Huế": 1
   },
   "coverage": {
-    "historical_events": 1689,
-    "candidate_events": 694,
-    "reference_events": 990,
+    "historical_events": 1696,
+    "candidate_events": 696,
+    "reference_events": 995,
     "unique_candidate_sources": 7,
     "source_errors_last_run": 1
   },
