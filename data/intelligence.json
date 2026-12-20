@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T21:16:32.918265+00:00",
+    "generated_at": "2026-12-20T04:58:21.850481+00:00",
     "status": "active",
     "history_days": 112,
     "required_history_days": 14,
@@ -10,26 +10,37 @@
   },
   "category_changes": [
     {
+      "category": "infrastructure",
+      "recent_7d": 4,
+      "baseline_21d": 6,
+      "baseline_expected_7d": 2.0,
+      "delta_pct": 100,
+      "trend": "single_source_spike",
+      "confidence": 55,
+      "source_diversity_7d": 1,
+      "explanation": "Tần suất tăng nhưng mới tập trung ở 1 nguồn. Đây là cảnh báo điều tra, chưa phải trend đa nguồn."
+    },
+    {
       "category": "sme",
-      "recent_7d": 21,
-      "baseline_21d": 42,
-      "baseline_expected_7d": 14.0,
-      "delta_pct": 50,
-      "trend": "accelerating",
+      "recent_7d": 19,
+      "baseline_21d": 44,
+      "baseline_expected_7d": 14.7,
+      "delta_pct": 30,
+      "trend": "stable",
       "confidence": 93,
       "source_diversity_7d": 2,
-      "explanation": "7 ngày gần nhất có 21 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 14.0."
+      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
       "category": "labor",
-      "recent_7d": 14,
-      "baseline_21d": 28,
-      "baseline_expected_7d": 9.3,
-      "delta_pct": 50,
-      "trend": "accelerating",
+      "recent_7d": 13,
+      "baseline_21d": 29,
+      "baseline_expected_7d": 9.7,
+      "delta_pct": 34,
+      "trend": "stable",
       "confidence": 93,
       "source_diversity_7d": 2,
-      "explanation": "7 ngày gần nhất có 14 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 9.3."
+      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
       "category": "construction",
@@ -37,17 +48,6 @@
       "baseline_21d": 11,
       "baseline_expected_7d": 3.7,
       "delta_pct": 36,
-      "trend": "stable",
-      "confidence": 55,
-      "source_diversity_7d": 1,
-      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
-    },
-    {
-      "category": "infrastructure",
-      "recent_7d": 3,
-      "baseline_21d": 6,
-      "baseline_expected_7d": 2.0,
-      "delta_pct": 50,
       "trend": "stable",
       "confidence": 55,
       "source_diversity_7d": 1,
@@ -88,13 +88,13 @@
     },
     {
       "category": "logistics",
-      "recent_7d": 2,
+      "recent_7d": 3,
       "baseline_21d": 4,
       "baseline_expected_7d": 1.3,
       "delta_pct": null,
       "trend": "insufficient_sample",
-      "confidence": 55,
-      "source_diversity_7d": 1,
+      "confidence": 67,
+      "source_diversity_7d": 2,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
@@ -155,6 +155,44 @@
   ],
   "top_new_events": [
     {
+      "id": "d3dec5fb126ac4ce",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Phó Thủ tướng Thường trực Phạm Gia Túc dự lễ khởi công cao tốc Bắc Kạn-Cao Bằng",
+      "url": "https://baochinhphu.vn/pho-thu-tuong-thuong-truc-pham-gia-tuc-du-le-khoi-cong-cao-toc-bac-kan-cao-bang-102261220103139877.htm",
+      "categories": [
+        "infrastructure"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "infrastructure_delivery",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [
+        "Cao Bằng"
+      ],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-20T04:58:21.850481+00:00"
+    },
+    {
+      "id": "8f1cd37318517dff",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Đề xuất áp dụng thống nhất một mức ưu đãi trong đấu thầu với hàng hóa có xuất xứ Việt Nam",
+      "url": "https://xaydungchinhsach.chinhphu.vn/de-xuat-ap-dung-thong-nhat-mot-muc-uu-dai-trong-dau-thau-voi-hang-hoa-co-xuat-xu-viet-nam-119261220112406235.htm",
+      "categories": [
+        "logistics"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "procurement",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-20T04:58:21.850481+00:00"
+    },
+    {
       "id": "783190f0ba11f794",
       "source_id": "business-registry",
       "publisher": "Cổng ĐKKD Quốc gia",
@@ -172,7 +210,9 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-12-19T21:16:32.918265+00:00"
+      "first_seen_at": "2026-12-19T21:16:32.918265+00:00",
+      "collected_at": "2026-12-19T21:16:32.918265+00:00",
+      "last_seen_at": null
     },
     {
       "id": "df86773da1174ba7",
@@ -190,7 +230,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-19T21:16:32.918265+00:00"
+      "first_seen_at": "2026-12-19T21:16:32.918265+00:00",
+      "collected_at": "2026-12-19T21:16:32.918265+00:00",
+      "last_seen_at": null
     },
     {
       "id": "e0d44aa02fc88c8a",
@@ -214,64 +256,25 @@
       "first_seen_at": "2026-12-19T05:10:14.166556+00:00",
       "collected_at": "2026-12-19T05:10:14.166556+00:00",
       "last_seen_at": null
-    },
-    {
-      "id": "550d4fc14b5dafde",
-      "source_id": "business-registry",
-      "publisher": "Cổng ĐKKD Quốc gia",
-      "title": "Thống kê ngày 19/12/2026 về Đăng ký doanh nghiệp",
-      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
-      "categories": [
-        "sme"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "business_formation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [
-        2026
-      ],
-      "first_seen_at": "2026-12-18T21:58:12.493104+00:00",
-      "collected_at": "2026-12-18T21:58:12.493104+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "7aceb0ed61b34d47",
-      "source_id": "business-registry",
-      "publisher": "Cổng ĐKKD Quốc gia",
-      "title": "Top 4 ngành nghề kinh doanh ngày 19/12 về Đăng ký doanh nghiệp",
-      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
-      "categories": [
-        "sme"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "business_formation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-18T21:58:12.493104+00:00",
-      "collected_at": "2026-12-18T21:58:12.493104+00:00",
-      "last_seen_at": null
     }
   ],
   "event_types_7d": {
-    "business_formation": 17,
+    "business_formation": 15,
     "policy_regulation": 13,
-    "hiring": 13,
+    "hiring": 12,
     "market_data": 4,
+    "infrastructure_delivery": 1,
+    "procurement": 1,
     "capital_flow": 1
   },
   "geographies_7d": {
+    "Cao Bằng": 1,
     "Huế": 1
   },
   "coverage": {
-    "historical_events": 1685,
-    "candidate_events": 692,
-    "reference_events": 988,
+    "historical_events": 1689,
+    "candidate_events": 694,
+    "reference_events": 990,
     "unique_candidate_sources": 7,
     "source_errors_last_run": 1
   },
