@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T05:39:10.172233+00:00",
+    "generated_at": "2026-12-21T15:17:24.094068+00:00",
     "status": "active",
-    "history_days": 113,
+    "history_days": 114,
     "required_history_days": 14,
     "recent_window_days": 7,
     "baseline_window_days": 21,
@@ -10,15 +10,15 @@
   },
   "category_changes": [
     {
-      "category": "construction",
-      "recent_7d": 7,
-      "baseline_21d": 12,
-      "baseline_expected_7d": 4.0,
-      "delta_pct": 75,
-      "trend": "single_source_spike",
-      "confidence": 55,
-      "source_diversity_7d": 1,
-      "explanation": "Tần suất tăng nhưng mới tập trung ở 1 nguồn. Đây là cảnh báo điều tra, chưa phải trend đa nguồn."
+      "category": "policy",
+      "recent_7d": 5,
+      "baseline_21d": 6,
+      "baseline_expected_7d": 2.0,
+      "delta_pct": 150,
+      "trend": "accelerating",
+      "confidence": 75,
+      "source_diversity_7d": 2,
+      "explanation": "7 ngày gần nhất có 5 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 2.0."
     },
     {
       "category": "infrastructure",
@@ -34,9 +34,9 @@
     {
       "category": "labor",
       "recent_7d": 10,
-      "baseline_21d": 32,
-      "baseline_expected_7d": 10.7,
-      "delta_pct": -6,
+      "baseline_21d": 33,
+      "baseline_expected_7d": 11.0,
+      "delta_pct": -9,
       "trend": "stable",
       "confidence": 100,
       "source_diversity_7d": 3,
@@ -54,6 +54,28 @@
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
+      "category": "construction",
+      "recent_7d": 6,
+      "baseline_21d": 14,
+      "baseline_expected_7d": 4.7,
+      "delta_pct": 29,
+      "trend": "stable",
+      "confidence": 93,
+      "source_diversity_7d": 2,
+      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
+    },
+    {
+      "category": "energy",
+      "recent_7d": 2,
+      "baseline_21d": 7,
+      "baseline_expected_7d": 2.3,
+      "delta_pct": -14,
+      "trend": "stable",
+      "confidence": 71,
+      "source_diversity_7d": 2,
+      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
+    },
+    {
       "category": "fdi_industrial",
       "recent_7d": 2,
       "baseline_21d": 6,
@@ -63,28 +85,6 @@
       "confidence": 55,
       "source_diversity_7d": 1,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
-    },
-    {
-      "category": "energy",
-      "recent_7d": 1,
-      "baseline_21d": 7,
-      "baseline_expected_7d": 2.3,
-      "delta_pct": -57,
-      "trend": "stable",
-      "confidence": 55,
-      "source_diversity_7d": 1,
-      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
-    },
-    {
-      "category": "policy",
-      "recent_7d": 3,
-      "baseline_21d": 5,
-      "baseline_expected_7d": 1.7,
-      "delta_pct": null,
-      "trend": "insufficient_sample",
-      "confidence": 69,
-      "source_diversity_7d": 2,
-      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
       "category": "logistics",
@@ -133,11 +133,11 @@
     {
       "category": "data_ai",
       "recent_7d": 0,
-      "baseline_21d": 3,
-      "baseline_expected_7d": 1.0,
+      "baseline_21d": 2,
+      "baseline_expected_7d": 0.7,
       "delta_pct": null,
       "trend": "insufficient_sample",
-      "confidence": 46,
+      "confidence": 44,
       "source_diversity_7d": 0,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
@@ -155,6 +155,104 @@
   ],
   "top_new_events": [
     {
+      "id": "8330800b92c99aa3",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Thủ tướng: Khẩn trương tinh chỉnh bộ máy và xây dựng, hoàn thiện các đề án về tiền lương, việc làm",
+      "url": "https://baochinhphu.vn/thu-tuong-khan-truong-tinh-chinh-bo-may-va-xay-dung-hoan-thien-cac-de-an-ve-tien-luong-viec-lam-10226122112470172.htm",
+      "categories": [
+        "construction",
+        "labor"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "hiring",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-21T15:17:24.094068+00:00"
+    },
+    {
+      "id": "47bc3279530c9814",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Phê duyệt Chiến lược dự trữ năng lượng quốc gia đến năm 2030, tầm nhìn đến năm 2045",
+      "url": "https://baochinhphu.vn/phe-duyet-chien-luoc-du-tru-nang-luong-quoc-gia-den-nam-2030-tam-nhin-den-nam-2045-102261221162754116.htm",
+      "categories": [
+        "energy"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2030,
+        2045
+      ],
+      "first_seen_at": "2026-12-21T15:17:24.094068+00:00"
+    },
+    {
+      "id": "e063cfcd97d5bffb",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "TOÀN VĂN LUẬT ĐẤT ĐAI số 47/2026/QH16",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dat-dai-so-47-2026-qh16-119261221150316149.htm",
+      "categories": [
+        "policy"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2026
+      ],
+      "first_seen_at": "2026-12-21T15:17:24.094068+00:00"
+    },
+    {
+      "id": "4eb1812de899b3a3",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Các trường hợp thu hồi đất do vi phạm pháp luật đất đai; chấm dứt việc sử dụng đất theo pháp luật",
+      "url": "https://xaydungchinhsach.chinhphu.vn/cac-truong-hop-thu-hoi-dat-do-vi-pham-phap-luat-dat-dai-cham-dut-viec-su-dung-dat-theo-phap-luat-119261221162414797.htm",
+      "categories": [
+        "policy"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-21T15:17:24.094068+00:00"
+    },
+    {
+      "id": "6064480e30dcc98e",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "LUẬT ĐẤT ĐAI số 47/2026/QH16: Thẩm quyền quản lý đất đai của cấp tỉnh, cấp xã; nguyên tắc thực hiện thủ tục hành chính về đất đai",
+      "url": "https://xaydungchinhsach.chinhphu.vn/luat-dat-dai-so-47-2026-qh16-tham-quyen-quan-ly-dat-dai-cua-cap-tinh-cap-xa-nguyen-tac-thuc-hien-thu-tuc-hanh-chinh-ve-dat-dai-119261221152651837.htm",
+      "categories": [
+        "policy"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2026
+      ],
+      "first_seen_at": "2026-12-21T15:17:24.094068+00:00"
+    },
+    {
       "id": "f10c5f5c43b5928b",
       "source_id": "gov-policy",
       "publisher": "Chính sách pháp luật - Chính phủ",
@@ -170,7 +268,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-21T05:39:10.172233+00:00"
+      "first_seen_at": "2026-12-21T05:39:10.172233+00:00",
+      "collected_at": "2026-12-21T05:39:10.172233+00:00",
+      "last_seen_at": null
     },
     {
       "id": "592b21ecda7e7fc7",
@@ -188,7 +288,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-21T05:39:10.172233+00:00"
+      "first_seen_at": "2026-12-21T05:39:10.172233+00:00",
+      "collected_at": "2026-12-21T05:39:10.172233+00:00",
+      "last_seen_at": null
     },
     {
       "id": "7247234b551dcd28",
@@ -231,53 +333,13 @@
       "first_seen_at": "2026-12-20T17:22:23.364886+00:00",
       "collected_at": "2026-12-20T17:22:23.364886+00:00",
       "last_seen_at": null
-    },
-    {
-      "id": "7bcec1b60b7c3268",
-      "source_id": "gov-policy",
-      "publisher": "Chính sách pháp luật - Chính phủ",
-      "title": "Quy định mới về bán, cho thuê mua, cho thuê nhà ở xã hội",
-      "url": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-moi-ve-ban-cho-thue-mua-cho-thue-nha-o-xa-hoi-119261220114758919.htm",
-      "categories": [
-        "construction"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "policy_regulation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-20T12:13:40.807604+00:00",
-      "collected_at": "2026-12-20T12:13:40.807604+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "1f2af888aa11e567",
-      "source_id": "gov-policy",
-      "publisher": "Chính sách pháp luật - Chính phủ",
-      "title": "Quy định đối tượng, điều kiện được hưởng chính sách hỗ trợ về nhà ở xã hội",
-      "url": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-doi-tuong-dieu-kien-duoc-huong-chinh-sach-ho-tro-ve-nha-o-xa-hoi-119261220115522151.htm",
-      "categories": [
-        "construction"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "policy_regulation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-20T12:13:40.807604+00:00",
-      "collected_at": "2026-12-20T12:13:40.807604+00:00",
-      "last_seen_at": null
     }
   ],
   "event_types_7d": {
-    "policy_regulation": 16,
+    "policy_regulation": 18,
     "business_formation": 15,
     "hiring": 9,
-    "market_data": 4,
+    "market_data": 3,
     "infrastructure_delivery": 1,
     "procurement": 1,
     "capital_flow": 1
@@ -287,13 +349,13 @@
     "Huế": 1
   },
   "coverage": {
-    "historical_events": 1706,
-    "candidate_events": 700,
-    "reference_events": 1001,
+    "historical_events": 1717,
+    "candidate_events": 705,
+    "reference_events": 1007,
     "unique_candidate_sources": 7,
-    "source_errors_last_run": 2
+    "source_errors_last_run": 1
   },
   "warnings": [
-    "Có 2 nguồn lỗi ở lần thu thập gần nhất; độ phủ dữ liệu bị giảm."
+    "Có 1 nguồn lỗi ở lần thu thập gần nhất; độ phủ dữ liệu bị giảm."
   ]
 }
