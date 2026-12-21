@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T21:35:50.806335+00:00",
+    "generated_at": "2026-12-21T05:39:10.172233+00:00",
     "status": "active",
     "history_days": 113,
     "required_history_days": 14,
@@ -11,10 +11,10 @@
   "category_changes": [
     {
       "category": "construction",
-      "recent_7d": 6,
+      "recent_7d": 7,
       "baseline_21d": 12,
       "baseline_expected_7d": 4.0,
-      "delta_pct": 50,
+      "delta_pct": 75,
       "trend": "single_source_spike",
       "confidence": 55,
       "source_diversity_7d": 1,
@@ -32,22 +32,22 @@
       "explanation": "Tần suất tăng nhưng mới tập trung ở 1 nguồn. Đây là cảnh báo điều tra, chưa phải trend đa nguồn."
     },
     {
+      "category": "labor",
+      "recent_7d": 10,
+      "baseline_21d": 32,
+      "baseline_expected_7d": 10.7,
+      "delta_pct": -6,
+      "trend": "stable",
+      "confidence": 100,
+      "source_diversity_7d": 3,
+      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
+    },
+    {
       "category": "sme",
       "recent_7d": 19,
       "baseline_21d": 44,
       "baseline_expected_7d": 14.7,
       "delta_pct": 30,
-      "trend": "stable",
-      "confidence": 93,
-      "source_diversity_7d": 2,
-      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
-    },
-    {
-      "category": "labor",
-      "recent_7d": 9,
-      "baseline_21d": 32,
-      "baseline_expected_7d": 10.7,
-      "delta_pct": -16,
       "trend": "stable",
       "confidence": 93,
       "source_diversity_7d": 2,
@@ -155,6 +155,42 @@
   ],
   "top_new_events": [
     {
+      "id": "f10c5f5c43b5928b",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Tập trung xây dựng quy định mới về tiền lương, tiền thưởng, lương hưu, phụ cấp, trợ cấp, bảo hiểm xã hội",
+      "url": "https://xaydungchinhsach.chinhphu.vn/tap-trung-xay-dung-trinh-trung-uong-nghi-quyet-moi-ve-chinh-sach-tien-luong-bao-hiem-xa-hoi-119261221091830203.htm",
+      "categories": [
+        "construction"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-21T05:39:10.172233+00:00"
+    },
+    {
+      "id": "592b21ecda7e7fc7",
+      "source_id": "sbv",
+      "publisher": "Ngân hàng Nhà nước Việt Nam",
+      "title": "Số 12: Tín dụng hỗ trợ tạo việc làm",
+      "url": "https://sbv.gov.vn/w/s%E1%BB%91-12-t%C3%ADn-d%E1%BB%A5ng-h%E1%BB%97-tr%E1%BB%A3-t%E1%BA%A1o-vi%E1%BB%87c-l%C3%A0m",
+      "categories": [
+        "labor"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "hiring",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-21T05:39:10.172233+00:00"
+    },
+    {
       "id": "7247234b551dcd28",
       "source_id": "business-registry",
       "publisher": "Cổng ĐKKD Quốc gia",
@@ -235,54 +271,12 @@
       "first_seen_at": "2026-12-20T12:13:40.807604+00:00",
       "collected_at": "2026-12-20T12:13:40.807604+00:00",
       "last_seen_at": null
-    },
-    {
-      "id": "d3dec5fb126ac4ce",
-      "source_id": "gov",
-      "publisher": "Báo Chính phủ",
-      "title": "Phó Thủ tướng Thường trực Phạm Gia Túc dự lễ khởi công cao tốc Bắc Kạn-Cao Bằng",
-      "url": "https://baochinhphu.vn/pho-thu-tuong-thuong-truc-pham-gia-tuc-du-le-khoi-cong-cao-toc-bac-kan-cao-bang-102261220103139877.htm",
-      "categories": [
-        "infrastructure"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "infrastructure_delivery",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [
-        "Cao Bằng"
-      ],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-20T04:58:21.850481+00:00",
-      "collected_at": "2026-12-20T04:58:21.850481+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "8f1cd37318517dff",
-      "source_id": "gov-policy",
-      "publisher": "Chính sách pháp luật - Chính phủ",
-      "title": "Đề xuất áp dụng thống nhất một mức ưu đãi trong đấu thầu với hàng hóa có xuất xứ Việt Nam",
-      "url": "https://xaydungchinhsach.chinhphu.vn/de-xuat-ap-dung-thong-nhat-mot-muc-uu-dai-trong-dau-thau-voi-hang-hoa-co-xuat-xu-viet-nam-119261220112406235.htm",
-      "categories": [
-        "logistics"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "procurement",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-20T04:58:21.850481+00:00",
-      "collected_at": "2026-12-20T04:58:21.850481+00:00",
-      "last_seen_at": null
     }
   ],
   "event_types_7d": {
+    "policy_regulation": 16,
     "business_formation": 15,
-    "policy_regulation": 15,
-    "hiring": 8,
+    "hiring": 9,
     "market_data": 4,
     "infrastructure_delivery": 1,
     "procurement": 1,
@@ -293,13 +287,13 @@
     "Huế": 1
   },
   "coverage": {
-    "historical_events": 1698,
-    "candidate_events": 698,
-    "reference_events": 995,
+    "historical_events": 1706,
+    "candidate_events": 700,
+    "reference_events": 1001,
     "unique_candidate_sources": 7,
-    "source_errors_last_run": 1
+    "source_errors_last_run": 2
   },
   "warnings": [
-    "Có 1 nguồn lỗi ở lần thu thập gần nhất; độ phủ dữ liệu bị giảm."
+    "Có 2 nguồn lỗi ở lần thu thập gần nhất; độ phủ dữ liệu bị giảm."
   ]
 }
