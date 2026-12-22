@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T00:34:11.185189+00:00",
+    "generated_at": "2026-12-22T13:58:56.363316+00:00",
     "status": "active",
-    "history_days": 114,
+    "history_days": 115,
     "required_history_days": 14,
     "recent_window_days": 7,
     "baseline_window_days": 21,
@@ -10,51 +10,62 @@
   },
   "category_changes": [
     {
-      "category": "sme",
-      "recent_7d": 21,
-      "baseline_21d": 42,
-      "baseline_expected_7d": 14.0,
-      "delta_pct": 50,
+      "category": "construction",
+      "recent_7d": 8,
+      "baseline_21d": 14,
+      "baseline_expected_7d": 4.7,
+      "delta_pct": 71,
       "trend": "accelerating",
       "confidence": 93,
       "source_diversity_7d": 2,
-      "explanation": "7 ngày gần nhất có 21 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 14.0."
+      "explanation": "7 ngày gần nhất có 8 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 4.7."
+    },
+    {
+      "category": "energy",
+      "recent_7d": 5,
+      "baseline_21d": 7,
+      "baseline_expected_7d": 2.3,
+      "delta_pct": 114,
+      "trend": "accelerating",
+      "confidence": 84,
+      "source_diversity_7d": 3,
+      "explanation": "7 ngày gần nhất có 5 candidate events từ 3 nguồn; baseline quy đổi 7 ngày là 2.3."
     },
     {
       "category": "labor",
-      "recent_7d": 10,
-      "baseline_21d": 32,
-      "baseline_expected_7d": 10.7,
-      "delta_pct": -6,
+      "recent_7d": 12,
+      "baseline_21d": 33,
+      "baseline_expected_7d": 11.0,
+      "delta_pct": 9,
       "trend": "stable",
       "confidence": 100,
       "source_diversity_7d": 3,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
-      "category": "construction",
-      "recent_7d": 6,
-      "baseline_21d": 14,
-      "baseline_expected_7d": 4.7,
-      "delta_pct": 29,
+      "category": "sme",
+      "recent_7d": 20,
+      "baseline_21d": 44,
+      "baseline_expected_7d": 14.7,
+      "delta_pct": 36,
       "trend": "stable",
       "confidence": 93,
       "source_diversity_7d": 2,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
-      "category": "energy",
-      "recent_7d": 2,
-      "baseline_21d": 7,
-      "baseline_expected_7d": 2.3,
-      "delta_pct": -14,
-      "trend": "stable",
-      "confidence": 71,
+      "category": "policy",
+      "recent_7d": 5,
+      "baseline_21d": 5,
+      "baseline_expected_7d": 1.7,
+      "delta_pct": null,
+      "trend": "insufficient_sample",
+      "confidence": 73,
       "source_diversity_7d": 2,
-      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
+      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
-      "category": "policy",
+      "category": "infrastructure",
       "recent_7d": 5,
       "baseline_21d": 5,
       "baseline_expected_7d": 1.7,
@@ -73,17 +84,6 @@
       "trend": "insufficient_sample",
       "confidence": 63,
       "source_diversity_7d": 2,
-      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
-    },
-    {
-      "category": "infrastructure",
-      "recent_7d": 4,
-      "baseline_21d": 5,
-      "baseline_expected_7d": 1.7,
-      "delta_pct": null,
-      "trend": "insufficient_sample",
-      "confidence": 55,
-      "source_diversity_7d": 1,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
@@ -155,6 +155,171 @@
   ],
   "top_new_events": [
     {
+      "id": "46668ee095661e69",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Thường trực Ban Bí thư Trần Cẩm Tú chủ trì phiên họp của Ban Chỉ đạo Trung ương về vị trí việc làm và quản lý biên chế",
+      "url": "https://baochinhphu.vn/thuong-truc-ban-bi-thu-tran-cam-tu-chu-tri-phien-hop-cua-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che-102261222184917415.htm",
+      "categories": [
+        "labor"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "hiring",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-22T13:58:56.363316+00:00"
+    },
+    {
+      "id": "5095a5073ed3aee2",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Chủ tịch Quốc hội trao đổi chuyên đề về đổi mới tư duy xây dựng pháp luật cho các Ủy viên dự khuyết Trung ương Đảng khóa XIV",
+      "url": "https://baochinhphu.vn/chu-tich-quoc-hoi-trao-doi-chuyen-de-ve-doi-moi-tu-duy-xay-dung-phap-luat-cho-cac-uy-vien-du-khuyet-trung-uong-dang-khoa-xiv-102261222125221898.htm",
+      "categories": [
+        "construction"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-22T13:58:56.363316+00:00"
+    },
+    {
+      "id": "655d91c766527e41",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Nhân lực chất lượng cao - khai mở dư địa tăng trưởng",
+      "url": "https://baochinhphu.vn/nhan-luc-chat-luong-cao-khai-mo-du-dia-tang-truong-102261222113256495.htm",
+      "categories": [
+        "labor"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "market_data",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-22T13:58:56.363316+00:00"
+    },
+    {
+      "id": "fb55db547770e24a",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Kế hoạch triển khai thi hành Luật sửa đổi, bổ sung một số điều của Bộ luật Lao động và Luật Việc làm",
+      "url": "https://baochinhphu.vn/ke-hoach-trien-khai-thi-hanh-luat-sua-doi-bo-sung-mot-so-dieu-cua-bo-luat-lao-dong-va-luat-viec-lam-102261222101034309.htm",
+      "categories": [
+        "labor"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "hiring",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-22T13:58:56.363316+00:00"
+    },
+    {
+      "id": "e1e808434b2d97ca",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "QUY ĐỊNH về BẢNG GIÁ ĐẤT, HỆ SỐ ĐIỀU CHỈNH GIÁ ĐẤT",
+      "url": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-ve-bang-gia-dat-he-so-dieu-chinh-gia-dat-11926122214235846.htm",
+      "categories": [
+        "construction"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-22T13:58:56.363316+00:00"
+    },
+    {
+      "id": "5b296aa978af6032",
+      "source_id": "business-registry",
+      "publisher": "Cổng ĐKKD Quốc gia",
+      "title": "Triển khai công tác kiểm tra việc thực hiện Luật Hợp tác xã và công tác đăng ký doanh nghiệp, hợp tác xã, hộ kinh doanh tại tỉnh Tây Ninh.",
+      "url": "http://dangkykinhdoanh.gov.vn/vn/tin-tuc/597/6913/trien-khai-cong-tac-kiem-tra-viec-thuc-hien-luat-hop-tac-xa-va-cong-tac-dang-ky-doanh-nghiep--hop-tac-xa--ho-kinh-doanh-tai-tinh-tay-ninh-.aspx",
+      "categories": [
+        "sme"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [
+        "Tây Ninh"
+      ],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-22T13:58:56.363316+00:00"
+    },
+    {
+      "id": "2f355cfe4c4f48ac",
+      "source_id": "evn-invest",
+      "publisher": "EVN - Đầu tư xây dựng",
+      "title": "Khởi công nâng công suất Trạm biến áp 220kV Lao Bảo lên 750MVA",
+      "url": "https://www.evn.com.vn/d/vi-VN/news/Khoi-cong-nang-cong-suat-Tram-bien-ap-220kV-Lao-Bao-len-750MVA-60-13-510641",
+      "categories": [
+        "energy",
+        "infrastructure"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "infrastructure_delivery",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-22T13:58:56.363316+00:00"
+    },
+    {
+      "id": "899d5c54e3023f16",
+      "source_id": "evn-invest",
+      "publisher": "EVN - Đầu tư xây dựng",
+      "title": "Tăng tốc thi công Trạm biến áp 220kV Cộng Hòa, bổ sung nguồn điện cho miền Bắc",
+      "url": "https://www.evn.com.vn/d/vi-VN/news/Tang-toc-thi-cong-Tram-bien-ap-220kV-Cong-Hoa-bo-sung-nguon-dien-cho-mien-Bac-60-13-510631",
+      "categories": [
+        "energy"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "market_data",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-22T13:58:56.363316+00:00"
+    },
+    {
+      "id": "2e024321c81f1ea7",
+      "source_id": "evn-system",
+      "publisher": "EVN - Vận hành hệ thống điện",
+      "title": "Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc: EVN đóng góp quan trọng cho tăng trưởng kinh tế đất nước",
+      "url": "https://www.evn.com.vn/d/vi-VN/news-video-a/Pho-Thu-tuong-Thuong-truc-Chinh-phu-Pham-Gia-Tuc-EVN-dong-gop-quan-trong-cho-tang-truong-kinh-te-dat-nuoc-60-3561-510785",
+      "categories": [
+        "energy"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "market_data",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-22T13:58:56.363316+00:00"
+    },
+    {
       "id": "3c42813a730d9fc0",
       "source_id": "business-registry",
       "publisher": "Cổng ĐKKD Quốc gia",
@@ -172,7 +337,9 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-12-22T00:34:11.185189+00:00"
+      "first_seen_at": "2026-12-22T00:34:11.185189+00:00",
+      "collected_at": "2026-12-22T00:34:11.185189+00:00",
+      "last_seen_at": null
     },
     {
       "id": "02fa83d09961615c",
@@ -190,7 +357,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-22T00:34:11.185189+00:00"
+      "first_seen_at": "2026-12-22T00:34:11.185189+00:00",
+      "collected_at": "2026-12-22T00:34:11.185189+00:00",
+      "last_seen_at": null
     },
     {
       "id": "8330800b92c99aa3",
@@ -299,65 +468,26 @@
       "first_seen_at": "2026-12-21T15:17:24.094068+00:00",
       "collected_at": "2026-12-21T15:17:24.094068+00:00",
       "last_seen_at": null
-    },
-    {
-      "id": "f10c5f5c43b5928b",
-      "source_id": "gov-policy",
-      "publisher": "Chính sách pháp luật - Chính phủ",
-      "title": "Tập trung xây dựng quy định mới về tiền lương, tiền thưởng, lương hưu, phụ cấp, trợ cấp, bảo hiểm xã hội",
-      "url": "https://xaydungchinhsach.chinhphu.vn/tap-trung-xay-dung-trinh-trung-uong-nghi-quyet-moi-ve-chinh-sach-tien-luong-bao-hiem-xa-hoi-119261221091830203.htm",
-      "categories": [
-        "construction"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "policy_regulation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-21T05:39:10.172233+00:00",
-      "collected_at": "2026-12-21T05:39:10.172233+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "592b21ecda7e7fc7",
-      "source_id": "sbv",
-      "publisher": "Ngân hàng Nhà nước Việt Nam",
-      "title": "Số 12: Tín dụng hỗ trợ tạo việc làm",
-      "url": "https://sbv.gov.vn/w/s%E1%BB%91-12-t%C3%ADn-d%E1%BB%A5ng-h%E1%BB%97-tr%E1%BB%A3-t%E1%BA%A1o-vi%E1%BB%87c-l%C3%A0m",
-      "categories": [
-        "labor"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "hiring",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-21T05:39:10.172233+00:00",
-      "collected_at": "2026-12-21T05:39:10.172233+00:00",
-      "last_seen_at": null
     }
   ],
   "event_types_7d": {
-    "policy_regulation": 18,
-    "business_formation": 17,
-    "hiring": 9,
-    "market_data": 3,
-    "infrastructure_delivery": 1,
+    "policy_regulation": 21,
+    "business_formation": 15,
+    "hiring": 10,
+    "market_data": 6,
+    "infrastructure_delivery": 2,
     "procurement": 1,
     "capital_flow": 1
   },
   "geographies_7d": {
+    "Tây Ninh": 1,
     "Cao Bằng": 1,
     "Huế": 1
   },
   "coverage": {
-    "historical_events": 1719,
-    "candidate_events": 707,
-    "reference_events": 1007,
+    "historical_events": 1735,
+    "candidate_events": 716,
+    "reference_events": 1014,
     "unique_candidate_sources": 7,
     "source_errors_last_run": 1
   },
