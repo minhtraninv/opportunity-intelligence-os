@@ -31930,17 +31930,17 @@
     "period_key": "2026-12",
     "period_state": "month_to_date",
     "title": "Monthly Regime Review",
-    "generated_at": "2026-12-22T23:07:00.759555+00:00",
-    "local_generated_at": "2026-12-23T06:07:00.745710+07:00",
+    "generated_at": "2026-12-23T06:01:22.166834+00:00",
+    "local_generated_at": "2026-12-23T13:01:22.153237+07:00",
     "history_status": "ready",
     "history_readiness": {
-      "observation_days": 115,
+      "observation_days": 116,
       "recommended_days": 21,
       "history_ready": true
     },
     "executive_summary": [
       "Các theme có điểm sau phản chứng cao nhất hiện là Hạ tầng dữ liệu & số hóa, Mở rộng năng lực sản xuất.",
-      "Độ phủ nguồn hiện có 2 domain STRONG, 14 WEAK, 2 BROKEN và 2 MISSING."
+      "Độ phủ nguồn hiện có 2 domain STRONG, 13 WEAK, 3 BROKEN và 2 MISSING."
     ],
     "what_changed": [
       {
@@ -31968,6 +31968,13 @@
     "regional_watch": [],
     "contradictions": [],
     "blind_spots": [
+      {
+        "domain": "Tiền tệ · tín dụng · tỷ giá",
+        "status": "broken",
+        "why": "Lãi suất, tín dụng, tỷ giá và thanh khoản quyết định regime tài chính của nền kinh tế.",
+        "coverage_note": "Nguồn active đang lỗi và chưa có coverage thay thế đủ dùng.",
+        "planned_next_sources": []
+      },
       {
         "domain": "Chính sách & luật chơi",
         "status": "weak",
@@ -32007,13 +32014,6 @@
           "HOSE - công bố thông tin doanh nghiệp",
           "Nguồn chính thức trái phiếu doanh nghiệp/chính phủ"
         ]
-      },
-      {
-        "domain": "Tiền tệ · tín dụng · tỷ giá",
-        "status": "weak",
-        "why": "Lãi suất, tín dụng, tỷ giá và thanh khoản quyết định regime tài chính của nền kinh tế.",
-        "coverage_note": "Có nguồn/collector nhưng chưa tạo evidence đủ cấp để nâng độ tin cậy.",
-        "planned_next_sources": []
       },
       {
         "domain": "Vĩ mô kinh tế thực",
@@ -32056,12 +32056,12 @@
       },
       {
         "priority": "coverage",
-        "subject": "Chính sách & luật chơi",
-        "question": "Bổ sung bằng chứng nào để giảm blind spot: Có nguồn/collector nhưng chưa tạo evidence đủ cấp để nâng độ tin cậy."
+        "subject": "Tiền tệ · tín dụng · tỷ giá",
+        "question": "Bổ sung bằng chứng nào để giảm blind spot: Nguồn active đang lỗi và chưa có coverage thay thế đủ dùng."
       },
       {
         "priority": "coverage",
-        "subject": "Công bố doanh nghiệp",
+        "subject": "Chính sách & luật chơi",
         "question": "Bổ sung bằng chứng nào để giảm blind spot: Có nguồn/collector nhưng chưa tạo evidence đủ cấp để nâng độ tin cậy."
       }
     ],
@@ -32072,7 +32072,7 @@
       "coverage_change": {
         "strong": 0.0,
         "productive_sources": 0.0,
-        "source_errors": 0.0
+        "source_errors": 1.0
       }
     },
     "snapshot": {
@@ -32082,49 +32082,49 @@
           "score": 18,
           "state": "stable",
           "direction": "stable",
-          "observation_days": 115
+          "observation_days": 116
         },
         "manufacturing_expansion": {
           "label": "Mở rộng năng lực sản xuất",
           "score": 18,
           "state": "stable",
           "direction": "stable",
-          "observation_days": 115
+          "observation_days": 116
         },
         "energy_grid": {
           "label": "Mở rộng điện & lưới điện",
           "score": 18,
           "state": "stable",
           "direction": "stable",
-          "observation_days": 115
+          "observation_days": 116
         },
         "public_infrastructure": {
           "label": "Đầu tư công & hạ tầng vật lý",
           "score": 18,
           "state": "stable",
           "direction": "stable",
-          "observation_days": 115
+          "observation_days": 116
         },
         "sme_formalization": {
           "label": "SME/hộ kinh doanh chính quy hóa & số hóa",
           "score": 16,
           "state": "stable",
           "direction": "stable",
-          "observation_days": 115
+          "observation_days": 116
         },
         "logistics_trade": {
           "label": "Gia tốc thương mại & logistics",
           "score": 15,
           "state": "stable",
           "direction": "stable",
-          "observation_days": 115
+          "observation_days": 116
         },
         "consumer_services": {
           "label": "Tiêu dùng & dịch vụ",
           "score": 15,
           "state": "stable",
           "direction": "stable",
-          "observation_days": 115
+          "observation_days": 116
         }
       },
       "entities": {},
@@ -32132,11 +32132,11 @@
       "coverage": {
         "strong": 2,
         "partial": 0,
-        "weak": 14,
-        "broken": 2,
+        "weak": 13,
+        "broken": 3,
         "missing": 2,
         "productive_sources": 0,
-        "source_errors": 2
+        "source_errors": 3
       }
     },
     "reading_rule": "Report chỉ tổng hợp intelligence đã chuẩn hóa. Nó không biến inference thành fact, không tạo BUY/SELL và không được tăng confidence khi history/source coverage chưa đủ.",
@@ -36982,17 +36982,17 @@
     "period_key": "2026-12-23",
     "period_state": "live_today",
     "title": "Daily Intelligence Brief",
-    "generated_at": "2026-12-22T23:07:00.759107+00:00",
-    "local_generated_at": "2026-12-23T06:07:00.745710+07:00",
+    "generated_at": "2026-12-23T06:01:22.166409+00:00",
+    "local_generated_at": "2026-12-23T13:01:22.153237+07:00",
     "history_status": "ready",
     "history_readiness": {
-      "observation_days": 115,
+      "observation_days": 116,
       "recommended_days": 2,
       "history_ready": true
     },
     "executive_summary": [
       "Các theme có điểm sau phản chứng cao nhất hiện là Hạ tầng dữ liệu & số hóa, Mở rộng năng lực sản xuất.",
-      "Độ phủ nguồn hiện có 2 domain STRONG, 14 WEAK, 2 BROKEN và 2 MISSING."
+      "Độ phủ nguồn hiện có 2 domain STRONG, 13 WEAK, 3 BROKEN và 2 MISSING."
     ],
     "what_changed": [
       {
@@ -37020,6 +37020,13 @@
     "regional_watch": [],
     "contradictions": [],
     "blind_spots": [
+      {
+        "domain": "Tiền tệ · tín dụng · tỷ giá",
+        "status": "broken",
+        "why": "Lãi suất, tín dụng, tỷ giá và thanh khoản quyết định regime tài chính của nền kinh tế.",
+        "coverage_note": "Nguồn active đang lỗi và chưa có coverage thay thế đủ dùng.",
+        "planned_next_sources": []
+      },
       {
         "domain": "Chính sách & luật chơi",
         "status": "weak",
@@ -37059,13 +37066,6 @@
           "HOSE - công bố thông tin doanh nghiệp",
           "Nguồn chính thức trái phiếu doanh nghiệp/chính phủ"
         ]
-      },
-      {
-        "domain": "Tiền tệ · tín dụng · tỷ giá",
-        "status": "weak",
-        "why": "Lãi suất, tín dụng, tỷ giá và thanh khoản quyết định regime tài chính của nền kinh tế.",
-        "coverage_note": "Có nguồn/collector nhưng chưa tạo evidence đủ cấp để nâng độ tin cậy.",
-        "planned_next_sources": []
       },
       {
         "domain": "Vĩ mô kinh tế thực",
@@ -37108,12 +37108,12 @@
       },
       {
         "priority": "coverage",
-        "subject": "Chính sách & luật chơi",
-        "question": "Bổ sung bằng chứng nào để giảm blind spot: Có nguồn/collector nhưng chưa tạo evidence đủ cấp để nâng độ tin cậy."
+        "subject": "Tiền tệ · tín dụng · tỷ giá",
+        "question": "Bổ sung bằng chứng nào để giảm blind spot: Nguồn active đang lỗi và chưa có coverage thay thế đủ dùng."
       },
       {
         "priority": "coverage",
-        "subject": "Công bố doanh nghiệp",
+        "subject": "Chính sách & luật chơi",
         "question": "Bổ sung bằng chứng nào để giảm blind spot: Có nguồn/collector nhưng chưa tạo evidence đủ cấp để nâng độ tin cậy."
       }
     ],
@@ -37124,7 +37124,7 @@
       "coverage_change": {
         "strong": 0.0,
         "productive_sources": 0.0,
-        "source_errors": 0.0
+        "source_errors": 1.0
       }
     },
     "snapshot": {
@@ -37134,49 +37134,49 @@
           "score": 18,
           "state": "stable",
           "direction": "stable",
-          "observation_days": 115
+          "observation_days": 116
         },
         "manufacturing_expansion": {
           "label": "Mở rộng năng lực sản xuất",
           "score": 18,
           "state": "stable",
           "direction": "stable",
-          "observation_days": 115
+          "observation_days": 116
         },
         "energy_grid": {
           "label": "Mở rộng điện & lưới điện",
           "score": 18,
           "state": "stable",
           "direction": "stable",
-          "observation_days": 115
+          "observation_days": 116
         },
         "public_infrastructure": {
           "label": "Đầu tư công & hạ tầng vật lý",
           "score": 18,
           "state": "stable",
           "direction": "stable",
-          "observation_days": 115
+          "observation_days": 116
         },
         "sme_formalization": {
           "label": "SME/hộ kinh doanh chính quy hóa & số hóa",
           "score": 16,
           "state": "stable",
           "direction": "stable",
-          "observation_days": 115
+          "observation_days": 116
         },
         "logistics_trade": {
           "label": "Gia tốc thương mại & logistics",
           "score": 15,
           "state": "stable",
           "direction": "stable",
-          "observation_days": 115
+          "observation_days": 116
         },
         "consumer_services": {
           "label": "Tiêu dùng & dịch vụ",
           "score": 15,
           "state": "stable",
           "direction": "stable",
-          "observation_days": 115
+          "observation_days": 116
         }
       },
       "entities": {},
@@ -37184,11 +37184,11 @@
       "coverage": {
         "strong": 2,
         "partial": 0,
-        "weak": 14,
-        "broken": 2,
+        "weak": 13,
+        "broken": 3,
         "missing": 2,
         "productive_sources": 0,
-        "source_errors": 2
+        "source_errors": 3
       }
     },
     "reading_rule": "Report chỉ tổng hợp intelligence đã chuẩn hóa. Nó không biến inference thành fact, không tạo BUY/SELL và không được tăng confidence khi history/source coverage chưa đủ.",
@@ -42144,17 +42144,17 @@
     "period_key": "2026-W52",
     "period_state": "week_to_date",
     "title": "Weekly Intelligence Report",
-    "generated_at": "2026-12-22T23:07:00.759393+00:00",
-    "local_generated_at": "2026-12-23T06:07:00.745710+07:00",
+    "generated_at": "2026-12-23T06:01:22.166676+00:00",
+    "local_generated_at": "2026-12-23T13:01:22.153237+07:00",
     "history_status": "ready",
     "history_readiness": {
-      "observation_days": 115,
+      "observation_days": 116,
       "recommended_days": 7,
       "history_ready": true
     },
     "executive_summary": [
       "Các theme có điểm sau phản chứng cao nhất hiện là Hạ tầng dữ liệu & số hóa, Mở rộng năng lực sản xuất.",
-      "Độ phủ nguồn hiện có 2 domain STRONG, 14 WEAK, 2 BROKEN và 2 MISSING."
+      "Độ phủ nguồn hiện có 2 domain STRONG, 13 WEAK, 3 BROKEN và 2 MISSING."
     ],
     "what_changed": [
       {
@@ -42182,6 +42182,13 @@
     "regional_watch": [],
     "contradictions": [],
     "blind_spots": [
+      {
+        "domain": "Tiền tệ · tín dụng · tỷ giá",
+        "status": "broken",
+        "why": "Lãi suất, tín dụng, tỷ giá và thanh khoản quyết định regime tài chính của nền kinh tế.",
+        "coverage_note": "Nguồn active đang lỗi và chưa có coverage thay thế đủ dùng.",
+        "planned_next_sources": []
+      },
       {
         "domain": "Chính sách & luật chơi",
         "status": "weak",
@@ -42221,13 +42228,6 @@
           "HOSE - công bố thông tin doanh nghiệp",
           "Nguồn chính thức trái phiếu doanh nghiệp/chính phủ"
         ]
-      },
-      {
-        "domain": "Tiền tệ · tín dụng · tỷ giá",
-        "status": "weak",
-        "why": "Lãi suất, tín dụng, tỷ giá và thanh khoản quyết định regime tài chính của nền kinh tế.",
-        "coverage_note": "Có nguồn/collector nhưng chưa tạo evidence đủ cấp để nâng độ tin cậy.",
-        "planned_next_sources": []
       },
       {
         "domain": "Vĩ mô kinh tế thực",
@@ -42270,12 +42270,12 @@
       },
       {
         "priority": "coverage",
-        "subject": "Chính sách & luật chơi",
-        "question": "Bổ sung bằng chứng nào để giảm blind spot: Có nguồn/collector nhưng chưa tạo evidence đủ cấp để nâng độ tin cậy."
+        "subject": "Tiền tệ · tín dụng · tỷ giá",
+        "question": "Bổ sung bằng chứng nào để giảm blind spot: Nguồn active đang lỗi và chưa có coverage thay thế đủ dùng."
       },
       {
         "priority": "coverage",
-        "subject": "Công bố doanh nghiệp",
+        "subject": "Chính sách & luật chơi",
         "question": "Bổ sung bằng chứng nào để giảm blind spot: Có nguồn/collector nhưng chưa tạo evidence đủ cấp để nâng độ tin cậy."
       }
     ],
@@ -42286,7 +42286,7 @@
       "coverage_change": {
         "strong": 0.0,
         "productive_sources": 0.0,
-        "source_errors": 0.0
+        "source_errors": 1.0
       }
     },
     "snapshot": {
@@ -42296,49 +42296,49 @@
           "score": 18,
           "state": "stable",
           "direction": "stable",
-          "observation_days": 115
+          "observation_days": 116
         },
         "manufacturing_expansion": {
           "label": "Mở rộng năng lực sản xuất",
           "score": 18,
           "state": "stable",
           "direction": "stable",
-          "observation_days": 115
+          "observation_days": 116
         },
         "energy_grid": {
           "label": "Mở rộng điện & lưới điện",
           "score": 18,
           "state": "stable",
           "direction": "stable",
-          "observation_days": 115
+          "observation_days": 116
         },
         "public_infrastructure": {
           "label": "Đầu tư công & hạ tầng vật lý",
           "score": 18,
           "state": "stable",
           "direction": "stable",
-          "observation_days": 115
+          "observation_days": 116
         },
         "sme_formalization": {
           "label": "SME/hộ kinh doanh chính quy hóa & số hóa",
           "score": 16,
           "state": "stable",
           "direction": "stable",
-          "observation_days": 115
+          "observation_days": 116
         },
         "logistics_trade": {
           "label": "Gia tốc thương mại & logistics",
           "score": 15,
           "state": "stable",
           "direction": "stable",
-          "observation_days": 115
+          "observation_days": 116
         },
         "consumer_services": {
           "label": "Tiêu dùng & dịch vụ",
           "score": 15,
           "state": "stable",
           "direction": "stable",
-          "observation_days": 115
+          "observation_days": 116
         }
       },
       "entities": {},
@@ -42346,11 +42346,11 @@
       "coverage": {
         "strong": 2,
         "partial": 0,
-        "weak": 14,
-        "broken": 2,
+        "weak": 13,
+        "broken": 3,
         "missing": 2,
         "productive_sources": 0,
-        "source_errors": 2
+        "source_errors": 3
       }
     },
     "reading_rule": "Report chỉ tổng hợp intelligence đã chuẩn hóa. Nó không biến inference thành fact, không tạo BUY/SELL và không được tăng confidence khi history/source coverage chưa đủ.",
