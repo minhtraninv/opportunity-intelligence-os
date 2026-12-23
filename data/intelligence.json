@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T05:59:24.855444+00:00",
+    "generated_at": "2026-12-23T13:47:00.784420+00:00",
     "status": "active",
-    "history_days": 115,
+    "history_days": 116,
     "required_history_days": 14,
     "recent_window_days": 7,
     "baseline_window_days": 21,
@@ -10,26 +10,15 @@
   },
   "category_changes": [
     {
-      "category": "sme",
-      "recent_7d": 22,
-      "baseline_21d": 41,
-      "baseline_expected_7d": 13.7,
-      "delta_pct": 61,
-      "trend": "accelerating",
-      "confidence": 93,
-      "source_diversity_7d": 2,
-      "explanation": "7 ngày gần nhất có 22 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 13.7."
-    },
-    {
       "category": "construction",
       "recent_7d": 10,
-      "baseline_21d": 14,
-      "baseline_expected_7d": 4.7,
-      "delta_pct": 114,
+      "baseline_21d": 13,
+      "baseline_expected_7d": 4.3,
+      "delta_pct": 131,
       "trend": "accelerating",
       "confidence": 93,
       "source_diversity_7d": 2,
-      "explanation": "7 ngày gần nhất có 10 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 4.7."
+      "explanation": "7 ngày gần nhất có 10 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 4.3."
     },
     {
       "category": "energy",
@@ -43,26 +32,37 @@
       "explanation": "7 ngày gần nhất có 5 candidate events từ 3 nguồn; baseline quy đổi 7 ngày là 2.3."
     },
     {
+      "category": "policy",
+      "recent_7d": 6,
+      "baseline_21d": 6,
+      "baseline_expected_7d": 2.0,
+      "delta_pct": 200,
+      "trend": "single_source_spike",
+      "confidence": 55,
+      "source_diversity_7d": 1,
+      "explanation": "Tần suất tăng nhưng mới tập trung ở 1 nguồn. Đây là cảnh báo điều tra, chưa phải trend đa nguồn."
+    },
+    {
       "category": "labor",
-      "recent_7d": 14,
-      "baseline_21d": 33,
-      "baseline_expected_7d": 11.0,
-      "delta_pct": 27,
+      "recent_7d": 12,
+      "baseline_21d": 35,
+      "baseline_expected_7d": 11.7,
+      "delta_pct": 3,
       "trend": "stable",
       "confidence": 100,
       "source_diversity_7d": 3,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
-      "category": "policy",
-      "recent_7d": 6,
-      "baseline_21d": 5,
-      "baseline_expected_7d": 1.7,
-      "delta_pct": null,
-      "trend": "insufficient_sample",
-      "confidence": 75,
+      "category": "sme",
+      "recent_7d": 20,
+      "baseline_21d": 42,
+      "baseline_expected_7d": 14.0,
+      "delta_pct": 43,
+      "trend": "stable",
+      "confidence": 93,
       "source_diversity_7d": 2,
-      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
+      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
       "category": "infrastructure",
@@ -87,10 +87,10 @@
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
-      "category": "fdi_industrial",
+      "category": "monetary",
       "recent_7d": 2,
-      "baseline_21d": 5,
-      "baseline_expected_7d": 1.7,
+      "baseline_21d": 4,
+      "baseline_expected_7d": 1.3,
       "delta_pct": null,
       "trend": "insufficient_sample",
       "confidence": 55,
@@ -98,10 +98,10 @@
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
-      "category": "monetary",
-      "recent_7d": 1,
-      "baseline_21d": 4,
-      "baseline_expected_7d": 1.3,
+      "category": "fdi_industrial",
+      "recent_7d": 2,
+      "baseline_21d": 5,
+      "baseline_expected_7d": 1.7,
       "delta_pct": null,
       "trend": "insufficient_sample",
       "confidence": 55,
@@ -155,6 +155,44 @@
   ],
   "top_new_events": [
     {
+      "id": "7c6981e38e486200",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Những nội dung cơ bản của Luật số 34/2026/QH16 sửa đổi, bổ sung một số điều của Luật Đầu tư",
+      "url": "https://xaydungchinhsach.chinhphu.vn/nhung-noi-dung-co-ban-cua-luat-so-34-2026-qh16-sua-doi-bo-sung-mot-so-dieu-cua-luat-dau-tu-119261223171055816.htm",
+      "categories": [
+        "policy"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2026
+      ],
+      "first_seen_at": "2026-12-23T13:47:00.784420+00:00"
+    },
+    {
+      "id": "797a1c093b33f048",
+      "source_id": "sbv",
+      "publisher": "Ngân hàng Nhà nước Việt Nam",
+      "title": "Ngân hàng Nhà nước Việt Nam tổ chức Hội thảo phổ biến quy định pháp luật về phòng, chống rửa tiền",
+      "url": "https://sbv.gov.vn/w/ng%C3%A2n-h%C3%A0ng-nh%C3%A0-n%C6%B0%E1%BB%9Bc-vi%E1%BB%87t-nam-t%E1%BB%95-ch%E1%BB%A9c-h%E1%BB%99i-th%E1%BA%A3o-ph%E1%BB%95-bi%E1%BA%BFn-quy-%C4%91%E1%BB%8Bnh-ph%C3%A1p-lu%E1%BA%ADt-v%E1%BB%81-ph%C3%B2ng-ch%E1%BB%91ng-r%E1%BB%ADa-ti%E1%BB%81n",
+      "categories": [
+        "monetary"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-23T13:47:00.784420+00:00"
+    },
+    {
       "id": "3041937ab1963562",
       "source_id": "gov",
       "publisher": "Báo Chính phủ",
@@ -170,7 +208,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-23T05:59:24.855444+00:00"
+      "first_seen_at": "2026-12-23T05:59:24.855444+00:00",
+      "collected_at": "2026-12-23T05:59:24.855444+00:00",
+      "last_seen_at": null
     },
     {
       "id": "306ef8c75e3bc81c",
@@ -189,7 +229,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-23T05:59:24.855444+00:00"
+      "first_seen_at": "2026-12-23T05:59:24.855444+00:00",
+      "collected_at": "2026-12-23T05:59:24.855444+00:00",
+      "last_seen_at": null
     },
     {
       "id": "2d1c0656e1286a6c",
@@ -207,7 +249,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-23T05:59:24.855444+00:00"
+      "first_seen_at": "2026-12-23T05:59:24.855444+00:00",
+      "collected_at": "2026-12-23T05:59:24.855444+00:00",
+      "last_seen_at": null
     },
     {
       "id": "b6a89f0773942d1f",
@@ -225,7 +269,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-23T05:59:24.855444+00:00"
+      "first_seen_at": "2026-12-23T05:59:24.855444+00:00",
+      "collected_at": "2026-12-23T05:59:24.855444+00:00",
+      "last_seen_at": null
     },
     {
       "id": "16263d55c562b0e4",
@@ -455,8 +501,8 @@
   ],
   "event_types_7d": {
     "policy_regulation": 24,
-    "business_formation": 17,
-    "hiring": 11,
+    "business_formation": 15,
+    "hiring": 10,
     "market_data": 6,
     "infrastructure_delivery": 2,
     "procurement": 1,
@@ -468,13 +514,13 @@
     "Huế": 1
   },
   "coverage": {
-    "historical_events": 1748,
-    "candidate_events": 722,
-    "reference_events": 1021,
+    "historical_events": 1757,
+    "candidate_events": 724,
+    "reference_events": 1028,
     "unique_candidate_sources": 7,
-    "source_errors_last_run": 2
+    "source_errors_last_run": 1
   },
   "warnings": [
-    "Có 2 nguồn lỗi ở lần thu thập gần nhất; độ phủ dữ liệu bị giảm."
+    "Có 1 nguồn lỗi ở lần thu thập gần nhất; độ phủ dữ liệu bị giảm."
   ]
 }
