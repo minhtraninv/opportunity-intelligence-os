@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T13:51:17.497709+00:00",
+    "generated_at": "2026-12-24T22:53:33.556012+00:00",
     "status": "active",
     "history_days": 117,
     "required_history_days": 14,
@@ -45,9 +45,9 @@
     {
       "category": "labor",
       "recent_7d": 9,
-      "baseline_21d": 37,
-      "baseline_expected_7d": 12.3,
-      "delta_pct": -27,
+      "baseline_21d": 36,
+      "baseline_expected_7d": 12.0,
+      "delta_pct": -25,
       "trend": "stable",
       "confidence": 100,
       "source_diversity_7d": 3,
@@ -99,12 +99,23 @@
     },
     {
       "category": "monetary",
-      "recent_7d": 3,
+      "recent_7d": 4,
       "baseline_21d": 4,
       "baseline_expected_7d": 1.3,
       "delta_pct": null,
       "trend": "insufficient_sample",
       "confidence": 55,
+      "source_diversity_7d": 1,
+      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
+    },
+    {
+      "category": "data_ai",
+      "recent_7d": 1,
+      "baseline_21d": 2,
+      "baseline_expected_7d": 0.7,
+      "delta_pct": null,
+      "trend": "insufficient_sample",
+      "confidence": 53,
       "source_diversity_7d": 1,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
@@ -116,17 +127,6 @@
       "delta_pct": null,
       "trend": "insufficient_sample",
       "confidence": 50,
-      "source_diversity_7d": 0,
-      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
-    },
-    {
-      "category": "data_ai",
-      "recent_7d": 0,
-      "baseline_21d": 2,
-      "baseline_expected_7d": 0.7,
-      "delta_pct": null,
-      "trend": "insufficient_sample",
-      "confidence": 44,
       "source_diversity_7d": 0,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
@@ -155,6 +155,82 @@
   ],
   "top_new_events": [
     {
+      "id": "791521302544807b",
+      "source_id": "business-registry",
+      "publisher": "Cổng ĐKKD Quốc gia",
+      "title": "Thống kê ngày 25/12/2026 về Đăng ký doanh nghiệp",
+      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
+      "categories": [
+        "sme"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "business_formation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2026
+      ],
+      "first_seen_at": "2026-12-24T22:53:33.556012+00:00"
+    },
+    {
+      "id": "ca5020f3b85bc0be",
+      "source_id": "business-registry",
+      "publisher": "Cổng ĐKKD Quốc gia",
+      "title": "Top 4 ngành nghề kinh doanh ngày 25/12 về Đăng ký doanh nghiệp",
+      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
+      "categories": [
+        "sme"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "business_formation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-24T22:53:33.556012+00:00"
+    },
+    {
+      "id": "4f9791a033db84db",
+      "source_id": "evn-system",
+      "publisher": "EVN - Vận hành hệ thống điện",
+      "title": "EVNSPC: Đẩy mạnh chuyển đổi số, lan tỏa tinh thần đổi mới sáng tạo theo Nghị quyết 57",
+      "url": "https://www.evn.com.vn/d/vi-VN/news/EVNSPC-Day-manh-chuyen-doi-so-lan-toa-tinh-than-doi-moi-sang-tao-theo-Nghi-quyet-57-60-3557-510825",
+      "categories": [
+        "data_ai"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-24T22:53:33.556012+00:00"
+    },
+    {
+      "id": "ee4ce5e3ec94b435",
+      "source_id": "sbv",
+      "publisher": "Ngân hàng Nhà nước Việt Nam",
+      "title": "Ngân hàng Nhà nước Việt Nam tổ chức Hội thảo phổ biến quy định pháp luật về phòng, chống rửa tiền 22/12/2026",
+      "url": "https://sbv.gov.vn/w/ng%C3%A2n-h%C3%A0ng-nh%C3%A0-n%C6%B0%E1%BB%9Bc-vi%E1%BB%87t-nam-t%E1%BB%95-ch%E1%BB%A9c-h%E1%BB%99i-th%E1%BA%A3o-ph%E1%BB%95-bi%E1%BA%BFn-quy-%C4%91%E1%BB%8Bnh-ph%C3%A1p-lu%E1%BA%ADt-v%E1%BB%81-ph%C3%B2ng-ch%E1%BB%91ng-r%E1%BB%ADa-ti%E1%BB%81n",
+      "categories": [
+        "monetary"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2026
+      ],
+      "first_seen_at": "2026-12-24T22:53:33.556012+00:00"
+    },
+    {
       "id": "d5c20e989b1069f1",
       "source_id": "gov",
       "publisher": "Báo Chính phủ",
@@ -170,7 +246,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-24T13:51:17.497709+00:00"
+      "first_seen_at": "2026-12-24T13:51:17.497709+00:00",
+      "collected_at": "2026-12-24T13:51:17.497709+00:00",
+      "last_seen_at": null
     },
     {
       "id": "cee9358993db728c",
@@ -192,7 +270,9 @@
         2026,
         2030
       ],
-      "first_seen_at": "2026-12-24T13:51:17.497709+00:00"
+      "first_seen_at": "2026-12-24T13:51:17.497709+00:00",
+      "collected_at": "2026-12-24T13:51:17.497709+00:00",
+      "last_seen_at": null
     },
     {
       "id": "6813f7887664d995",
@@ -212,7 +292,9 @@
         "Thanh Hóa"
       ],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-24T13:51:17.497709+00:00"
+      "first_seen_at": "2026-12-24T13:51:17.497709+00:00",
+      "collected_at": "2026-12-24T13:51:17.497709+00:00",
+      "last_seen_at": null
     },
     {
       "id": "c5d747ec6cb7a002",
@@ -233,7 +315,9 @@
         2026,
         2030
       ],
-      "first_seen_at": "2026-12-24T13:51:17.497709+00:00"
+      "first_seen_at": "2026-12-24T13:51:17.497709+00:00",
+      "collected_at": "2026-12-24T13:51:17.497709+00:00",
+      "last_seen_at": null
     },
     {
       "id": "b4bf329200118b57",
@@ -253,7 +337,9 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-12-24T13:51:17.497709+00:00"
+      "first_seen_at": "2026-12-24T13:51:17.497709+00:00",
+      "collected_at": "2026-12-24T13:51:17.497709+00:00",
+      "last_seen_at": null
     },
     {
       "id": "690c985fbe8246d0",
@@ -275,7 +361,9 @@
         2026,
         2030
       ],
-      "first_seen_at": "2026-12-24T13:51:17.497709+00:00"
+      "first_seen_at": "2026-12-24T13:51:17.497709+00:00",
+      "collected_at": "2026-12-24T13:51:17.497709+00:00",
+      "last_seen_at": null
     },
     {
       "id": "248b7ce9edfa22d6",
@@ -297,7 +385,9 @@
         2026,
         2030
       ],
-      "first_seen_at": "2026-12-24T13:51:17.497709+00:00"
+      "first_seen_at": "2026-12-24T13:51:17.497709+00:00",
+      "collected_at": "2026-12-24T13:51:17.497709+00:00",
+      "last_seen_at": null
     },
     {
       "id": "dcf18ce274344dd9",
@@ -317,7 +407,9 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-12-24T13:51:17.497709+00:00"
+      "first_seen_at": "2026-12-24T13:51:17.497709+00:00",
+      "collected_at": "2026-12-24T13:51:17.497709+00:00",
+      "last_seen_at": null
     },
     {
       "id": "20826a67fc27f82e",
@@ -363,7 +455,7 @@
     }
   ],
   "event_types_7d": {
-    "policy_regulation": 23,
+    "policy_regulation": 25,
     "business_formation": 15,
     "hiring": 7,
     "market_data": 6,
@@ -378,9 +470,9 @@
     "Huế": 1
   },
   "coverage": {
-    "historical_events": 1773,
-    "candidate_events": 734,
-    "reference_events": 1034,
+    "historical_events": 1779,
+    "candidate_events": 738,
+    "reference_events": 1036,
     "unique_candidate_sources": 7,
     "source_errors_last_run": 1
   },
