@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.4.0",
-    "generated_at": "2026-12-24T22:57:20.616275+00:00",
+    "generated_at": "2026-12-25T06:01:14.830085+00:00",
     "mode": "official_award_history_partner_radar",
     "principle": "historical_winner_is_candidate_not_current_bidder",
     "taxonomy_normalized": true,
@@ -37,7 +37,7 @@
       "keyword": "văn phòng phẩm",
       "result_records": 0,
       "status": "error",
-      "error": "MSC KQLCNT search 'văn phòng phẩm': ConnectionError: HTTPSConnectionPool(host='muasamcong.mpi.gov.vn', port=443): Read timed out."
+      "error": "MSC KQLCNT search 'văn phòng phẩm': SSLError: HTTPSConnectionPool(host='muasamcong.mof.gov.vn', port=443): Max retries exceeded with url: /o/egp-portal-contractor-selection-v2/services/smart/search?token=fake (Caused by SSLError(SSLError(1, '[SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)')))"
     },
     {
       "keyword": "đồng phục",
@@ -67,7 +67,7 @@
       "keyword": "suất ăn",
       "result_records": 0,
       "status": "error",
-      "error": "MSC KQLCNT search 'suất ăn': ValueError: non-JSON response"
+      "error": "MSC KQLCNT search 'suất ăn': SSLError: HTTPSConnectionPool(host='muasamcong.mof.gov.vn', port=443): Max retries exceeded with url: /o/egp-portal-contractor-selection-v2/services/smart/search?token=fake (Caused by SSLError(SSLError(1, '[SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)')))"
     },
     {
       "keyword": "bảo hộ lao động",
@@ -3543,59 +3543,6 @@
       ]
     },
     {
-      "partner_id": "vn0301241545",
-      "contractor_name": "CÔNG TY TNHH MAY THÊU GIÀY AN PHƯỚC",
-      "contractor_code": "vn0301241545",
-      "tax_code": "0301241545",
-      "observed_wins": 4,
-      "observed_winning_value_vnd": 873719832,
-      "categories": [
-        "garment_ppe"
-      ],
-      "category_counts": {
-        "garment_ppe": 4
-      },
-      "buyers_observed": [
-        "TRUNG TÂM DỊCH VỤ PHÂN TÍCH THÍ NGHIỆM VÀ TIÊU CHUẨN ĐO LƯỜNG CHẤT LƯỢNG THÀNH PHỒ HỒ CHÍ MINH",
-        "Trung tâm Quản lý Ký túc xá và Khu đô thị ĐHQG-HCM",
-        "TRUNG TÂM DỊCH VỤ VIỆC LÀM",
-        "Văn phòng Đoàn ĐBQH và HĐND tỉnh Gia Lai"
-      ],
-      "latest_win_at": "2026-09-26T04:36:47+00:00",
-      "latest_tender_code": "DC2600017671",
-      "latest_tender_title": "Cung cấp đồng phục",
-      "latest_source_url": "https://muasamcong.mpi.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=DC2600017671&notifyId=DC2600017671&inputResultId=1e14dbab-0b91-40ae-95db-f393b9b7e836&bidOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=DC2600017671&planNo=PL2600314350&step=tbmt&isInternet=undefined&bidForm=CDTRG",
-      "partner_evidence_score": 89,
-      "evidence_status": "historical_official_winner_observed",
-      "caveat": "Đã thắng gói tương tự trong mẫu theo dõi; không có nghĩa đang dự thầu gói hiện tại.",
-      "examples": [
-        {
-          "tender_code": "DC2600017671",
-          "title": "Cung cấp đồng phục",
-          "buyer": "TRUNG TÂM DỊCH VỤ PHÂN TÍCH THÍ NGHIỆM VÀ TIÊU CHUẨN ĐO LƯỜNG CHẤT LƯỢNG THÀNH PHỒ HỒ CHÍ MINH",
-          "winning_price_vnd": 237003832,
-          "award_public_at": "2026-09-26T04:36:47+00:00",
-          "source_url": "https://muasamcong.mpi.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=DC2600017671&notifyId=DC2600017671&inputResultId=1e14dbab-0b91-40ae-95db-f393b9b7e836&bidOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=DC2600017671&planNo=PL2600314350&step=tbmt&isInternet=undefined&bidForm=CDTRG"
-        },
-        {
-          "tender_code": "DC2600002914",
-          "title": "Mua sắm đồng phục cơ quan năm 2026 cho viên chức, người lao động Trung tâm Quản lý Ký túc xá và Khu đô thị ĐHQG-HCM",
-          "buyer": "Trung tâm Quản lý Ký túc xá và Khu đô thị ĐHQG-HCM",
-          "winning_price_vnd": 460295000,
-          "award_public_at": "2026-09-22T10:30:12+00:00",
-          "source_url": "https://muasamcong.mpi.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=DC2600002914&notifyId=DC2600002914&inputResultId=4ffb4b37-1872-4c85-baa0-5670edbc9c3b&bidOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=DC2600002914&planNo=PL2600302822&step=tbmt&isInternet=undefined&bidForm=CDTRG"
-        },
-        {
-          "tender_code": "DC2600009762",
-          "title": "Mua đồng phục phục vụ hoạt động Sàn giao dịch việc làm năm 2026",
-          "buyer": "TRUNG TÂM DỊCH VỤ VIỆC LÀM",
-          "winning_price_vnd": 56169000,
-          "award_public_at": "2026-09-22T09:04:19+00:00",
-          "source_url": "https://muasamcong.mpi.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=DC2600009762&notifyId=DC2600009762&inputResultId=472e5ec0-c9e6-4af0-88c1-e298091b0e78&bidOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=DC2600009762&planNo=PL2600306791&step=tbmt&isInternet=undefined&bidForm=CDTRG"
-        }
-      ]
-    },
-    {
       "partner_id": "vnz000051948",
       "contractor_name": "HỘ KINH DOANH NGUYỄN LƯƠNG TƯỜNG VINH",
       "contractor_code": "vnz000051948",
@@ -4364,6 +4311,59 @@
           "winning_price_vnd": 1801002735,
           "award_public_at": "2026-09-24T09:42:17+00:00",
           "source_url": "https://muasamcong.mpi.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=4397b69a-488e-4187-b0dd-77ccb87ef1a0&notifyId=4397b69a-488e-4187-b0dd-77ccb87ef1a0&inputResultId=0889d655-d24c-40cd-85d2-2b6fce1d746f&bidOpenId=6250a267-f434-436f-b86d-3aa05b1c69c6&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600519285&planNo=PL2600291247&step=tbmt&isInternet=1&bidForm=DTRR"
+        }
+      ]
+    },
+    {
+      "partner_id": "vn0301241545",
+      "contractor_name": "CÔNG TY TNHH MAY THÊU GIÀY AN PHƯỚC",
+      "contractor_code": "vn0301241545",
+      "tax_code": "0301241545",
+      "observed_wins": 4,
+      "observed_winning_value_vnd": 873719832,
+      "categories": [
+        "garment_ppe"
+      ],
+      "category_counts": {
+        "garment_ppe": 4
+      },
+      "buyers_observed": [
+        "TRUNG TÂM DỊCH VỤ PHÂN TÍCH THÍ NGHIỆM VÀ TIÊU CHUẨN ĐO LƯỜNG CHẤT LƯỢNG THÀNH PHỒ HỒ CHÍ MINH",
+        "Trung tâm Quản lý Ký túc xá và Khu đô thị ĐHQG-HCM",
+        "TRUNG TÂM DỊCH VỤ VIỆC LÀM",
+        "Văn phòng Đoàn ĐBQH và HĐND tỉnh Gia Lai"
+      ],
+      "latest_win_at": "2026-09-26T04:36:47+00:00",
+      "latest_tender_code": "DC2600017671",
+      "latest_tender_title": "Cung cấp đồng phục",
+      "latest_source_url": "https://muasamcong.mpi.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=DC2600017671&notifyId=DC2600017671&inputResultId=1e14dbab-0b91-40ae-95db-f393b9b7e836&bidOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=DC2600017671&planNo=PL2600314350&step=tbmt&isInternet=undefined&bidForm=CDTRG",
+      "partner_evidence_score": 83,
+      "evidence_status": "historical_official_winner_observed",
+      "caveat": "Đã thắng gói tương tự trong mẫu theo dõi; không có nghĩa đang dự thầu gói hiện tại.",
+      "examples": [
+        {
+          "tender_code": "DC2600017671",
+          "title": "Cung cấp đồng phục",
+          "buyer": "TRUNG TÂM DỊCH VỤ PHÂN TÍCH THÍ NGHIỆM VÀ TIÊU CHUẨN ĐO LƯỜNG CHẤT LƯỢNG THÀNH PHỒ HỒ CHÍ MINH",
+          "winning_price_vnd": 237003832,
+          "award_public_at": "2026-09-26T04:36:47+00:00",
+          "source_url": "https://muasamcong.mpi.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=DC2600017671&notifyId=DC2600017671&inputResultId=1e14dbab-0b91-40ae-95db-f393b9b7e836&bidOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=DC2600017671&planNo=PL2600314350&step=tbmt&isInternet=undefined&bidForm=CDTRG"
+        },
+        {
+          "tender_code": "DC2600002914",
+          "title": "Mua sắm đồng phục cơ quan năm 2026 cho viên chức, người lao động Trung tâm Quản lý Ký túc xá và Khu đô thị ĐHQG-HCM",
+          "buyer": "Trung tâm Quản lý Ký túc xá và Khu đô thị ĐHQG-HCM",
+          "winning_price_vnd": 460295000,
+          "award_public_at": "2026-09-22T10:30:12+00:00",
+          "source_url": "https://muasamcong.mpi.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=DC2600002914&notifyId=DC2600002914&inputResultId=4ffb4b37-1872-4c85-baa0-5670edbc9c3b&bidOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=DC2600002914&planNo=PL2600302822&step=tbmt&isInternet=undefined&bidForm=CDTRG"
+        },
+        {
+          "tender_code": "DC2600009762",
+          "title": "Mua đồng phục phục vụ hoạt động Sàn giao dịch việc làm năm 2026",
+          "buyer": "TRUNG TÂM DỊCH VỤ VIỆC LÀM",
+          "winning_price_vnd": 56169000,
+          "award_public_at": "2026-09-22T09:04:19+00:00",
+          "source_url": "https://muasamcong.mpi.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=DC2600009762&notifyId=DC2600009762&inputResultId=472e5ec0-c9e6-4af0-88c1-e298091b0e78&bidOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=DC2600009762&planNo=PL2600306791&step=tbmt&isInternet=undefined&bidForm=CDTRG"
         }
       ]
     }
