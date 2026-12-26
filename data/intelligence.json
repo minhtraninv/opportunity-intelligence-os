@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T13:00:13.872077+00:00",
+    "generated_at": "2026-12-26T21:48:38.592807+00:00",
     "status": "active",
     "history_days": 119,
     "required_history_days": 14,
@@ -43,22 +43,11 @@
       "explanation": "7 ngày gần nhất có 6 candidate events từ 3 nguồn; baseline quy đổi 7 ngày là 2.0."
     },
     {
-      "category": "policy",
-      "recent_7d": 5,
-      "baseline_21d": 6,
-      "baseline_expected_7d": 2.0,
-      "delta_pct": 150,
-      "trend": "single_source_spike",
-      "confidence": 55,
-      "source_diversity_7d": 1,
-      "explanation": "Tần suất tăng nhưng mới tập trung ở 1 nguồn. Đây là cảnh báo điều tra, chưa phải trend đa nguồn."
-    },
-    {
       "category": "labor",
       "recent_7d": 8,
-      "baseline_21d": 31,
-      "baseline_expected_7d": 10.3,
-      "delta_pct": -23,
+      "baseline_21d": 30,
+      "baseline_expected_7d": 10.0,
+      "delta_pct": -20,
       "trend": "stable",
       "confidence": 100,
       "source_diversity_7d": 3,
@@ -85,6 +74,17 @@
       "confidence": 55,
       "source_diversity_7d": 1,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
+    },
+    {
+      "category": "policy",
+      "recent_7d": 5,
+      "baseline_21d": 5,
+      "baseline_expected_7d": 1.7,
+      "delta_pct": null,
+      "trend": "insufficient_sample",
+      "confidence": 55,
+      "source_diversity_7d": 1,
+      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
       "category": "monetary",
@@ -155,6 +155,44 @@
   ],
   "top_new_events": [
     {
+      "id": "885ec7c5d60d97f2",
+      "source_id": "business-registry",
+      "publisher": "Cổng ĐKKD Quốc gia",
+      "title": "Thống kê ngày 27/12/2026 về Đăng ký doanh nghiệp",
+      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
+      "categories": [
+        "sme"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "business_formation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2026
+      ],
+      "first_seen_at": "2026-12-26T21:48:38.592807+00:00"
+    },
+    {
+      "id": "9c8d2df633762f00",
+      "source_id": "business-registry",
+      "publisher": "Cổng ĐKKD Quốc gia",
+      "title": "Top 4 ngành nghề kinh doanh ngày 27/12 về Đăng ký doanh nghiệp",
+      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
+      "categories": [
+        "sme"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "business_formation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-26T21:48:38.592807+00:00"
+    },
+    {
       "id": "9f9f7c22fd8a5f01",
       "source_id": "gov",
       "publisher": "Báo Chính phủ",
@@ -170,7 +208,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-26T13:00:13.872077+00:00"
+      "first_seen_at": "2026-12-26T13:00:13.872077+00:00",
+      "collected_at": "2026-12-26T13:00:13.872077+00:00",
+      "last_seen_at": null
     },
     {
       "id": "ea7a29294f45899e",
@@ -188,7 +228,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-26T13:00:13.872077+00:00"
+      "first_seen_at": "2026-12-26T13:00:13.872077+00:00",
+      "collected_at": "2026-12-26T13:00:13.872077+00:00",
+      "last_seen_at": null
     },
     {
       "id": "2edb1e2b82478c1d",
@@ -208,7 +250,9 @@
         "An Giang"
       ],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-26T13:00:13.872077+00:00"
+      "first_seen_at": "2026-12-26T13:00:13.872077+00:00",
+      "collected_at": "2026-12-26T13:00:13.872077+00:00",
+      "last_seen_at": null
     },
     {
       "id": "0aca200566deb530",
@@ -288,8 +332,8 @@
     "Cao Bằng": 1
   },
   "coverage": {
-    "historical_events": 1807,
-    "candidate_events": 744,
+    "historical_events": 1809,
+    "candidate_events": 746,
     "reference_events": 1058,
     "unique_candidate_sources": 7,
     "source_errors_last_run": 2
