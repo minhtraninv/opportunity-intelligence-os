@@ -1,14 +1,25 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T05:51:39.543874+00:00",
+    "generated_at": "2026-12-26T13:00:13.872077+00:00",
     "status": "active",
-    "history_days": 118,
+    "history_days": 119,
     "required_history_days": 14,
     "recent_window_days": 7,
     "baseline_window_days": 21,
     "method": "normalized_candidate_frequency_change_v2"
   },
   "category_changes": [
+    {
+      "category": "energy",
+      "recent_7d": 12,
+      "baseline_21d": 6,
+      "baseline_expected_7d": 2.0,
+      "delta_pct": 500,
+      "trend": "accelerating",
+      "confidence": 96,
+      "source_diversity_7d": 3,
+      "explanation": "7 ngày gần nhất có 12 candidate events từ 3 nguồn; baseline quy đổi 7 ngày là 2.0."
+    },
     {
       "category": "construction",
       "recent_7d": 8,
@@ -19,17 +30,6 @@
       "confidence": 93,
       "source_diversity_7d": 2,
       "explanation": "7 ngày gần nhất có 8 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 4.3."
-    },
-    {
-      "category": "energy",
-      "recent_7d": 10,
-      "baseline_21d": 6,
-      "baseline_expected_7d": 2.0,
-      "delta_pct": 400,
-      "trend": "accelerating",
-      "confidence": 92,
-      "source_diversity_7d": 3,
-      "explanation": "7 ngày gần nhất có 10 candidate events từ 3 nguồn; baseline quy đổi 7 ngày là 2.0."
     },
     {
       "category": "infrastructure",
@@ -56,9 +56,9 @@
     {
       "category": "labor",
       "recent_7d": 8,
-      "baseline_21d": 35,
-      "baseline_expected_7d": 11.7,
-      "delta_pct": -31,
+      "baseline_21d": 31,
+      "baseline_expected_7d": 10.3,
+      "delta_pct": -23,
       "trend": "stable",
       "confidence": 100,
       "source_diversity_7d": 3,
@@ -77,14 +77,14 @@
     },
     {
       "category": "fdi_industrial",
-      "recent_7d": 0,
+      "recent_7d": 1,
       "baseline_21d": 7,
       "baseline_expected_7d": 2.3,
-      "delta_pct": -100,
-      "trend": "cooling",
-      "confidence": 54,
-      "source_diversity_7d": 0,
-      "explanation": "Tần suất candidate events giảm: 0 trong 7 ngày so với baseline 2.3."
+      "delta_pct": -57,
+      "trend": "stable",
+      "confidence": 55,
+      "source_diversity_7d": 1,
+      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
       "category": "monetary",
@@ -122,11 +122,11 @@
     {
       "category": "trade_flow",
       "recent_7d": 0,
-      "baseline_21d": 4,
-      "baseline_expected_7d": 1.3,
+      "baseline_21d": 3,
+      "baseline_expected_7d": 1.0,
       "delta_pct": null,
       "trend": "insufficient_sample",
-      "confidence": 48,
+      "confidence": 46,
       "source_diversity_7d": 0,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
@@ -155,6 +155,62 @@
   ],
   "top_new_events": [
     {
+      "id": "9f9f7c22fd8a5f01",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Quy định mới về thẩm quyền cấp giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nổ công nghiệp, tiền chất thuốc nổ",
+      "url": "https://baochinhphu.vn/quy-dinh-moi-ve-tham-quyen-cap-giay-chung-nhan-huan-luyen-ky-thuat-an-toan-vat-lieu-no-cong-nghiep-tien-chat-thuoc-no-102261226171047913.htm",
+      "categories": [
+        "fdi_industrial"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-26T13:00:13.872077+00:00"
+    },
+    {
+      "id": "ea7a29294f45899e",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Kế hoạch triển khai thi hành Luật sửa đổi, bổ sung một số điều của Luật Điện lực",
+      "url": "https://baochinhphu.vn/ke-hoach-trien-khai-thi-hanh-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-dien-luc-102261226153116179.htm",
+      "categories": [
+        "energy"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-26T13:00:13.872077+00:00"
+    },
+    {
+      "id": "2edb1e2b82478c1d",
+      "source_id": "evn-invest",
+      "publisher": "EVN - Đầu tư xây dựng",
+      "title": "Đóng điện Trạm biến áp 220kV Châu Thành và đường dây đấu nối, tăng cường năng lực cung cấp điện cho tỉnh An Giang",
+      "url": "https://www.evn.com.vn/d/vi-VN/news/Dong-dien-Tram-bien-ap-220kV-Chau-Thanh-va-duong-day-dau-noi-tang-cuong-nang-luc-cung-cap-dien-cho-tinh-An-Giang-60-13-510770",
+      "categories": [
+        "energy"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "market_data",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [
+        "An Giang"
+      ],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-26T13:00:13.872077+00:00"
+    },
+    {
       "id": "0aca200566deb530",
       "source_id": "gov",
       "publisher": "Báo Chính phủ",
@@ -170,7 +226,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-26T05:51:39.543874+00:00"
+      "first_seen_at": "2026-12-26T05:51:39.543874+00:00",
+      "collected_at": "2026-12-26T05:51:39.543874+00:00",
+      "last_seen_at": null
     },
     {
       "id": "511d43ce3300b5ea",
@@ -216,26 +274,27 @@
     }
   ],
   "event_types_7d": {
-    "policy_regulation": 23,
+    "policy_regulation": 25,
     "business_formation": 14,
     "hiring": 6,
-    "market_data": 4,
+    "market_data": 5,
     "infrastructure_delivery": 3,
     "procurement": 1
   },
   "geographies_7d": {
+    "An Giang": 1,
     "Thanh Hóa": 1,
     "Tây Ninh": 1,
     "Cao Bằng": 1
   },
   "coverage": {
-    "historical_events": 1801,
-    "candidate_events": 741,
-    "reference_events": 1055,
+    "historical_events": 1807,
+    "candidate_events": 744,
+    "reference_events": 1058,
     "unique_candidate_sources": 7,
-    "source_errors_last_run": 1
+    "source_errors_last_run": 2
   },
   "warnings": [
-    "Có 1 nguồn lỗi ở lần thu thập gần nhất; độ phủ dữ liệu bị giảm."
+    "Có 2 nguồn lỗi ở lần thu thập gần nhất; độ phủ dữ liệu bị giảm."
   ]
 }
