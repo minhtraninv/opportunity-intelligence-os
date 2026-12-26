@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "2.7.0",
-    "generated_at": "2026-12-25T22:54:25.116518+00:00",
+    "generated_at": "2026-12-26T05:52:38.969098+00:00",
     "mode": "open_world_economic_entity_discovery",
     "principle": "known_registry_normalizes_aliases_but_unknown_entities_can_enter_as_conservative_candidates",
     "trust_patch": "3.0.1"
@@ -9,7 +9,7 @@
   "coverage": {
     "sources": 4,
     "healthy_sources": 4,
-    "recent_events": 626,
+    "recent_events": 630,
     "entities_seen_recently": 222,
     "auto_discovered_entities": 211,
     "history_events": 2000
@@ -19,35 +19,35 @@
       "source_id": "vnexpress-business",
       "publisher": "VnExpress Kinh doanh",
       "status": "ok",
-      "items_this_run": 9,
+      "items_this_run": 8,
       "error": null
     },
     {
       "source_id": "tuoitre-business",
       "publisher": "Tuổi Trẻ Kinh doanh",
       "status": "ok",
-      "items_this_run": 9,
+      "items_this_run": 7,
       "error": null
     },
     {
       "source_id": "thanhnien-economy",
       "publisher": "Thanh Niên Kinh tế",
       "status": "ok",
-      "items_this_run": 11,
+      "items_this_run": 12,
       "error": null
     },
     {
       "source_id": "vietnamplus-economy",
       "publisher": "VietnamPlus Kinh tế",
       "status": "ok",
-      "items_this_run": 11,
+      "items_this_run": 12,
       "error": null
     }
   ],
   "entity_counts": [
     {
       "entity_id": "long_thanh_airport",
-      "recent_events": 27
+      "recent_events": 28
     },
     {
       "entity_id": "auto-apec-c4ad10a0",
@@ -58,11 +58,15 @@
       "recent_events": 18
     },
     {
+      "entity_id": "vingroup_ecosystem",
+      "recent_events": 18
+    },
+    {
       "entity_id": "auto-quảng-ninh-3ed973db",
       "recent_events": 18
     },
     {
-      "entity_id": "vingroup_ecosystem",
+      "entity_id": "masan_group",
       "recent_events": 17
     },
     {
@@ -70,19 +74,15 @@
       "recent_events": 15
     },
     {
-      "entity_id": "auto-vietjet-b0c33c77",
-      "recent_events": 14
-    },
-    {
-      "entity_id": "masan_group",
-      "recent_events": 14
-    },
-    {
       "entity_id": "auto-vietinbank-52208e14",
       "recent_events": 13
     },
     {
       "entity_id": "samsung_vietnam",
+      "recent_events": 13
+    },
+    {
+      "entity_id": "auto-vietjet-b0c33c77",
       "recent_events": 13
     },
     {
@@ -102,15 +102,15 @@
       "recent_events": 11
     },
     {
+      "entity_id": "sun_group",
+      "recent_events": 10
+    },
+    {
       "entity_id": "auto-tổng-bí-012dc539",
       "recent_events": 10
     },
     {
       "entity_id": "auto-an-giang-95ec7d95",
-      "recent_events": 9
-    },
-    {
-      "entity_id": "sun_group",
       "recent_events": 9
     },
     {
@@ -138,10 +138,6 @@
       "recent_events": 6
     },
     {
-      "entity_id": "hoa_phat_group",
-      "recent_events": 6
-    },
-    {
       "entity_id": "thaco_group",
       "recent_events": 6
     },
@@ -151,6 +147,10 @@
     },
     {
       "entity_id": "auto-vietphoenixair-d8e5763c",
+      "recent_events": 5
+    },
+    {
+      "entity_id": "hoa_phat_group",
       "recent_events": 5
     },
     {
@@ -412,6 +412,10 @@
     {
       "entity_id": "auto-kn-holdings-c7c98923",
       "recent_events": 2
+    },
+    {
+      "entity_id": "auto-tencent-f94b2c96",
+      "recent_events": 1
     },
     {
       "entity_id": "auto-phường-bình-trưng-7678f03c",
@@ -928,10 +932,6 @@
     {
       "entity_id": "auto-hoa-kỳ-afc251ad",
       "recent_events": 1
-    },
-    {
-      "entity_id": "auto-cnt-group-d57bd905",
-      "recent_events": 1
     }
   ],
   "auto_entities": [
@@ -1002,28 +1002,6 @@
       "suppression_reason": "geography_belongs_in_regional_radar"
     },
     {
-      "id": "auto-vietjet-b0c33c77",
-      "label": "Vietjet",
-      "entity_type": "organization_candidate",
-      "aliases": [
-        "Vietjet"
-      ],
-      "recent_events": 14,
-      "families": [
-        "operating",
-        "project_execution",
-        "strategy"
-      ],
-      "publishers": [
-        "Thanh Niên Kinh tế",
-        "Tuổi Trẻ Kinh doanh",
-        "VnExpress Kinh doanh"
-      ],
-      "candidate_status": "needs_repeat_or_primary_verification",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
-    },
-    {
       "id": "auto-vietinbank-52208e14",
       "label": "VietinBank",
       "entity_type": "organization_candidate",
@@ -1039,6 +1017,28 @@
       "publishers": [
         "Tuổi Trẻ Kinh doanh",
         "VietnamPlus Kinh tế",
+        "VnExpress Kinh doanh"
+      ],
+      "candidate_status": "needs_repeat_or_primary_verification",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
+      "id": "auto-vietjet-b0c33c77",
+      "label": "Vietjet",
+      "entity_type": "organization_candidate",
+      "aliases": [
+        "Vietjet"
+      ],
+      "recent_events": 13,
+      "families": [
+        "operating",
+        "project_execution",
+        "strategy"
+      ],
+      "publishers": [
+        "Thanh Niên Kinh tế",
+        "Tuổi Trẻ Kinh doanh",
         "VnExpress Kinh doanh"
       ],
       "candidate_status": "needs_repeat_or_primary_verification",
@@ -2583,6 +2583,24 @@
       "suppression_reason": null
     },
     {
+      "id": "auto-tencent-f94b2c96",
+      "label": "Tencent",
+      "entity_type": "organization_candidate",
+      "aliases": [
+        "Tencent"
+      ],
+      "recent_events": 1,
+      "families": [
+        "strategy"
+      ],
+      "publishers": [
+        "VietnamPlus Kinh tế"
+      ],
+      "candidate_status": "needs_repeat_or_primary_verification",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
       "id": "auto-phường-bình-trưng-7678f03c",
       "label": "Phường Bình Trưng",
       "entity_type": "organization_candidate",
@@ -2887,27 +2905,259 @@
       "candidate_status": "needs_repeat_or_primary_verification",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
-    },
-    {
-      "id": "auto-phó-thống-967962d6",
-      "label": "Phó Thống",
-      "entity_type": "organization_candidate",
-      "aliases": [
-        "Phó Thống"
-      ],
-      "recent_events": 1,
-      "families": [
-        "capital"
-      ],
-      "publishers": [
-        "VietnamPlus Kinh tế"
-      ],
-      "candidate_status": "needs_repeat_or_primary_verification",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
     }
   ],
   "events": [
+    {
+      "id": "9519461315279885",
+      "event_signature": "bf7ce353be8b39cf",
+      "entity_id": "auto-tencent-f94b2c96",
+      "entity_label": "Tencent",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
+      "family": "strategy",
+      "title": "Tencent chính thức chấm dứt hoạt động của QClaw",
+      "summary": "Tencent lần đầu công bố quyết định vào ngày 24/9, với lý do điều chỉnh chiến lược kinh doanh và tập trung nguồn lực để cung cấp các dịch vụ tác nhân AI tốt hơn cho người dùng. Tencent tích hợp trợ lý ảo OpenClaw vào ứng dụng nhắn tin WeChat Tencent thách thức ByteDance trên thị trường phim ngắn Trung Quốc Trung Quốc: Cuộc đua AI ngày càng “nóng” với động thá",
+      "publisher": "VietnamPlus Kinh tế",
+      "source_url": "https://www.vietnamplus.vn/tencent-chinh-thuc-cham-dut-hoat-dong-cua-qclaw-post1156871.vnp",
+      "published_at": "2026-12-26T11:48:13+00:00",
+      "first_seen_at": "2026-12-26T05:52:38.969098+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
+      "id": "1b6245ee30a795a3",
+      "event_signature": "2cbeed949793e100",
+      "entity_id": "masan_group",
+      "entity_label": "Masan",
+      "entity_type": "business_group",
+      "entity_origin": "curated_registry",
+      "family": "capital",
+      "title": "Chủ tịch Quốc hội Trần Thanh Mẫn: Tập đoàn kinh tế tư nhân cần phát huy vai trò tiên phong, thúc đẩy doanh nghiệp Việt phát triển",
+      "summary": "Chủ tịch Quốc hội Trần Thanh Mẫn nêu rõ các tập đoàn kinh tế tư nhân có quy mô lớn như Masan cần tiên phong, tạo sức lan tỏa, thúc đẩy sự phát triển chung của cộng đồng doanh nghiệp trong nước. Masan hoàn tất huy động vốn cổ phần trị giá 250 triệu USD từ Bain Capital Masan 'bắt tay' Phở Thìn Bờ Hồ đưa phở truyền thống lên kệ siêu thị Masan Group giải ngân th",
+      "publisher": "VietnamPlus Kinh tế",
+      "source_url": "https://www.vietnamplus.vn/chu-tich-quoc-hoi-tran-thanh-man-tap-doan-kinh-te-tu-nhan-can-phat-huy-vai-tro-tien-phong-thuc-day-doanh-nghiep-viet-phat-trien-post1156866.vnp",
+      "published_at": "2026-12-26T11:24:52+00:00",
+      "first_seen_at": "2026-12-26T05:52:38.969098+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
+      "evidence_grade": "media_discovery"
+    },
+    {
+      "id": "f26059e873aac746",
+      "event_signature": "318190274b6b1809",
+      "entity_id": "masan_group",
+      "entity_label": "Masan",
+      "entity_type": "business_group",
+      "entity_origin": "curated_registry",
+      "family": "labor",
+      "title": "Chủ tịch Quốc hội dự Lễ kỷ niệm 30 năm thành lập Công ty Cổ phần Tập đoàn Masan",
+      "summary": "Sáng 26/12/2026, tại Hội trường Thống Nhất, Thành phố Hồ Chí Minh, Chủ tịch Quốc hội Trần Thanh Mẫn dự Lễ kỷ niệm 30 năm thành lập Công ty Cổ phần Tập đoàn Masan và đón nhận Huân chương Lao động hạng Nhất Masan Group giải ngân thành công 600 triệu USD từ nguồn vốn ngoại Masan 'bắt tay' Phở Thìn Bờ Hồ đưa phở truyền thống lên kệ siêu thị Masan hoàn tất huy độ",
+      "publisher": "VietnamPlus Kinh tế",
+      "source_url": "https://www.vietnamplus.vn/chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-post1156857.vnp",
+      "published_at": "2026-12-26T10:26:51+00:00",
+      "first_seen_at": "2026-12-26T05:52:38.969098+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
+      "evidence_grade": "media_discovery"
+    },
+    {
+      "id": "5141c80a9b4f6ee6",
+      "event_signature": "5b8da89ad3666531",
+      "entity_id": "long_thanh_airport",
+      "entity_label": "Cảng hàng không quốc tế Long Thành",
+      "entity_type": "strategic_project",
+      "entity_origin": "curated_registry",
+      "family": "project_execution",
+      "title": "Thủ tướng Lê Minh Hưng dự Hội nghị triển khai nhiệm vụ năm 2027 ngành Xây dựng",
+      "summary": "Sáng 26/12/2026, tại Hà Nội, Thủ tướng Chính phủ Lê Minh Hưng dự Hội nghị tổng kết công tác năm 2026 và triển khai nhiệm vụ năm 2027 của ngành Xây dựng. Bộ Xây dựng yêu cầu báo cáo tiến độ Dự án thành phần Sân bay Long Thành Bộ Xây dựng thống nhất đưa 5 ga trọng điểm và tuyến Đà Lạt-Trại Mát vào vốn VNR Bộ trưởng Bộ Xây dựng kiểm tra tiến độ xây dựng Dự án c",
+      "publisher": "VietnamPlus Kinh tế",
+      "source_url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-xay-dung-post1156852.vnp",
+      "published_at": "2026-12-26T10:01:14+00:00",
+      "first_seen_at": "2026-12-26T05:52:38.969098+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
+      "evidence_grade": "media_discovery"
+    },
+    {
+      "id": "2cb821941b65a084",
+      "event_signature": "aee9a6f111c35c4c",
+      "entity_id": "auto-phường-bình-trưng-7678f03c",
+      "entity_label": "Phường Bình Trưng",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
+      "family": "project_execution",
+      "title": "Phường Bình Trưng muốn xây dựng trung tâm Outlet đầu tiên tại TP.HCM",
+      "summary": "Với lợi thế kết nối các tuyến metro và sân bay quốc tế Long Thành, phường Bình Trưng (TP.HCM) đang xem xét quy hoạch Trung tâm Outlet hoặc Làng Outlet, phát triển kinh tế ban đêm và khai thác quỹ đất công để mở rộng không gian thương mại, dịch vụ.",
+      "publisher": "Tuổi Trẻ Kinh doanh",
+      "source_url": "https://tuoitre.vn/phuong-binh-trung-muon-xay-dung-trung-tam-outlet-dau-tien-tai-tphcm-10026122519270294.htm",
+      "published_at": "2026-12-26T05:52:38.969098+00:00",
+      "first_seen_at": "2026-12-25T13:45:53.501537+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
+      "id": "83845c2628f42eb5",
+      "event_signature": "b0ecbd33b1743d10",
+      "entity_id": "auto-heineken-việt-nam-da1426c2",
+      "entity_label": "HEINEKEN Việt Nam",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
+      "family": "project_execution",
+      "title": "HEINEKEN Việt Nam kết nối giải pháp uống có trách nhiệm và di chuyển an toàn",
+      "summary": "Thông qua mô hình “Điểm Hẹn Chuẩn Sao”, HEINEKEN Việt Nam phối hợp với các nhà hàng, quán ăn và Green SM triển khai các giải pháp thức uống không cồn và ưu đãi di chuyển tại Hà Nội, TP.HCM, góp phần xây dựng môi trường giao thông an toàn.",
+      "publisher": "Tuổi Trẻ Kinh doanh",
+      "source_url": "https://tuoitre.vn/heineken-viet-nam-ket-noi-giai-phap-uong-co-trach-nhiem-va-di-chuyen-an-toan-100261225185111986.htm",
+      "published_at": "2026-12-26T05:52:38.969098+00:00",
+      "first_seen_at": "2026-12-25T13:45:53.501537+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
+      "id": "d5d543f51c3d8cbb",
+      "event_signature": "256529ddf3684fcd",
+      "entity_id": "auto-benthanh-tourist-3d1c0df3",
+      "entity_label": "BenThanh Tourist",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
+      "family": "labor",
+      "title": "BenThanh Tourist thay cả chủ tịch và tổng giám đốc trước thềm năm mới",
+      "summary": "BenThanh Tourist kiện toàn bộ máy lãnh đạo với việc thay đổi nhân sự ở cả hai vị trí chủ tịch hội đồng quản trị và tổng giám đốc.",
+      "publisher": "Tuổi Trẻ Kinh doanh",
+      "source_url": "https://tuoitre.vn/benthanh-tourist-thay-ca-chu-tich-va-tong-giam-doc-truoc-them-nam-moi-100261225150331673.htm",
+      "published_at": "2026-12-26T05:52:38.969098+00:00",
+      "first_seen_at": "2026-12-25T13:45:53.501537+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
+      "id": "b562a2e18949a568",
+      "event_signature": "ecab2309e7fe5ad7",
+      "entity_id": "evn_power_system",
+      "entity_label": "EVN / hệ thống điện quốc gia",
+      "entity_type": "strategic_operator",
+      "entity_origin": "curated_registry",
+      "family": "labor",
+      "title": "Nguồn nhân lực EVN so với tập đoàn điện lực lớn các nước trong khu vực ra sao?",
+      "summary": "EVN hiện có lực lượng lao động chính thức đông hơn nhiều tập đoàn điện lực lớn trong khu vực, đặt ra vấn đề về tương quan giữa quy mô hệ thống điện và tổ chức nhân sự.",
+      "publisher": "Tuổi Trẻ Kinh doanh",
+      "source_url": "https://tuoitre.vn/nguon-nhan-luc-evn-so-voi-tap-doan-dien-luc-lon-cac-nuoc-trong-khu-vuc-ra-sao-100261224154607009.htm",
+      "published_at": "2026-12-26T05:52:38.969098+00:00",
+      "first_seen_at": "2026-12-25T13:45:53.501537+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
+      "evidence_grade": "media_discovery"
+    },
+    {
+      "id": "65f127150e574c9e",
+      "event_signature": "d35d407dcf3904a3",
+      "entity_id": "long_thanh_airport",
+      "entity_label": "Cảng hàng không quốc tế Long Thành",
+      "entity_type": "strategic_project",
+      "entity_origin": "curated_registry",
+      "family": "project_execution",
+      "title": "Airbus A321 hoàn thành chuyến bay kiểm chứng hàng loạt quy trình ở sân bay Long Thành",
+      "summary": "Lần đầu tiên có máy bay thật tham gia, chương trình ORAT tại sân bay Long Thành là bước quan trọng để kiểm chứng sự phối hợp giữa con người, thiết bị và quy trình phục vụ hành khách trước khi sân bay chính thức khai thác.",
+      "publisher": "Tuổi Trẻ Kinh doanh",
+      "source_url": "https://tuoitre.vn/airbus-a321-hoan-thanh-chuyen-bay-kiem-chung-hang-loat-quy-trinh-o-san-bay-long-thanh-100261225121509894.htm",
+      "published_at": "2026-12-26T05:52:38.969098+00:00",
+      "first_seen_at": "2026-12-25T13:45:53.501537+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
+      "evidence_grade": "media_discovery"
+    },
+    {
+      "id": "7ab7944974c67fdf",
+      "event_signature": "e64f75ae12f49934",
+      "entity_id": "auto-gia-lai-f5d3ac1a",
+      "entity_label": "Gia Lai",
+      "entity_type": "location",
+      "entity_origin": "auto_discovered",
+      "family": "project_execution",
+      "title": "Gia Lai đón chuyến bay charter đầu tiên từ Thâm Quyến",
+      "summary": "Chiều nay, chuyến bay charter (thuê riêng) đầu tiên từ Thâm Quyến, Trung Quốc đến Gia Lai, do Hãng hàng không quốc tế Donghai Airlines khai thác, đã đáp xuống sân bay Phù Cát.",
+      "publisher": "Tuổi Trẻ Kinh doanh",
+      "source_url": "https://tuoitre.vn/gia-lai-don-chuyen-bay-charter-dau-tien-tu-tham-quyen-100261225203548273.htm",
+      "published_at": "2026-12-26T05:52:38.969098+00:00",
+      "first_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": false,
+      "suppression_reason": "geography_belongs_in_regional_radar"
+    },
+    {
+      "id": "e08a29aae4dafe1e",
+      "event_signature": "a04df7b6b83bbf32",
+      "entity_id": "auto-hagl-agrico-a73bd7bd",
+      "entity_label": "HAGL Agrico",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
+      "family": "labor",
+      "title": "HAGL Agrico tìm 7 nhân sự cấp cao sau khi 5 lãnh đạo xin từ nhiệm",
+      "summary": "Cùng một ngày, hai thành viên hội đồng quản trị và cả ba thành viên ban kiểm soát HAGL Agrico đồng loạt có đơn xin từ nhiệm vì lý do cá nhân. HAGL Agrico đã thông báo tìm kiếm bảy nhân sự.",
+      "publisher": "Tuổi Trẻ Kinh doanh",
+      "source_url": "https://tuoitre.vn/sep-hagl-agrico-dong-loat-xin-tu-nhiem-hdqt-con-lai-ong-tran-ba-duong-100261225144309358.htm",
+      "published_at": "2026-12-26T05:52:38.969098+00:00",
+      "first_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
+      "id": "546241a0346af388",
+      "event_signature": "44ee41c5f38774eb",
+      "entity_id": "vingroup_ecosystem",
+      "entity_label": "Hệ sinh thái Vingroup",
+      "entity_type": "business_group",
+      "entity_origin": "curated_registry",
+      "family": "project_execution",
+      "title": "Vingroup, Sun Group và Vietjet nêu loạt đề xuất lớn với Bộ Xây dựng",
+      "summary": "Lãnh đạo Sungroup đề nghị áp dụng định mức đơn giá phù hợp, tháo gỡ vướng mắc để các công trình trọng điểm APEC 2027 tại Phú Quốc về đích. Vietjet đề xuất phát triển Long Thành thành một trung tâm hàng không quốc tế...",
+      "publisher": "Thanh Niên Kinh tế",
+      "source_url": "https://thanhnien.vn/vingroup-sun-group-va-vietjet-neu-loat-de-xuat-lon-voi-bo-xay-dung-185261226102916899.htm",
+      "published_at": "2026-12-26T04:46:00+00:00",
+      "first_seen_at": "2026-12-26T05:52:38.969098+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
+      "evidence_grade": "media_discovery"
+    },
+    {
+      "id": "49eb281e850ff909",
+      "event_signature": "b940f6539d373eeb",
+      "entity_id": "sun_group",
+      "entity_label": "Sun Group",
+      "entity_type": "business_group",
+      "entity_origin": "curated_registry",
+      "family": "project_execution",
+      "title": "Vingroup, Sun Group và Vietjet nêu loạt đề xuất lớn với Bộ Xây dựng",
+      "summary": "Lãnh đạo Sungroup đề nghị áp dụng định mức đơn giá phù hợp, tháo gỡ vướng mắc để các công trình trọng điểm APEC 2027 tại Phú Quốc về đích. Vietjet đề xuất phát triển Long Thành thành một trung tâm hàng không quốc tế...",
+      "publisher": "Thanh Niên Kinh tế",
+      "source_url": "https://thanhnien.vn/vingroup-sun-group-va-vietjet-neu-loat-de-xuat-lon-voi-bo-xay-dung-185261226102916899.htm",
+      "published_at": "2026-12-26T04:46:00+00:00",
+      "first_seen_at": "2026-12-26T05:52:38.969098+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
+      "evidence_grade": "media_discovery"
+    },
+    {
+      "id": "a0fa3fdd72faa103",
+      "event_signature": "64306a2f39ffe1d5",
+      "entity_id": "masan_group",
+      "entity_label": "Masan",
+      "entity_type": "business_group",
+      "entity_origin": "curated_registry",
+      "family": "labor",
+      "title": "Masan nhận Huân chương Lao động hạng Nhất: 30 năm phụng sự, khát vọng vươn xa cùng Việt Nam",
+      "summary": "Sáng 26.12, tại Hội trường Thống Nhất (TP.HCM), Công ty Cổ phần Tập đoàn Masan (Masan) long trọng tổ chức Lễ kỷ niệm 30 năm thành lập và đón nhận Huân chương Lao động hạng Nhất.",
+      "publisher": "Thanh Niên Kinh tế",
+      "source_url": "https://thanhnien.vn/masan-nhan-huan-chuong-lao-dong-hang-nhat-30-nam-phung-su-khat-vong-vuon-xa-cung-viet-nam-185261226113847125.htm",
+      "published_at": "2026-12-26T04:20:00+00:00",
+      "first_seen_at": "2026-12-26T05:52:38.969098+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
+      "evidence_grade": "media_discovery"
+    },
     {
       "id": "0e5aa5d42f25e064",
       "event_signature": "b20140604ca640f5",
@@ -2945,135 +3195,6 @@
       "suppression_reason": null
     },
     {
-      "id": "2cb821941b65a084",
-      "event_signature": "aee9a6f111c35c4c",
-      "entity_id": "auto-phường-bình-trưng-7678f03c",
-      "entity_label": "Phường Bình Trưng",
-      "entity_type": "organization_candidate",
-      "entity_origin": "auto_discovered",
-      "family": "project_execution",
-      "title": "Phường Bình Trưng muốn xây dựng trung tâm Outlet đầu tiên tại TP.HCM",
-      "summary": "Với lợi thế kết nối các tuyến metro và sân bay quốc tế Long Thành, phường Bình Trưng (TP.HCM) đang xem xét quy hoạch Trung tâm Outlet hoặc Làng Outlet, phát triển kinh tế ban đêm và khai thác quỹ đất công để mở rộng không gian thương mại, dịch vụ.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/phuong-binh-trung-muon-xay-dung-trung-tam-outlet-dau-tien-tai-tphcm-10026122519270294.htm",
-      "published_at": "2026-12-25T22:54:25.116518+00:00",
-      "first_seen_at": "2026-12-25T13:45:53.501537+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
-    },
-    {
-      "id": "83845c2628f42eb5",
-      "event_signature": "b0ecbd33b1743d10",
-      "entity_id": "auto-heineken-việt-nam-da1426c2",
-      "entity_label": "HEINEKEN Việt Nam",
-      "entity_type": "organization_candidate",
-      "entity_origin": "auto_discovered",
-      "family": "project_execution",
-      "title": "HEINEKEN Việt Nam kết nối giải pháp uống có trách nhiệm và di chuyển an toàn",
-      "summary": "Thông qua mô hình “Điểm Hẹn Chuẩn Sao”, HEINEKEN Việt Nam phối hợp với các nhà hàng, quán ăn và Green SM triển khai các giải pháp thức uống không cồn và ưu đãi di chuyển tại Hà Nội, TP.HCM, góp phần xây dựng môi trường giao thông an toàn.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/heineken-viet-nam-ket-noi-giai-phap-uong-co-trach-nhiem-va-di-chuyen-an-toan-100261225185111986.htm",
-      "published_at": "2026-12-25T22:54:25.116518+00:00",
-      "first_seen_at": "2026-12-25T13:45:53.501537+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
-    },
-    {
-      "id": "d5d543f51c3d8cbb",
-      "event_signature": "256529ddf3684fcd",
-      "entity_id": "auto-benthanh-tourist-3d1c0df3",
-      "entity_label": "BenThanh Tourist",
-      "entity_type": "organization_candidate",
-      "entity_origin": "auto_discovered",
-      "family": "labor",
-      "title": "BenThanh Tourist thay cả chủ tịch và tổng giám đốc trước thềm năm mới",
-      "summary": "BenThanh Tourist kiện toàn bộ máy lãnh đạo với việc thay đổi nhân sự ở cả hai vị trí chủ tịch hội đồng quản trị và tổng giám đốc.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/benthanh-tourist-thay-ca-chu-tich-va-tong-giam-doc-truoc-them-nam-moi-100261225150331673.htm",
-      "published_at": "2026-12-25T22:54:25.116518+00:00",
-      "first_seen_at": "2026-12-25T13:45:53.501537+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
-    },
-    {
-      "id": "b562a2e18949a568",
-      "event_signature": "ecab2309e7fe5ad7",
-      "entity_id": "evn_power_system",
-      "entity_label": "EVN / hệ thống điện quốc gia",
-      "entity_type": "strategic_operator",
-      "entity_origin": "curated_registry",
-      "family": "labor",
-      "title": "Nguồn nhân lực EVN so với tập đoàn điện lực lớn các nước trong khu vực ra sao?",
-      "summary": "EVN hiện có lực lượng lao động chính thức đông hơn nhiều tập đoàn điện lực lớn trong khu vực, đặt ra vấn đề về tương quan giữa quy mô hệ thống điện và tổ chức nhân sự.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/nguon-nhan-luc-evn-so-voi-tap-doan-dien-luc-lon-cac-nuoc-trong-khu-vuc-ra-sao-100261224154607009.htm",
-      "published_at": "2026-12-25T22:54:25.116518+00:00",
-      "first_seen_at": "2026-12-25T13:45:53.501537+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
-      "evidence_grade": "media_discovery"
-    },
-    {
-      "id": "65f127150e574c9e",
-      "event_signature": "d35d407dcf3904a3",
-      "entity_id": "long_thanh_airport",
-      "entity_label": "Cảng hàng không quốc tế Long Thành",
-      "entity_type": "strategic_project",
-      "entity_origin": "curated_registry",
-      "family": "project_execution",
-      "title": "Airbus A321 hoàn thành chuyến bay kiểm chứng hàng loạt quy trình ở sân bay Long Thành",
-      "summary": "Lần đầu tiên có máy bay thật tham gia, chương trình ORAT tại sân bay Long Thành là bước quan trọng để kiểm chứng sự phối hợp giữa con người, thiết bị và quy trình phục vụ hành khách trước khi sân bay chính thức khai thác.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/airbus-a321-hoan-thanh-chuyen-bay-kiem-chung-hang-loat-quy-trinh-o-san-bay-long-thanh-100261225121509894.htm",
-      "published_at": "2026-12-25T22:54:25.116518+00:00",
-      "first_seen_at": "2026-12-25T13:45:53.501537+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
-      "evidence_grade": "media_discovery"
-    },
-    {
-      "id": "7ab7944974c67fdf",
-      "event_signature": "e64f75ae12f49934",
-      "entity_id": "auto-gia-lai-f5d3ac1a",
-      "entity_label": "Gia Lai",
-      "entity_type": "location",
-      "entity_origin": "auto_discovered",
-      "family": "project_execution",
-      "title": "Gia Lai đón chuyến bay charter đầu tiên từ Thâm Quyến",
-      "summary": "Chiều nay, chuyến bay charter (thuê riêng) đầu tiên từ Thâm Quyến, Trung Quốc đến Gia Lai, do Hãng hàng không quốc tế Donghai Airlines khai thác, đã đáp xuống sân bay Phù Cát.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/gia-lai-don-chuyen-bay-charter-dau-tien-tu-tham-quyen-100261225203548273.htm",
-      "published_at": "2026-12-25T22:54:25.116518+00:00",
-      "first_seen_at": "2026-12-25T22:54:25.116518+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": false,
-      "suppression_reason": "geography_belongs_in_regional_radar"
-    },
-    {
-      "id": "e08a29aae4dafe1e",
-      "event_signature": "a04df7b6b83bbf32",
-      "entity_id": "auto-hagl-agrico-a73bd7bd",
-      "entity_label": "HAGL Agrico",
-      "entity_type": "organization_candidate",
-      "entity_origin": "auto_discovered",
-      "family": "labor",
-      "title": "HAGL Agrico tìm 7 nhân sự cấp cao sau khi 5 lãnh đạo xin từ nhiệm",
-      "summary": "Cùng một ngày, hai thành viên hội đồng quản trị và cả ba thành viên ban kiểm soát HAGL Agrico đồng loạt có đơn xin từ nhiệm vì lý do cá nhân. HAGL Agrico đã thông báo tìm kiếm bảy nhân sự.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/sep-hagl-agrico-dong-loat-xin-tu-nhiem-hdqt-con-lai-ong-tran-ba-duong-100261225144309358.htm",
-      "published_at": "2026-12-25T22:54:25.116518+00:00",
-      "first_seen_at": "2026-12-25T22:54:25.116518+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
-    },
-    {
       "id": "69744ec0cd7c30d3",
       "event_signature": "8cc7538ebaa98c47",
       "entity_id": "auto-indonesia-f99aecef",
@@ -3087,7 +3208,7 @@
       "source_url": "https://www.vietnamplus.vn/indonesia-thuc-day-du-an-nha-may-dien-hat-nhan-noi-dau-tien-post1156792.vnp",
       "published_at": "2026-12-25T17:59:42+00:00",
       "first_seen_at": "2026-12-25T13:45:53.501537+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": false,
       "suppression_reason": "geography_belongs_in_regional_radar"
@@ -3106,7 +3227,7 @@
       "source_url": "https://www.vietnamplus.vn/vietinbank-ra-mat-visa-infinite-dong-the-danh-rieng-cho-khach-hang-uu-tien-post1156778.vnp",
       "published_at": "2026-12-25T16:46:10+00:00",
       "first_seen_at": "2026-12-25T13:45:53.501537+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3125,7 +3246,7 @@
       "source_url": "https://www.vietnamplus.vn/bac-ninh-tao-dong-luc-tang-truong-moi-ngay-tu-dau-nam-2027-post1156773.vnp",
       "published_at": "2026-12-25T15:52:09+00:00",
       "first_seen_at": "2026-12-25T13:45:53.501537+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": false,
       "suppression_reason": "geography_belongs_in_regional_radar"
@@ -3144,7 +3265,7 @@
       "source_url": "https://www.vietnamplus.vn/techcom-life-chinh-thuc-ra-mat-chuong-trinh-dac-quyen-song-tron-post1156718.vnp",
       "published_at": "2026-12-25T14:48:14+00:00",
       "first_seen_at": "2026-12-25T13:45:53.501537+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3163,7 +3284,7 @@
       "source_url": "https://www.vietnamplus.vn/gia-lai-but-pha-thu-hut-dau-tu-von-dang-ky-tang-hon-82-post1156750.vnp",
       "published_at": "2026-12-25T14:31:03+00:00",
       "first_seen_at": "2026-12-25T13:45:53.501537+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": false,
       "suppression_reason": "geography_belongs_in_regional_radar"
@@ -3182,7 +3303,7 @@
       "source_url": "https://www.vietnamplus.vn/dong-usd-huong-toi-nam-tang-manh-nhat-ke-tu-nam-2022-post1156749.vnp",
       "published_at": "2026-12-25T14:05:13+00:00",
       "first_seen_at": "2026-12-25T13:45:53.501537+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3201,7 +3322,7 @@
       "source_url": "https://thanhnien.vn/sbi-holdings-fpt-gelex-va-vixex-hop-tac-thuc-day-kinh-te-chuoi-khoi-185261225194400144.htm",
       "published_at": "2026-12-25T14:00:00+00:00",
       "first_seen_at": "2026-12-25T22:54:25.116518+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery"
     },
     {
@@ -3218,7 +3339,7 @@
       "source_url": "https://vnexpress.net/petrovietnam-uoc-thu-hon-1-61-trieu-ty-dong-nam-2026-5159652.html",
       "published_at": "2026-12-25T12:00:00+00:00",
       "first_seen_at": "2026-12-25T13:45:53.501537+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3237,7 +3358,7 @@
       "source_url": "https://www.vietnamplus.vn/bac-ninh-ky-vong-vu-vai-thieu-2027-dat-san-luong-160000-tan-post1156715.vnp",
       "published_at": "2026-12-25T11:41:06+00:00",
       "first_seen_at": "2026-12-25T05:59:29.855912+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": false,
       "suppression_reason": "geography_belongs_in_regional_radar"
@@ -3256,7 +3377,7 @@
       "source_url": "https://thanhnien.vn/v-green-phu-sieu-tram-sac-tren-loat-tuyen-cao-toc-quoc-lo-truoc-them-cao-diem-tet-185261225173117283.htm",
       "published_at": "2026-12-25T10:37:00+00:00",
       "first_seen_at": "2026-12-25T13:45:53.501537+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3275,7 +3396,7 @@
       "source_url": "https://www.vietnamplus.vn/tay-ninh-dat-muc-tieu-xuat-nhap-khau-qua-bien-gioi-10-ty-usd-post1156692.vnp",
       "published_at": "2026-12-25T09:42:07+00:00",
       "first_seen_at": "2026-12-25T05:59:29.855912+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": false,
       "suppression_reason": "geography_belongs_in_regional_radar"
@@ -3294,7 +3415,7 @@
       "source_url": "https://thanhnien.vn/dong-thap-muon-mo-cao-toc-giup-dan-dua-nong-san-tiep-can-nhieu-thi-truong-18526122512481738.htm",
       "published_at": "2026-12-25T07:38:00+00:00",
       "first_seen_at": "2026-12-25T13:45:53.501537+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": false,
       "suppression_reason": "geography_belongs_in_regional_radar"
@@ -3313,7 +3434,7 @@
       "source_url": "https://vnexpress.net/techcom-life-ra-mat-chuong-trinh-dac-quyen-song-tron-5160141.html",
       "published_at": "2026-12-25T07:00:00+00:00",
       "first_seen_at": "2026-12-25T13:45:53.501537+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3408,7 +3529,7 @@
       "source_url": "https://thanhnien.vn/vietphoenixair-muon-nang-doi-tau-bay-len-30-chiec-trong-2027-185261225115329187.htm",
       "published_at": "2026-12-25T05:55:00+00:00",
       "first_seen_at": "2026-12-25T05:59:29.855912+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3427,7 +3548,7 @@
       "source_url": "https://vnexpress.net/fundiin-cung-ngan-hang-sinopac-phat-trien-giai-phap-tai-chinh-so-5160121.html",
       "published_at": "2026-12-25T05:00:00+00:00",
       "first_seen_at": "2026-12-25T13:45:53.501537+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3446,7 +3567,7 @@
       "source_url": "https://thanhnien.vn/petrovietnam-2026-but-pha-tang-truong-vung-tru-cot-nang-luong-185261224152836164.htm",
       "published_at": "2026-12-25T03:00:00+00:00",
       "first_seen_at": "2026-12-25T05:59:29.855912+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3465,7 +3586,7 @@
       "source_url": "https://thanhnien.vn/hai-phong-dau-tu-gan-40000-ti-dong-mo-rong-cua-ngo-giao-thuong-quoc-te-185261225081938755.htm",
       "published_at": "2026-12-25T01:46:00+00:00",
       "first_seen_at": "2026-12-25T05:59:29.855912+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": false,
       "suppression_reason": "geography_belongs_in_regional_radar"
@@ -3820,7 +3941,7 @@
       "source_url": "https://vnexpress.net/vietphoenixair-mo-duong-bay-ha-noi-ca-mau-tiep-nhan-them-tau-bay-5159820.html",
       "published_at": "2026-12-24T13:00:00+00:00",
       "first_seen_at": "2026-12-24T22:54:40.029220+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3839,7 +3960,7 @@
       "source_url": "https://thanhnien.vn/techcombank-international-duoc-chap-thuan-thanh-lap-tai-trung-tam-tai-chinh-quoc-te-viet-nam-185261224193144919.htm",
       "published_at": "2026-12-24T12:23:00+00:00",
       "first_seen_at": "2026-12-24T13:52:30.777593+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3858,7 +3979,7 @@
       "source_url": "https://thanhnien.vn/msb-ghi-dau-hanh-trinh-35-nam-bang-bon-giai-thuong-ngan-hang-quoc-te-185261224171741921.htm",
       "published_at": "2026-12-24T11:00:00+00:00",
       "first_seen_at": "2026-12-24T13:52:30.777593+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3877,7 +3998,7 @@
       "source_url": "https://thanhnien.vn/flamingo-khoi-cong-du-an-do-thi-tai-thu-do-the-forest-resort-flamingo-co-loa-city-185261224175030131.htm",
       "published_at": "2026-12-24T10:43:00+00:00",
       "first_seen_at": "2026-12-24T13:52:30.777593+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3951,7 +4072,7 @@
       "source_url": "https://vnexpress.net/home-credit-xay-chien-dich-truyen-thong-tu-cau-chuyen-khach-hang-5159740.html",
       "published_at": "2026-12-24T08:00:00+00:00",
       "first_seen_at": "2026-12-24T13:52:30.777593+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -4154,7 +4275,7 @@
       "source_url": "https://vnexpress.net/ty-phu-tran-dinh-long-ong-tran-ba-duong-gop-von-lap-cong-ty-dien-5159363.html",
       "published_at": "2026-12-23T17:02:00+00:00",
       "first_seen_at": "2026-12-23T22:56:36.592883+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery"
     },
     {
@@ -4171,7 +4292,7 @@
       "source_url": "https://vnexpress.net/ty-phu-tran-dinh-long-ong-tran-ba-duong-gop-von-lap-cong-ty-dien-5159363.html",
       "published_at": "2026-12-23T17:02:00+00:00",
       "first_seen_at": "2026-12-23T22:56:36.592883+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery"
     },
     {
@@ -4274,7 +4395,7 @@
       "event_signature": "0fece941c324c728",
       "entity_id": "auto-phó-thống-967962d6",
       "entity_label": "Phó Thống",
-      "entity_type": "organization_candidate",
+      "entity_type": "auto_discovered_organization",
       "entity_origin": "auto_discovered",
       "family": "capital",
       "title": "Phó Thống đốc: Tín dụng tăng 15,5%, dòng vốn hướng vào sản xuất, kinh doanh",
@@ -4284,9 +4405,7 @@
       "published_at": "2026-12-23T11:35:04+00:00",
       "first_seen_at": "2026-12-23T06:01:08.500547+00:00",
       "last_seen_at": "2026-12-23T22:56:36.592883+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
+      "evidence_grade": "media_discovery"
     },
     {
       "id": "f8b0b0a90e3e0421",
@@ -4302,7 +4421,7 @@
       "source_url": "https://vnexpress.net/vietravel-nhan-huan-chuong-lao-dong-hang-nhat-dip-ky-niem-31-nam-5158811.html",
       "published_at": "2026-12-23T11:00:00+00:00",
       "first_seen_at": "2026-12-23T13:48:01.976417+00:00",
-      "last_seen_at": "2026-12-25T22:54:25.116518+00:00",
+      "last_seen_at": "2026-12-26T05:52:38.969098+00:00",
       "evidence_grade": "media_discovery"
     },
     {
@@ -11934,133 +12053,6 @@
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": false,
       "suppression_reason": "geography_belongs_in_regional_radar"
-    },
-    {
-      "id": "dc3913fe35a414c7",
-      "event_signature": "02811b99e12dc8bd",
-      "entity_id": "auto-tkv-a4e3d8c9",
-      "entity_label": "TKV",
-      "entity_type": "organization_candidate",
-      "entity_origin": "auto_discovered",
-      "family": "operating",
-      "title": "TKV đặt mục tiêu doanh thu 19.440 tỉ đồng trong tháng 12",
-      "summary": "Ngày 1.12, Tập đoàn Công nghiệp Than - Khoáng sản Việt Nam (TKV) đã tổ chức giao ban trực tuyến điều hành sản xuất tháng 12, dưới sự chủ trì của Tổng giám đốc TKV Vũ Anh Tuấn.",
-      "publisher": "Thanh Niên Kinh tế",
-      "source_url": "https://thanhnien.vn/tkv-dat-muc-tieu-doanh-thu-19440-ti-dong-trong-thang-12-18526120211243052.htm",
-      "published_at": "2026-12-02T04:12:00+00:00",
-      "first_seen_at": "2026-12-03T07:17:59.557711+00:00",
-      "last_seen_at": "2026-12-03T07:17:59.557711+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
-    },
-    {
-      "id": "bab67dca73b7956b",
-      "event_signature": "91a3ef710d52ca2f",
-      "entity_id": "auto-quảng-ninh-3ed973db",
-      "entity_label": "Quảng Ninh",
-      "entity_type": "location",
-      "entity_origin": "auto_discovered",
-      "family": "project_execution",
-      "title": "Quảng Ninh tăng tốc giải phóng mặt bằng dự án đường sắt tốc độ cao",
-      "summary": "Quảng Ninh đang đẩy nhanh tiến độ giải phóng mặt bằng dự án đường sắt tốc độ cao và các khu công nghiệp trọng điểm.",
-      "publisher": "Thanh Niên Kinh tế",
-      "source_url": "https://thanhnien.vn/quang-ninh-tang-toc-giai-phong-mat-bang-du-an-duong-sat-toc-do-cao-185261202093304139.htm",
-      "published_at": "2026-12-02T03:23:00+00:00",
-      "first_seen_at": "2026-12-03T07:17:59.557711+00:00",
-      "last_seen_at": "2026-12-03T07:17:59.557711+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": false,
-      "suppression_reason": "geography_belongs_in_regional_radar"
-    },
-    {
-      "id": "d14caba229f43074",
-      "event_signature": "1512f02cf74b4b0b",
-      "entity_id": "vingroup_ecosystem",
-      "entity_label": "Hệ sinh thái Vingroup",
-      "entity_type": "business_group",
-      "entity_origin": "curated_registry",
-      "family": "strategy",
-      "title": "Đọc nhanh 1-12: VinFast mua nhà máy ô tô của Mercedes-Benz và Nissan; Tin vui cho Vietcombank, BIDV...",
-      "summary": "Phố Wall khép lại tháng 11 bằng phiên tăng điểm. Trong nước, VinFast mua lại nhà máy ô tô của Mercedes-Benz và Nissan tại Mexico.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/doc-nhanh-1-12-vinfast-mua-nha-may-o-to-cua-mercedes-benz-va-nissan-tin-vui-cho-vietcombank-bidv-10026120106503738.htm",
-      "published_at": "2026-12-02T02:26:55.687423+00:00",
-      "first_seen_at": "2026-12-01T02:01:17.918089+00:00",
-      "last_seen_at": "2026-12-02T02:26:55.687423+00:00",
-      "evidence_grade": "media_discovery"
-    },
-    {
-      "id": "f7a58b15842dabe3",
-      "event_signature": "ccfd310eb973f9ba",
-      "entity_id": "long_thanh_airport",
-      "entity_label": "Cảng hàng không quốc tế Long Thành",
-      "entity_type": "strategic_project",
-      "entity_origin": "curated_registry",
-      "family": "project_execution",
-      "title": "Sân bay Long Thành bay hiệu chuẩn hệ thống dẫn đường, đèn hiệu hàng không tại đường băng thứ hai",
-      "summary": "Sau khi hoàn thành đợt bay hiệu chuẩn đường băng số 1 trong tháng 10, sân bay Long Thành tiếp tục bay kiểm tra, hiệu chuẩn hệ thống dẫn đường và đèn hiệu hàng không tại đường băng thứ hai từ ngày 30-11 đến 3-12.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/san-bay-long-thanh-bay-hieu-chuan-he-thong-dan-duong-den-hieu-hang-khong-tai-duong-bang-thu-hai-100261201210310178.htm",
-      "published_at": "2026-12-02T02:26:55.687423+00:00",
-      "first_seen_at": "2026-12-02T02:26:55.687423+00:00",
-      "last_seen_at": "2026-12-02T02:26:55.687423+00:00",
-      "evidence_grade": "media_discovery"
-    },
-    {
-      "id": "39b0ebb84292f696",
-      "event_signature": "b1f1faa998327294",
-      "entity_id": "auto-quảng-ninh-3ed973db",
-      "entity_label": "Quảng Ninh",
-      "entity_type": "location",
-      "entity_origin": "auto_discovered",
-      "family": "project_execution",
-      "title": "Quảng Ninh chạy đua giải phóng mặt bằng các dự án trọng điểm",
-      "summary": "Quảng Ninh đã bàn giao 84% mặt bằng dự án đường sắt tốc độ cao Hà Nội - Quảng Ninh. Trong khi đó, 4 khu công nghiệp trọng điểm mới đạt hơn 57% diện tích giải phóng mặt bằng.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/quang-ninh-chay-dua-giai-phong-mat-bang-cac-du-an-trong-diem-100261201185900754.htm",
-      "published_at": "2026-12-02T02:26:55.687423+00:00",
-      "first_seen_at": "2026-12-02T02:26:55.687423+00:00",
-      "last_seen_at": "2026-12-02T02:26:55.687423+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": false,
-      "suppression_reason": "geography_belongs_in_regional_radar"
-    },
-    {
-      "id": "bdf52829135a2e42",
-      "event_signature": "5785a2bb74c2324a",
-      "entity_id": "long_thanh_airport",
-      "entity_label": "Cảng hàng không quốc tế Long Thành",
-      "entity_type": "strategic_project",
-      "entity_origin": "curated_registry",
-      "family": "project_execution",
-      "title": "Đường ra Long Thành chưa thuận tiện, Vietnam Airlines ủng hộ lùi lịch bay",
-      "summary": "Giao thông kết nối sân bay Long Thành với TP.HCM và các khu vực lân cận cần được hoàn thiện thêm để hành khách đi lại thuận lợi. Đây là một trong những lý do Vietnam Airlines ủng hộ đề xuất của ACV về việc lùi thời điểm khai thác đến lịch bay mùa đông 2027.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/duong-ra-long-thanh-chua-thuan-tien-vietnam-airlines-ung-ho-lui-lich-bay-100261201174149693.htm",
-      "published_at": "2026-12-02T02:26:55.687423+00:00",
-      "first_seen_at": "2026-12-02T02:26:55.687423+00:00",
-      "last_seen_at": "2026-12-02T02:26:55.687423+00:00",
-      "evidence_grade": "media_discovery"
-    },
-    {
-      "id": "0971e6f5e7bb8e6e",
-      "event_signature": "f15d86100c1b980f",
-      "entity_id": "auto-hải-phòng-48a73a83",
-      "entity_label": "Hải Phòng",
-      "entity_type": "location",
-      "entity_origin": "auto_discovered",
-      "family": "labor",
-      "title": "Hải Phòng sắp mở kênh kết nối việc làm trực tuyến miễn phí",
-      "summary": "Với nhu cầu tuyển dụng 120.000 lao động tại các khu công nghiệp trong năm 2026, Hải Phòng đang xây dựng kênh kết nối việc làm trực tuyến, hỗ trợ người lao động tìm việc miễn phí.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/hai-phong-sap-mo-kenh-ket-noi-viec-lam-truc-tuyen-mien-phi-100261201162400266.htm",
-      "published_at": "2026-12-02T02:26:55.687423+00:00",
-      "first_seen_at": "2026-12-02T02:26:55.687423+00:00",
-      "last_seen_at": "2026-12-02T02:26:55.687423+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": false,
-      "suppression_reason": "geography_belongs_in_regional_radar"
     }
   ],
   "warnings": [
@@ -12070,7 +12062,7 @@
     "Không suy ra cơ hội đầu tư/kinh doanh chỉ vì một entity xuất hiện nhiều trên báo."
   ],
   "trust_semantics": {
-    "prepared_at": "2026-12-25T22:54:38.517186+00:00",
+    "prepared_at": "2026-12-26T05:52:54.154847+00:00",
     "auto_entities_typed": 100,
     "auto_entities_suppressed_from_entity_convergence": 30,
     "rule": "locations_and_public_bodies_remain_discovery_context_but_cannot_pose_as_open_world_companies"

@@ -1,22 +1,22 @@
 {
   "meta": {
     "version": "2.7.0",
-    "generated_at": "2026-12-25T22:54:42.228643+00:00",
+    "generated_at": "2026-12-26T05:52:57.875610+00:00",
     "mode": "open_world_cross_domain_entity_convergence",
     "principle": "unknown_entities_may_enter_but_importance_requires_independent_evidence",
     "trust_patch": "3.0.1",
-    "trust_hardened_at": "2026-12-25T22:54:42.780789+00:00"
+    "trust_hardened_at": "2026-12-26T05:52:58.437624+00:00"
   },
   "thesis": "Entity Convergence không còn bị giới hạn bởi danh sách biết trước: candidate mới có thể tự xuất hiện từ dòng tin. Media giúp giảm blind spot; high convergence vẫn cần primary evidence. Mục tiêu là 'đừng bỏ qua', không phải 'hãy mua/làm'.",
   "coverage": {
     "registry_entities": 11,
     "auto_discovered_entities": 100,
     "candidate_entities_total": 111,
-    "observed_entities": 63,
-    "observed_auto_entities": 52,
+    "observed_entities": 62,
+    "observed_auto_entities": 51,
     "high_convergence": 0,
     "converging": 0,
-    "discovery_convergence": 30,
+    "discovery_convergence": 29,
     "watch": 24,
     "window_days": 120,
     "public_verified_entities": 0,
@@ -27,6 +27,348 @@
   "entities": [],
   "reading_rule": "Public Entity Convergence contains only rows with true primary evidence and cross-family confirmation. Media/headline-only candidates remain available separately for discovery and cannot pose as verified convergence.",
   "discovery_candidates": [
+    {
+      "entity_id": "vingroup_ecosystem",
+      "label": "Hệ sinh thái Vingroup",
+      "entity_type": "business_group",
+      "entity_origin": "curated_registry",
+      "status": "discovery_convergence",
+      "convergence_score": 21,
+      "why_now": "Hệ sinh thái Vingroup đang xuất hiện trong nhiều loại câu chuyện kinh tế từ media discovery. Đây là tín hiệu 'đừng bỏ qua', nhưng chưa được nâng cấp cho tới khi có nguồn primary/official xác nhận.",
+      "evidence_families": [
+        "capital",
+        "operating",
+        "project_execution",
+        "strategy"
+      ],
+      "independent_publishers": [
+        "Thanh Niên Kinh tế",
+        "Tuổi Trẻ Kinh doanh",
+        "VietnamPlus Kinh tế",
+        "VnExpress Kinh doanh"
+      ],
+      "event_count": 10,
+      "primary_evidence_count": 0,
+      "media_evidence_count": 8,
+      "newest_evidence_age_days": 0,
+      "anomaly_flags": [
+        "capital_execution_alignment",
+        "strategy_execution_alignment",
+        "media_only_needs_primary_verification"
+      ],
+      "theme_context": [],
+      "regional_context": [],
+      "evidence": [
+        {
+          "id": "546241a0346af388",
+          "event_signature": "44ee41c5f38774eb",
+          "family": "project_execution",
+          "title": "Vingroup, Sun Group và Vietjet nêu loạt đề xuất lớn với Bộ Xây dựng",
+          "publisher": "Thanh Niên Kinh tế",
+          "source_url": "https://thanhnien.vn/vingroup-sun-group-va-vietjet-neu-loat-de-xuat-lon-voi-bo-xay-dung-185261226102916899.htm",
+          "observed_at": "2026-12-26T04:46:00+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "3e949a6eaf24443c",
+          "event_signature": "2c24d000aa9256d9",
+          "family": "capital",
+          "title": "Đọc nhanh 24-12: Một công ty dành 12% tổng tài sản mua trái phiếu Vinhomes",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/doc-nhanh-24-12-mot-cong-ty-danh-12-tong-tai-san-mua-trai-phieu-vinhomes-10026122407201428.htm",
+          "observed_at": "2026-12-24T13:52:30.777593+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "3c83ed76eda12c53",
+          "event_signature": "353f26e01d0f363b",
+          "family": "operating",
+          "title": "Ưu đãi thuế nhập khẩu linh kiện để sản xuất xe máy điện chạy pin xuất khẩu",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/uu-dai-thue-nhap-khau-linh-kien-de-san-xuat-xe-may-dien-chay-pin-xuat-khau-post1156441.vnp",
+          "observed_at": "2026-12-23T21:13:11+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "307fd804438af860",
+          "event_signature": "b0548b360e827e40",
+          "family": "capital",
+          "title": "Tổng giám đốc Vin Oil & Gas bác tin đồn mua cổ phần BSR",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/tong-giam-doc-vin-oil-gas-bac-tin-don-mua-co-phan-bsr-100261218203100633.htm",
+          "observed_at": "2026-12-20T12:14:45.405439+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "f366aa51a347047a",
+          "event_signature": "0a9157af954dfba6",
+          "family": "project_execution",
+          "title": "Khai trương Quần thể du lịch nghỉ dưỡng khoáng nóng cao cấp Vinpearl Tuyên Quang và Khu phố thương mại J-Town tại Vinhomes Mỹ Lâm",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/khai-truong-quan-the-du-lich-nghi-duong-khoang-nong-cao-cap-vinpearl-tuyen-quang-va-khu-pho-thuong-mai-j-town-tai-vinhomes-my-lam-post1155616.vnp",
+          "observed_at": "2026-12-19T18:08:12+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "ac231abb233fdaee",
+          "event_signature": "56a5d76c6e752781",
+          "family": "strategy",
+          "title": "VinFast ký hợp tác với 41 đối tác quốc tế",
+          "publisher": "VnExpress Kinh doanh",
+          "source_url": "https://vnexpress.net/vinfast-ky-hop-tac-voi-41-doi-tac-quoc-te-5157124.html",
+          "observed_at": "2026-12-18T03:00:00+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "71c37eb815551d2d",
+          "event_signature": "976971b47a5de195",
+          "family": "capital",
+          "title": "Đọc nhanh 17-12: Vingroup bảo đảm khoản vay gần 3.900 tỉ cho Vinmec; Than Miền Bắc trả cổ tức 241%",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/doc-nhanh-17-12-vingroup-bao-dam-khoan-vay-gan-3900-ti-cho-vinmec-than-mien-bac-tra-co-tuc-241-10026121706503361.htm",
+          "observed_at": "2026-12-17T13:02:16.164680+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "9bc568eeb56cf42f",
+          "event_signature": "b0c6429f437d2c84",
+          "family": "operating",
+          "title": "Ngành ôtô Việt Nam đón làn sóng vốn tỷ USD",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/nganh-oto-viet-nam-don-lan-song-von-ty-usd-post1155083.vnp",
+          "observed_at": "2026-12-17T09:30:00+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        }
+      ],
+      "investigation_questions": [
+        "Các bằng chứng này có thật sự độc lập hay chỉ là nhiều bài viết về cùng một sự kiện?",
+        "Entity này đang nhận lợi ích trực tiếp, chịu chi phí, hay chỉ xuất hiện cạnh dòng tiền lớn?",
+        "Có bằng chứng vận hành/CAPEX/khách hàng/doanh thu nào xác nhận câu chuyện không?",
+        "Nếu hiện chỉ là media discovery, nguồn primary nào cần mở để xác minh?",
+        "Điều gì phải xảy ra để thesis bị hạ cấp?",
+        "Người nhìn từ tài chính, kinh doanh, nghề nghiệp hoặc công nghệ có thể rút ra câu hỏi nghiên cứu nào khác nhau?"
+      ],
+      "do_not_infer": [
+        "convergence không đồng nghĩa cơ hội đầu tư",
+        "xuất hiện nhiều không đồng nghĩa được ưu ái hoặc chắc chắn hưởng lợi",
+        "media discovery không phải bằng chứng primary",
+        "auto-discovered entity chỉ là candidate tên tổ chức, không phải xác nhận pháp nhân",
+        "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
+        "procurement được giới hạn trọng số và không thể tự tạo high convergence"
+      ],
+      "official_headline_discovery_count": 0,
+      "verified_evidence_families": [],
+      "discovery_evidence_families": [
+        "capital",
+        "operating",
+        "project_execution",
+        "strategy"
+      ],
+      "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
+    },
+    {
+      "entity_id": "masan_group",
+      "label": "Masan",
+      "entity_type": "business_group",
+      "entity_origin": "curated_registry",
+      "status": "discovery_convergence",
+      "convergence_score": 21,
+      "why_now": "Masan đang xuất hiện trong nhiều loại câu chuyện kinh tế từ media discovery. Đây là tín hiệu 'đừng bỏ qua', nhưng chưa được nâng cấp cho tới khi có nguồn primary/official xác nhận.",
+      "evidence_families": [
+        "capital",
+        "labor",
+        "project_execution",
+        "strategy"
+      ],
+      "independent_publishers": [
+        "Thanh Niên Kinh tế",
+        "Tuổi Trẻ Kinh doanh",
+        "VietnamPlus Kinh tế",
+        "VnExpress Kinh doanh"
+      ],
+      "event_count": 10,
+      "primary_evidence_count": 0,
+      "media_evidence_count": 8,
+      "newest_evidence_age_days": 0,
+      "anomaly_flags": [
+        "capital_execution_alignment",
+        "strategy_execution_alignment",
+        "media_only_needs_primary_verification"
+      ],
+      "theme_context": [],
+      "regional_context": [],
+      "evidence": [
+        {
+          "id": "1b6245ee30a795a3",
+          "event_signature": "2cbeed949793e100",
+          "family": "capital",
+          "title": "Chủ tịch Quốc hội Trần Thanh Mẫn: Tập đoàn kinh tế tư nhân cần phát huy vai trò tiên phong, thúc đẩy doanh nghiệp Việt phát triển",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/chu-tich-quoc-hoi-tran-thanh-man-tap-doan-kinh-te-tu-nhan-can-phat-huy-vai-tro-tien-phong-thuc-day-doanh-nghiep-viet-phat-trien-post1156866.vnp",
+          "observed_at": "2026-12-26T11:24:52+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "f26059e873aac746",
+          "event_signature": "318190274b6b1809",
+          "family": "labor",
+          "title": "Chủ tịch Quốc hội dự Lễ kỷ niệm 30 năm thành lập Công ty Cổ phần Tập đoàn Masan",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-post1156857.vnp",
+          "observed_at": "2026-12-26T10:26:51+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "a0fa3fdd72faa103",
+          "event_signature": "64306a2f39ffe1d5",
+          "family": "labor",
+          "title": "Masan nhận Huân chương Lao động hạng Nhất: 30 năm phụng sự, khát vọng vươn xa cùng Việt Nam",
+          "publisher": "Thanh Niên Kinh tế",
+          "source_url": "https://thanhnien.vn/masan-nhan-huan-chuong-lao-dong-hang-nhat-30-nam-phung-su-khat-vong-vuon-xa-cung-viet-nam-185261226113847125.htm",
+          "observed_at": "2026-12-26T04:20:00+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "afb081e4a8156459",
+          "event_signature": "c3e7a65dfe3c67bb",
+          "family": "project_execution",
+          "title": "30 năm Masan và sự trưởng thành của các doanh nghiệp trong chuỗi cung ứng",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/30-nam-masan-va-su-truong-thanh-cua-cac-doanh-nghiep-trong-chuoi-cung-ung-100261221152146742.htm",
+          "observed_at": "2026-12-22T23:06:09.876171+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "c3c43a58921588bd",
+          "event_signature": "01bbd8ae3c6226d0",
+          "family": "project_execution",
+          "title": "Chủ động nguồn cung, giữ ổn định giá cả thị trường bánh kẹo Tết Đinh Mùi 2027",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/chu-dong-nguon-cung-giu-on-dinh-gia-ca-thi-truong-banh-keo-tet-dinh-mui-2027-post1155865.vnp",
+          "observed_at": "2026-12-21T10:57:32+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "eb94e039649dedc6",
+          "event_signature": "ca2cc84cc9f8b5bd",
+          "family": "project_execution",
+          "title": "WinMart giảm sâu giá thực phẩm tươi sống vừa lên kệ, người tiêu dùng thêm cách tiết kiệm cuối năm",
+          "publisher": "Thanh Niên Kinh tế",
+          "source_url": "https://thanhnien.vn/winmart-giam-sau-gia-thuc-pham-tuoi-song-vua-len-ke-nguoi-tieu-dung-them-cach-tiet-kiem-cuoi-nam-185261215080649097.htm",
+          "observed_at": "2026-12-15T01:00:00+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "d6edd5c8da5f63d9",
+          "event_signature": "64d61db1757714d9",
+          "family": "strategy",
+          "title": "Tập đoàn Mitsubishi của Nhật Bản trở thành cổ đông Masan Consumer",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/tap-doan-mitsubishi-cua-nhat-ban-tro-thanh-co-dong-masan-consumer-100261211112220665.htm",
+          "observed_at": "2026-12-11T15:04:59.004291+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "a45cc679f20f7613",
+          "event_signature": "ddea790b280669a4",
+          "family": "capital",
+          "title": "Mitsubishi rót vốn vào hệ sinh thái của tỷ phú Nguyễn Đăng Quang",
+          "publisher": "VnExpress Kinh doanh",
+          "source_url": "https://vnexpress.net/mitsubishi-rot-von-vao-he-sinh-thai-cua-ty-phu-nguyen-dang-quang-5154955.html",
+          "observed_at": "2026-12-11T03:28:13+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        }
+      ],
+      "investigation_questions": [
+        "Các bằng chứng này có thật sự độc lập hay chỉ là nhiều bài viết về cùng một sự kiện?",
+        "Entity này đang nhận lợi ích trực tiếp, chịu chi phí, hay chỉ xuất hiện cạnh dòng tiền lớn?",
+        "Có bằng chứng vận hành/CAPEX/khách hàng/doanh thu nào xác nhận câu chuyện không?",
+        "Nếu hiện chỉ là media discovery, nguồn primary nào cần mở để xác minh?",
+        "Điều gì phải xảy ra để thesis bị hạ cấp?",
+        "Người nhìn từ tài chính, kinh doanh, nghề nghiệp hoặc công nghệ có thể rút ra câu hỏi nghiên cứu nào khác nhau?"
+      ],
+      "do_not_infer": [
+        "convergence không đồng nghĩa cơ hội đầu tư",
+        "xuất hiện nhiều không đồng nghĩa được ưu ái hoặc chắc chắn hưởng lợi",
+        "media discovery không phải bằng chứng primary",
+        "auto-discovered entity chỉ là candidate tên tổ chức, không phải xác nhận pháp nhân",
+        "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
+        "procurement được giới hạn trọng số và không thể tự tạo high convergence"
+      ],
+      "official_headline_discovery_count": 0,
+      "verified_evidence_families": [],
+      "discovery_evidence_families": [
+        "capital",
+        "labor",
+        "project_execution",
+        "strategy"
+      ],
+      "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
+    },
     {
       "entity_id": "evn_power_system",
       "label": "EVN / hệ thống điện quốc gia",
@@ -73,7 +415,7 @@
           "title": "Nguồn nhân lực EVN so với tập đoàn điện lực lớn các nước trong khu vực ra sao?",
           "publisher": "Tuổi Trẻ Kinh doanh",
           "source_url": "https://tuoitre.vn/nguon-nhan-luc-evn-so-voi-tap-doan-dien-luc-lon-cac-nuoc-trong-khu-vuc-ra-sao-100261224154607009.htm",
-          "observed_at": "2026-12-25T22:54:25.116518+00:00",
+          "observed_at": "2026-12-26T05:52:38.969098+00:00",
           "categories": [],
           "geography": [],
           "quality": "media_discovery",
@@ -202,163 +544,6 @@
         "labor",
         "operating",
         "project_execution"
-      ],
-      "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
-    },
-    {
-      "entity_id": "masan_group",
-      "label": "Masan",
-      "entity_type": "business_group",
-      "entity_origin": "curated_registry",
-      "status": "discovery_convergence",
-      "convergence_score": 21,
-      "why_now": "Masan đang xuất hiện trong nhiều loại câu chuyện kinh tế từ media discovery. Đây là tín hiệu 'đừng bỏ qua', nhưng chưa được nâng cấp cho tới khi có nguồn primary/official xác nhận.",
-      "evidence_families": [
-        "capital",
-        "labor",
-        "project_execution",
-        "strategy"
-      ],
-      "independent_publishers": [
-        "Thanh Niên Kinh tế",
-        "Tuổi Trẻ Kinh doanh",
-        "VietnamPlus Kinh tế",
-        "VnExpress Kinh doanh"
-      ],
-      "event_count": 7,
-      "primary_evidence_count": 0,
-      "media_evidence_count": 7,
-      "newest_evidence_age_days": 2,
-      "anomaly_flags": [
-        "capital_execution_alignment",
-        "strategy_execution_alignment",
-        "media_only_needs_primary_verification"
-      ],
-      "theme_context": [],
-      "regional_context": [],
-      "evidence": [
-        {
-          "id": "afb081e4a8156459",
-          "event_signature": "c3e7a65dfe3c67bb",
-          "family": "project_execution",
-          "title": "30 năm Masan và sự trưởng thành của các doanh nghiệp trong chuỗi cung ứng",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/30-nam-masan-va-su-truong-thanh-cua-cac-doanh-nghiep-trong-chuoi-cung-ung-100261221152146742.htm",
-          "observed_at": "2026-12-22T23:06:09.876171+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "c3c43a58921588bd",
-          "event_signature": "01bbd8ae3c6226d0",
-          "family": "project_execution",
-          "title": "Chủ động nguồn cung, giữ ổn định giá cả thị trường bánh kẹo Tết Đinh Mùi 2027",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/chu-dong-nguon-cung-giu-on-dinh-gia-ca-thi-truong-banh-keo-tet-dinh-mui-2027-post1155865.vnp",
-          "observed_at": "2026-12-21T10:57:32+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "eb94e039649dedc6",
-          "event_signature": "ca2cc84cc9f8b5bd",
-          "family": "project_execution",
-          "title": "WinMart giảm sâu giá thực phẩm tươi sống vừa lên kệ, người tiêu dùng thêm cách tiết kiệm cuối năm",
-          "publisher": "Thanh Niên Kinh tế",
-          "source_url": "https://thanhnien.vn/winmart-giam-sau-gia-thuc-pham-tuoi-song-vua-len-ke-nguoi-tieu-dung-them-cach-tiet-kiem-cuoi-nam-185261215080649097.htm",
-          "observed_at": "2026-12-15T01:00:00+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "d6edd5c8da5f63d9",
-          "event_signature": "64d61db1757714d9",
-          "family": "strategy",
-          "title": "Tập đoàn Mitsubishi của Nhật Bản trở thành cổ đông Masan Consumer",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/tap-doan-mitsubishi-cua-nhat-ban-tro-thanh-co-dong-masan-consumer-100261211112220665.htm",
-          "observed_at": "2026-12-11T15:04:59.004291+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "a45cc679f20f7613",
-          "event_signature": "ddea790b280669a4",
-          "family": "capital",
-          "title": "Mitsubishi rót vốn vào hệ sinh thái của tỷ phú Nguyễn Đăng Quang",
-          "publisher": "VnExpress Kinh doanh",
-          "source_url": "https://vnexpress.net/mitsubishi-rot-von-vao-he-sinh-thai-cua-ty-phu-nguyen-dang-quang-5154955.html",
-          "observed_at": "2026-12-11T03:28:13+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "dd68a23a201054fb",
-          "event_signature": "a6555934bbb61a21",
-          "family": "labor",
-          "title": "Masan giành giải vàng Nhà tuyển dụng của năm tại Stevie Awards",
-          "publisher": "VnExpress Kinh doanh",
-          "source_url": "https://vnexpress.net/masan-gianh-giai-vang-nha-tuyen-dung-cua-nam-tai-stevie-awards-5154588.html",
-          "observed_at": "2026-12-10T05:00:00+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "2eca92a0e9dd8a3f",
-          "event_signature": "6069348187b974cc",
-          "family": "capital",
-          "title": "Đọc nhanh 7-12: Ông Nguyễn Đăng Quang rời danh sách tỉ phú USD, Vietcombank sắp thu về gần 18.000 tỉ",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/doc-nhanh-7-12-ong-nguyen-dang-quang-roi-danh-sach-ti-phu-usd-vietcombank-sap-thu-ve-gan-18000-ti-100261207072133517.htm",
-          "observed_at": "2026-12-07T08:08:24.328084+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        }
-      ],
-      "investigation_questions": [
-        "Các bằng chứng này có thật sự độc lập hay chỉ là nhiều bài viết về cùng một sự kiện?",
-        "Entity này đang nhận lợi ích trực tiếp, chịu chi phí, hay chỉ xuất hiện cạnh dòng tiền lớn?",
-        "Có bằng chứng vận hành/CAPEX/khách hàng/doanh thu nào xác nhận câu chuyện không?",
-        "Nếu hiện chỉ là media discovery, nguồn primary nào cần mở để xác minh?",
-        "Điều gì phải xảy ra để thesis bị hạ cấp?",
-        "Người nhìn từ tài chính, kinh doanh, nghề nghiệp hoặc công nghệ có thể rút ra câu hỏi nghiên cứu nào khác nhau?"
-      ],
-      "do_not_infer": [
-        "convergence không đồng nghĩa cơ hội đầu tư",
-        "xuất hiện nhiều không đồng nghĩa được ưu ái hoặc chắc chắn hưởng lợi",
-        "media discovery không phải bằng chứng primary",
-        "auto-discovered entity chỉ là candidate tên tổ chức, không phải xác nhận pháp nhân",
-        "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
-        "procurement được giới hạn trọng số và không thể tự tạo high convergence"
-      ],
-      "official_headline_discovery_count": 0,
-      "verified_evidence_families": [],
-      "discovery_evidence_families": [
-        "capital",
-        "labor",
-        "project_execution",
-        "strategy"
       ],
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     },
@@ -690,176 +875,6 @@
         "labor",
         "operating",
         "project_execution"
-      ],
-      "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
-    },
-    {
-      "entity_id": "vingroup_ecosystem",
-      "label": "Hệ sinh thái Vingroup",
-      "entity_type": "business_group",
-      "entity_origin": "curated_registry",
-      "status": "discovery_convergence",
-      "convergence_score": 17,
-      "why_now": "Hệ sinh thái Vingroup đang xuất hiện trong nhiều loại câu chuyện kinh tế từ media discovery. Đây là tín hiệu 'đừng bỏ qua', nhưng chưa được nâng cấp cho tới khi có nguồn primary/official xác nhận.",
-      "evidence_families": [
-        "capital",
-        "operating",
-        "project_execution",
-        "strategy"
-      ],
-      "independent_publishers": [
-        "Tuổi Trẻ Kinh doanh",
-        "VietnamPlus Kinh tế",
-        "VnExpress Kinh doanh"
-      ],
-      "event_count": 11,
-      "primary_evidence_count": 0,
-      "media_evidence_count": 8,
-      "newest_evidence_age_days": 1,
-      "anomaly_flags": [
-        "capital_execution_alignment",
-        "strategy_execution_alignment",
-        "media_only_needs_primary_verification"
-      ],
-      "theme_context": [],
-      "regional_context": [],
-      "evidence": [
-        {
-          "id": "3e949a6eaf24443c",
-          "event_signature": "2c24d000aa9256d9",
-          "family": "capital",
-          "title": "Đọc nhanh 24-12: Một công ty dành 12% tổng tài sản mua trái phiếu Vinhomes",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/doc-nhanh-24-12-mot-cong-ty-danh-12-tong-tai-san-mua-trai-phieu-vinhomes-10026122407201428.htm",
-          "observed_at": "2026-12-24T13:52:30.777593+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "3c83ed76eda12c53",
-          "event_signature": "353f26e01d0f363b",
-          "family": "operating",
-          "title": "Ưu đãi thuế nhập khẩu linh kiện để sản xuất xe máy điện chạy pin xuất khẩu",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/uu-dai-thue-nhap-khau-linh-kien-de-san-xuat-xe-may-dien-chay-pin-xuat-khau-post1156441.vnp",
-          "observed_at": "2026-12-23T21:13:11+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "307fd804438af860",
-          "event_signature": "b0548b360e827e40",
-          "family": "capital",
-          "title": "Tổng giám đốc Vin Oil & Gas bác tin đồn mua cổ phần BSR",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/tong-giam-doc-vin-oil-gas-bac-tin-don-mua-co-phan-bsr-100261218203100633.htm",
-          "observed_at": "2026-12-20T12:14:45.405439+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "f366aa51a347047a",
-          "event_signature": "0a9157af954dfba6",
-          "family": "project_execution",
-          "title": "Khai trương Quần thể du lịch nghỉ dưỡng khoáng nóng cao cấp Vinpearl Tuyên Quang và Khu phố thương mại J-Town tại Vinhomes Mỹ Lâm",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/khai-truong-quan-the-du-lich-nghi-duong-khoang-nong-cao-cap-vinpearl-tuyen-quang-va-khu-pho-thuong-mai-j-town-tai-vinhomes-my-lam-post1155616.vnp",
-          "observed_at": "2026-12-19T18:08:12+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "ac231abb233fdaee",
-          "event_signature": "56a5d76c6e752781",
-          "family": "strategy",
-          "title": "VinFast ký hợp tác với 41 đối tác quốc tế",
-          "publisher": "VnExpress Kinh doanh",
-          "source_url": "https://vnexpress.net/vinfast-ky-hop-tac-voi-41-doi-tac-quoc-te-5157124.html",
-          "observed_at": "2026-12-18T03:00:00+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "71c37eb815551d2d",
-          "event_signature": "976971b47a5de195",
-          "family": "capital",
-          "title": "Đọc nhanh 17-12: Vingroup bảo đảm khoản vay gần 3.900 tỉ cho Vinmec; Than Miền Bắc trả cổ tức 241%",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/doc-nhanh-17-12-vingroup-bao-dam-khoan-vay-gan-3900-ti-cho-vinmec-than-mien-bac-tra-co-tuc-241-10026121706503361.htm",
-          "observed_at": "2026-12-17T13:02:16.164680+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "9bc568eeb56cf42f",
-          "event_signature": "b0c6429f437d2c84",
-          "family": "operating",
-          "title": "Ngành ôtô Việt Nam đón làn sóng vốn tỷ USD",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/nganh-oto-viet-nam-don-lan-song-von-ty-usd-post1155083.vnp",
-          "observed_at": "2026-12-17T09:30:00+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "be8a0d9685210684",
-          "event_signature": "f4036ef0c832808c",
-          "family": "project_execution",
-          "title": "Đọc nhanh 15-12: Vinhomes nâng vốn đầu tư Hạ Long Xanh lên 20 tỉ USD",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/doc-nhanh-15-12-vinhomes-nang-von-dau-tu-ha-long-xanh-len-20-ti-usd-100261215075129599.htm",
-          "observed_at": "2026-12-15T13:56:18.856628+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        }
-      ],
-      "investigation_questions": [
-        "Các bằng chứng này có thật sự độc lập hay chỉ là nhiều bài viết về cùng một sự kiện?",
-        "Entity này đang nhận lợi ích trực tiếp, chịu chi phí, hay chỉ xuất hiện cạnh dòng tiền lớn?",
-        "Có bằng chứng vận hành/CAPEX/khách hàng/doanh thu nào xác nhận câu chuyện không?",
-        "Nếu hiện chỉ là media discovery, nguồn primary nào cần mở để xác minh?",
-        "Điều gì phải xảy ra để thesis bị hạ cấp?",
-        "Người nhìn từ tài chính, kinh doanh, nghề nghiệp hoặc công nghệ có thể rút ra câu hỏi nghiên cứu nào khác nhau?"
-      ],
-      "do_not_infer": [
-        "convergence không đồng nghĩa cơ hội đầu tư",
-        "xuất hiện nhiều không đồng nghĩa được ưu ái hoặc chắc chắn hưởng lợi",
-        "media discovery không phải bằng chứng primary",
-        "auto-discovered entity chỉ là candidate tên tổ chức, không phải xác nhận pháp nhân",
-        "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
-        "procurement được giới hạn trọng số và không thể tự tạo high convergence"
-      ],
-      "official_headline_discovery_count": 0,
-      "verified_evidence_families": [],
-      "discovery_evidence_families": [
-        "capital",
-        "operating",
-        "project_execution",
-        "strategy"
       ],
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     },
@@ -1287,7 +1302,7 @@
       "event_count": 5,
       "primary_evidence_count": 0,
       "media_evidence_count": 5,
-      "newest_evidence_age_days": 4,
+      "newest_evidence_age_days": 0,
       "anomaly_flags": [
         "strategy_execution_alignment",
         "media_only_needs_primary_verification"
@@ -1295,6 +1310,20 @@
       "theme_context": [],
       "regional_context": [],
       "evidence": [
+        {
+          "id": "49eb281e850ff909",
+          "event_signature": "b940f6539d373eeb",
+          "family": "project_execution",
+          "title": "Vingroup, Sun Group và Vietjet nêu loạt đề xuất lớn với Bộ Xây dựng",
+          "publisher": "Thanh Niên Kinh tế",
+          "source_url": "https://thanhnien.vn/vingroup-sun-group-va-vietjet-neu-loat-de-xuat-lon-voi-bo-xay-dung-185261226102916899.htm",
+          "observed_at": "2026-12-26T04:46:00+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
         {
           "id": "c923262877c192ee",
           "event_signature": "50749bf26b7f19e1",
@@ -1331,20 +1360,6 @@
           "publisher": "VietnamPlus Kinh tế",
           "source_url": "https://www.vietnamplus.vn/nhieu-tap-doan-lon-cam-ket-dau-tu-nguon-luc-vao-da-nang-post1154776.vnp",
           "observed_at": "2026-12-15T17:29:41+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "777eb6f66f5bf14a",
-          "event_signature": "ce74c323d5f5626e",
-          "family": "project_execution",
-          "title": "Sun Group cùng 24 đối tác, nhà thầu cam kết đưa công trình APEC về đích đúng hẹn",
-          "publisher": "Thanh Niên Kinh tế",
-          "source_url": "https://thanhnien.vn/sun-group-cung-24-doi-tac-nha-thau-cam-ket-dua-cong-trinh-apec-ve-dich-dung-hen-185261214112653869.htm",
-          "observed_at": "2026-12-14T04:46:00+00:00",
           "categories": [],
           "geography": [],
           "quality": "media_discovery",
@@ -1907,6 +1922,125 @@
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     },
     {
+      "entity_id": "long_thanh_airport",
+      "label": "Cảng hàng không quốc tế Long Thành",
+      "entity_type": "strategic_project",
+      "entity_origin": "curated_registry",
+      "status": "discovery_convergence",
+      "convergence_score": 14,
+      "why_now": "Cảng hàng không quốc tế Long Thành đã có ít nhất hai loại bằng chứng khác nhau cùng chỉ tới, trong đó có evidence primary. Cần kiểm tra đây là thay đổi cấu trúc hay chỉ là nhiều biểu hiện của cùng một sự kiện.",
+      "evidence_families": [
+        "policy",
+        "project_execution"
+      ],
+      "independent_publishers": [
+        "Chính sách pháp luật - Chính phủ",
+        "Tuổi Trẻ Kinh doanh",
+        "VietnamPlus Kinh tế"
+      ],
+      "event_count": 4,
+      "primary_evidence_count": 0,
+      "media_evidence_count": 3,
+      "newest_evidence_age_days": 0,
+      "anomaly_flags": [
+        "policy_execution_alignment",
+        "persistent_multi_period_attention"
+      ],
+      "theme_context": [
+        {
+          "theme_id": "logistics_trade",
+          "label": "logistics_trade",
+          "score": null,
+          "status": null
+        }
+      ],
+      "regional_context": [],
+      "evidence": [
+        {
+          "id": "5141c80a9b4f6ee6",
+          "event_signature": "5b8da89ad3666531",
+          "family": "project_execution",
+          "title": "Thủ tướng Lê Minh Hưng dự Hội nghị triển khai nhiệm vụ năm 2027 ngành Xây dựng",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-xay-dung-post1156852.vnp",
+          "observed_at": "2026-12-26T10:01:14+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "65f127150e574c9e",
+          "event_signature": "d35d407dcf3904a3",
+          "family": "project_execution",
+          "title": "Airbus A321 hoàn thành chuyến bay kiểm chứng hàng loạt quy trình ở sân bay Long Thành",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/airbus-a321-hoan-thanh-chuyen-bay-kiem-chung-hang-loat-quy-trinh-o-san-bay-long-thanh-100261225121509894.htm",
+          "observed_at": "2026-12-26T05:52:38.969098+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "0e5aa5d42f25e064",
+          "event_signature": "b20140604ca640f5",
+          "family": "project_execution",
+          "title": "Sáng 25-12, Long Thành đón chuyến bay then chốt đo mức độ sẵn sàng, khoảng 200 lượt khách giả định",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/sang-25-12-long-thanh-don-chuyen-bay-then-chot-do-muc-do-san-sang-khoang-200-luot-khach-gia-dinh-100261224132421923.htm",
+          "observed_at": "2026-12-25T22:54:25.116518+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "e6dcd3748a139401",
+          "family": "policy",
+          "title": "Quy định mức giá dịch vụ phục vụ hành khách tại Cảng hàng không quốc tế Long Thành",
+          "publisher": "Chính sách pháp luật - Chính phủ",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-muc-gia-dich-vu-phuc-vu-hanh-khach-tai-cang-hang-khong-quoc-te-long-thanh-119260929171329073.htm",
+          "observed_at": "2026-09-29T12:51:54.496115+00:00",
+          "categories": [
+            "logistics"
+          ],
+          "geography": [
+            "Đồng Nai"
+          ],
+          "quality": "candidate",
+          "origin": "official_headline_discovery",
+          "evidence_grade": "official_headline_discovery"
+        }
+      ],
+      "investigation_questions": [
+        "Các bằng chứng này có thật sự độc lập hay chỉ là nhiều bài viết về cùng một sự kiện?",
+        "Entity này đang nhận lợi ích trực tiếp, chịu chi phí, hay chỉ xuất hiện cạnh dòng tiền lớn?",
+        "Có bằng chứng vận hành/CAPEX/khách hàng/doanh thu nào xác nhận câu chuyện không?",
+        "Nếu hiện chỉ là media discovery, nguồn primary nào cần mở để xác minh?",
+        "Điều gì phải xảy ra để thesis bị hạ cấp?",
+        "Người nhìn từ tài chính, kinh doanh, nghề nghiệp hoặc công nghệ có thể rút ra câu hỏi nghiên cứu nào khác nhau?"
+      ],
+      "do_not_infer": [
+        "convergence không đồng nghĩa cơ hội đầu tư",
+        "xuất hiện nhiều không đồng nghĩa được ưu ái hoặc chắc chắn hưởng lợi",
+        "media discovery không phải bằng chứng primary",
+        "auto-discovered entity chỉ là candidate tên tổ chức, không phải xác nhận pháp nhân",
+        "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
+        "procurement được giới hạn trọng số và không thể tự tạo high convergence"
+      ],
+      "official_headline_discovery_count": 1,
+      "verified_evidence_families": [],
+      "discovery_evidence_families": [
+        "policy",
+        "project_execution"
+      ],
+      "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
+    },
+    {
       "entity_id": "auto-vietjet-b0c33c77",
       "label": "Vietjet",
       "entity_type": "organization_candidate",
@@ -2059,175 +2193,32 @@
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     },
     {
-      "entity_id": "auto-phó-thống-967962d6",
-      "label": "Phó Thống",
+      "entity_id": "auto-ngành-ngân-5f7676ef",
+      "label": "Ngành Ngân",
       "entity_type": "organization_candidate",
       "entity_origin": "auto_discovered",
       "status": "discovery_convergence",
-      "convergence_score": 13,
-      "why_now": "Phó Thống đã có ít nhất hai loại bằng chứng khác nhau cùng chỉ tới, trong đó có evidence primary. Cần kiểm tra đây là thay đổi cấu trúc hay chỉ là nhiều biểu hiện của cùng một sự kiện.",
+      "convergence_score": 10,
+      "why_now": "Ngành Ngân đang xuất hiện trong nhiều loại câu chuyện kinh tế từ media discovery. Đây là tín hiệu 'đừng bỏ qua', nhưng chưa được nâng cấp cho tới khi có nguồn primary/official xác nhận.",
       "evidence_families": [
         "capital",
-        "operating",
         "policy"
       ],
       "independent_publishers": [
         "Ngân hàng Nhà nước Việt Nam",
         "VietnamPlus Kinh tế"
       ],
-      "event_count": 6,
+      "event_count": 3,
       "primary_evidence_count": 0,
-      "media_evidence_count": 1,
-      "newest_evidence_age_days": 2,
+      "media_evidence_count": 2,
+      "newest_evidence_age_days": 1,
       "anomaly_flags": [
-        "persistent_multi_period_attention"
-      ],
-      "theme_context": [],
-      "regional_context": [],
-      "evidence": [
-        {
-          "id": "3822f3b52264066f",
-          "event_signature": "0fece941c324c728",
-          "family": "capital",
-          "title": "Phó Thống đốc: Tín dụng tăng 15,5%, dòng vốn hướng vào sản xuất, kinh doanh",
-          "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/pho-thong-doc-tin-dung-tang-155-dong-von-huong-vao-san-xuat-kinh-doanh-post1156314.vnp",
-          "observed_at": "2026-12-23T11:35:04+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "b0cf8a76008bb062",
-          "family": "policy",
-          "title": "Phó Thống đốc Phạm Tiến Dũng tham dự Diễn đàn “Pháp luật và người lao động: An toàn trong kỷ nguyên số” 01/12/2026",
-          "publisher": "Ngân hàng Nhà nước Việt Nam",
-          "source_url": "https://sbv.gov.vn/w/ph%C3%B3-th%E1%BB%91ng-%C4%91%E1%BB%91c%C2%A0ph%E1%BA%A1m-ti%E1%BA%BFn-d%C5%A9ng-tham-d%E1%BB%B1-di%E1%BB%85n-%C4%91%C3%A0n-ph%C3%A1p-lu%E1%BA%ADt-v%C3%A0-ng%C6%B0%E1%BB%9Di-lao-%C4%91%E1%BB%99ng-an-to%C3%A0n-trong-k%E1%BB%B7-nguy%C3%AAn-s%E1%BB%91-1",
-          "observed_at": "2026-12-03T07:16:57.342384+00:00",
-          "categories": [
-            "labor"
-          ],
-          "geography": [],
-          "quality": "candidate",
-          "origin": "official_headline_discovery",
-          "evidence_grade": "official_headline_discovery"
-        },
-        {
-          "id": "fe92a6878955f6ee",
-          "family": "policy",
-          "title": "Phó Thống đốc Phạm Tiến Dũng tham dự Diễn đàn “Pháp luật và người lao động: An toàn trong kỷ nguyên số” Mới",
-          "publisher": "Ngân hàng Nhà nước Việt Nam",
-          "source_url": "https://sbv.gov.vn/w/ph%C3%B3-th%E1%BB%91ng-%C4%91%E1%BB%91c%C2%A0ph%E1%BA%A1m-ti%E1%BA%BFn-d%C5%A9ng-tham-d%E1%BB%B1-di%E1%BB%85n-%C4%91%C3%A0n-ph%C3%A1p-lu%E1%BA%ADt-v%C3%A0-ng%C6%B0%E1%BB%9Di-lao-%C4%91%E1%BB%99ng-an-to%C3%A0n-trong-k%E1%BB%B7-nguy%C3%AAn-s%E1%BB%91-1",
-          "observed_at": "2026-12-02T02:25:39.108255+00:00",
-          "categories": [
-            "labor"
-          ],
-          "geography": [],
-          "quality": "candidate",
-          "origin": "official_headline_discovery",
-          "evidence_grade": "official_headline_discovery"
-        },
-        {
-          "id": "729bd6182510967c",
-          "family": "operating",
-          "title": "Phó Thống đốc Nguyễn Ngọc Cảnh: Tăng cường tính chủ động, linh hoạt trong quản lý dự trữ ngoại hối 07/10/2026",
-          "publisher": "Ngân hàng Nhà nước Việt Nam",
-          "source_url": "https://sbv.gov.vn/w/ph%C3%B3-th%E1%BB%91ng-%C4%91%E1%BB%91c-nguy%E1%BB%85n-ng%E1%BB%8Dc-c%E1%BA%A3nh-t%C4%83ng-c%C6%B0%E1%BB%9Dng-t%C3%ADnh-ch%E1%BB%A7-%C4%91%E1%BB%99ng-linh-ho%E1%BA%A1t-trong-qu%E1%BA%A3n-l%C3%BD-d%E1%BB%B1-tr%E1%BB%AF-ngo%E1%BA%A1i-h%E1%BB%91i-1",
-          "observed_at": "2026-10-08T06:03:04.579429+00:00",
-          "categories": [
-            "monetary"
-          ],
-          "geography": [],
-          "quality": "candidate",
-          "origin": "official_headline_discovery",
-          "evidence_grade": "official_headline_discovery"
-        },
-        {
-          "id": "8b2b50908f2e31ce",
-          "family": "operating",
-          "title": "Phó Thống đốc Nguyễn Ngọc Cảnh: Tăng cường tính chủ động, linh hoạt trong quản lý dự trữ ngoại hối Mới 07/10/2026",
-          "publisher": "Ngân hàng Nhà nước Việt Nam",
-          "source_url": "https://sbv.gov.vn/w/ph%C3%B3-th%E1%BB%91ng-%C4%91%E1%BB%91c-nguy%E1%BB%85n-ng%E1%BB%8Dc-c%E1%BA%A3nh-t%C4%83ng-c%C6%B0%E1%BB%9Dng-t%C3%ADnh-ch%E1%BB%A7-%C4%91%E1%BB%99ng-linh-ho%E1%BA%A1t-trong-qu%E1%BA%A3n-l%C3%BD-d%E1%BB%B1-tr%E1%BB%AF-ngo%E1%BA%A1i-h%E1%BB%91i-1",
-          "observed_at": "2026-10-07T23:04:51.988057+00:00",
-          "categories": [
-            "monetary"
-          ],
-          "geography": [],
-          "quality": "candidate",
-          "origin": "official_headline_discovery",
-          "evidence_grade": "official_headline_discovery"
-        },
-        {
-          "id": "7104f04729ab5ac3",
-          "family": "operating",
-          "title": "Phó Thống đốc Nguyễn Ngọc Cảnh: Tăng cường tính chủ động, linh hoạt trong quản lý dự trữ ngoại hối Mới",
-          "publisher": "Ngân hàng Nhà nước Việt Nam",
-          "source_url": "https://sbv.gov.vn/w/ph%C3%B3-th%E1%BB%91ng-%C4%91%E1%BB%91c-nguy%E1%BB%85n-ng%E1%BB%8Dc-c%E1%BA%A3nh-t%C4%83ng-c%C6%B0%E1%BB%9Dng-t%C3%ADnh-ch%E1%BB%A7-%C4%91%E1%BB%99ng-linh-ho%E1%BA%A1t-trong-qu%E1%BA%A3n-l%C3%BD-d%E1%BB%B1-tr%E1%BB%AF-ngo%E1%BA%A1i-h%E1%BB%91i-1",
-          "observed_at": "2026-10-07T13:22:15.098026+00:00",
-          "categories": [
-            "monetary"
-          ],
-          "geography": [],
-          "quality": "candidate",
-          "origin": "official_headline_discovery",
-          "evidence_grade": "official_headline_discovery"
-        }
-      ],
-      "investigation_questions": [
-        "Các bằng chứng này có thật sự độc lập hay chỉ là nhiều bài viết về cùng một sự kiện?",
-        "Entity này đang nhận lợi ích trực tiếp, chịu chi phí, hay chỉ xuất hiện cạnh dòng tiền lớn?",
-        "Có bằng chứng vận hành/CAPEX/khách hàng/doanh thu nào xác nhận câu chuyện không?",
-        "Nếu hiện chỉ là media discovery, nguồn primary nào cần mở để xác minh?",
-        "Điều gì phải xảy ra để thesis bị hạ cấp?",
-        "Người nhìn từ tài chính, kinh doanh, nghề nghiệp hoặc công nghệ có thể rút ra câu hỏi nghiên cứu nào khác nhau?"
-      ],
-      "do_not_infer": [
-        "convergence không đồng nghĩa cơ hội đầu tư",
-        "xuất hiện nhiều không đồng nghĩa được ưu ái hoặc chắc chắn hưởng lợi",
-        "media discovery không phải bằng chứng primary",
-        "auto-discovered entity chỉ là candidate tên tổ chức, không phải xác nhận pháp nhân",
-        "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
-        "procurement được giới hạn trọng số và không thể tự tạo high convergence"
-      ],
-      "official_headline_discovery_count": 5,
-      "verified_evidence_families": [],
-      "discovery_evidence_families": [
-        "capital",
-        "operating",
-        "policy"
-      ],
-      "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
-    },
-    {
-      "entity_id": "long_thanh_airport",
-      "label": "Cảng hàng không quốc tế Long Thành",
-      "entity_type": "strategic_project",
-      "entity_origin": "curated_registry",
-      "status": "discovery_convergence",
-      "convergence_score": 10,
-      "why_now": "Cảng hàng không quốc tế Long Thành đang xuất hiện trong nhiều loại câu chuyện kinh tế từ media discovery. Đây là tín hiệu 'đừng bỏ qua', nhưng chưa được nâng cấp cho tới khi có nguồn primary/official xác nhận.",
-      "evidence_families": [
-        "policy",
-        "project_execution"
-      ],
-      "independent_publishers": [
-        "Chính sách pháp luật - Chính phủ",
-        "Tuổi Trẻ Kinh doanh"
-      ],
-      "event_count": 4,
-      "primary_evidence_count": 0,
-      "media_evidence_count": 3,
-      "newest_evidence_age_days": 0,
-      "anomaly_flags": [
-        "policy_execution_alignment",
         "persistent_multi_period_attention"
       ],
       "theme_context": [
         {
-          "theme_id": "logistics_trade",
-          "label": "logistics_trade",
+          "theme_id": "data_infrastructure",
+          "label": "data_infrastructure",
           "score": null,
           "status": null
         }
@@ -2235,13 +2226,13 @@
       "regional_context": [],
       "evidence": [
         {
-          "id": "0e5aa5d42f25e064",
-          "event_signature": "b20140604ca640f5",
-          "family": "project_execution",
-          "title": "Sáng 25-12, Long Thành đón chuyến bay then chốt đo mức độ sẵn sàng, khoảng 200 lượt khách giả định",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/sang-25-12-long-thanh-don-chuyen-bay-then-chot-do-muc-do-san-sang-khoang-200-luot-khach-gia-dinh-100261224132421923.htm",
-          "observed_at": "2026-12-25T22:54:25.116518+00:00",
+          "id": "bd83631e043763a4",
+          "event_signature": "dbaa7a342bd9698e",
+          "family": "capital",
+          "title": "Ngành Ngân hàng trước trọng trách lớn trong năm tăng tốc, bứt phá 2027",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/nganh-ngan-hang-truoc-trong-trach-lon-trong-nam-tang-toc-but-pha-2027-post1156588.vnp",
+          "observed_at": "2026-12-24T16:53:49+00:00",
           "categories": [],
           "geography": [],
           "quality": "media_discovery",
@@ -2249,13 +2240,13 @@
           "evidence_grade": "media_discovery"
         },
         {
-          "id": "65f127150e574c9e",
-          "event_signature": "d35d407dcf3904a3",
-          "family": "project_execution",
-          "title": "Airbus A321 hoàn thành chuyến bay kiểm chứng hàng loạt quy trình ở sân bay Long Thành",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/airbus-a321-hoan-thanh-chuyen-bay-kiem-chung-hang-loat-quy-trinh-o-san-bay-long-thanh-100261225121509894.htm",
-          "observed_at": "2026-12-25T22:54:25.116518+00:00",
+          "id": "5ca4265cefedb689",
+          "event_signature": "64cc48ee9728bd3d",
+          "family": "capital",
+          "title": "Ngành Ngân hàng: 40 năm chuyển mình, kiến tạo động lực cho tăng trưởng kinh tế đất nước",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/nganh-ngan-hang-40-nam-chuyen-minh-kien-tao-dong-luc-cho-tang-truong-kinh-te-dat-nuoc-post1154627.vnp",
+          "observed_at": "2026-12-16T14:20:00+00:00",
           "categories": [],
           "geography": [],
           "quality": "media_discovery",
@@ -2263,32 +2254,16 @@
           "evidence_grade": "media_discovery"
         },
         {
-          "id": "41055cb6fe38640a",
-          "event_signature": "a07011a22a4b801d",
-          "family": "project_execution",
-          "title": "Khu kinh tế đặc biệt Long Thành sẽ kết nối với TP.HCM và các cảng biển ra sao?",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/khu-kinh-te-dac-biet-long-thanh-se-ket-noi-voi-tphcm-va-cac-cang-bien-ra-sao-100261221111442312.htm",
-          "observed_at": "2026-12-23T06:01:08.500547+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "e6dcd3748a139401",
+          "id": "08a9f056a6af4dc0",
           "family": "policy",
-          "title": "Quy định mức giá dịch vụ phục vụ hành khách tại Cảng hàng không quốc tế Long Thành",
-          "publisher": "Chính sách pháp luật - Chính phủ",
-          "source_url": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-muc-gia-dich-vu-phuc-vu-hanh-khach-tai-cang-hang-khong-quoc-te-long-thanh-119260929171329073.htm",
-          "observed_at": "2026-09-29T12:51:54.496115+00:00",
+          "title": "Thông cáo báo chí ban hành Thông tư quy định về an toàn, quản lý rủi ro và điều kiện triển khai đối với việc ứng dụng hệ thống trí tuệ nhân tạo trong ngành Ngân hàng (07/10/2026)",
+          "publisher": "Ngân hàng Nhà nước Việt Nam",
+          "source_url": "https://sbv.gov.vn/w/th%C3%B4ng-c%C3%A1o-b%C3%A1o-ch%C3%AD-ban-h%C3%A0nh-th%C3%B4ng-t%C6%B0-quy-%C4%91%E1%BB%8Bnh-v%E1%BB%81-an-to%C3%A0n-qu%E1%BA%A3n-l%C3%BD-r%E1%BB%A7i-ro-v%C3%A0-%C4%91i%E1%BB%81u-ki%E1%BB%87n-tri%E1%BB%83n-khai-%C4%91%E1%BB%91i-v%E1%BB%9Bi-vi%E1%BB%87c-",
+          "observed_at": "2026-10-07T13:22:15.098026+00:00",
           "categories": [
-            "logistics"
+            "data_ai"
           ],
-          "geography": [
-            "Đồng Nai"
-          ],
+          "geography": [],
           "quality": "candidate",
           "origin": "official_headline_discovery",
           "evidence_grade": "official_headline_discovery"
@@ -2313,8 +2288,8 @@
       "official_headline_discovery_count": 1,
       "verified_evidence_families": [],
       "discovery_evidence_families": [
-        "policy",
-        "project_execution"
+        "capital",
+        "policy"
       ],
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     }

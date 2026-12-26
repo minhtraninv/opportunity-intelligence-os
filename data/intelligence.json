@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T22:53:28.443017+00:00",
+    "generated_at": "2026-12-26T05:51:39.543874+00:00",
     "status": "active",
     "history_days": 118,
     "required_history_days": 14,
@@ -30,6 +30,17 @@
       "confidence": 92,
       "source_diversity_7d": 3,
       "explanation": "7 ngày gần nhất có 10 candidate events từ 3 nguồn; baseline quy đổi 7 ngày là 2.0."
+    },
+    {
+      "category": "infrastructure",
+      "recent_7d": 6,
+      "baseline_21d": 6,
+      "baseline_expected_7d": 2.0,
+      "delta_pct": 200,
+      "trend": "accelerating",
+      "confidence": 84,
+      "source_diversity_7d": 3,
+      "explanation": "7 ngày gần nhất có 6 candidate events từ 3 nguồn; baseline quy đổi 7 ngày là 2.0."
     },
     {
       "category": "policy",
@@ -76,32 +87,21 @@
       "explanation": "Tần suất candidate events giảm: 0 trong 7 ngày so với baseline 2.3."
     },
     {
-      "category": "infrastructure",
-      "recent_7d": 6,
-      "baseline_21d": 5,
-      "baseline_expected_7d": 1.7,
-      "delta_pct": null,
-      "trend": "insufficient_sample",
-      "confidence": 82,
-      "source_diversity_7d": 3,
-      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
-    },
-    {
-      "category": "logistics",
-      "recent_7d": 2,
-      "baseline_21d": 3,
-      "baseline_expected_7d": 1.0,
-      "delta_pct": null,
-      "trend": "insufficient_sample",
-      "confidence": 63,
-      "source_diversity_7d": 2,
-      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
-    },
-    {
       "category": "monetary",
       "recent_7d": 3,
       "baseline_21d": 5,
       "baseline_expected_7d": 1.7,
+      "delta_pct": null,
+      "trend": "insufficient_sample",
+      "confidence": 55,
+      "source_diversity_7d": 1,
+      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
+    },
+    {
+      "category": "logistics",
+      "recent_7d": 1,
+      "baseline_21d": 4,
+      "baseline_expected_7d": 1.3,
       "delta_pct": null,
       "trend": "insufficient_sample",
       "confidence": 55,
@@ -155,6 +155,24 @@
   ],
   "top_new_events": [
     {
+      "id": "0aca200566deb530",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Thủ tướng: Cả nước đã hoàn thành và khởi công hơn 4.000 km đường bộ cao tốc",
+      "url": "https://baochinhphu.vn/thu-tuong-ca-nuoc-da-hoan-thanh-va-khoi-cong-khoang-4000-km-duong-bo-cao-toc-102260305094450399.htm",
+      "categories": [
+        "infrastructure"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "infrastructure_delivery",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-26T05:51:39.543874+00:00"
+    },
+    {
       "id": "511d43ce3300b5ea",
       "source_id": "business-registry",
       "publisher": "Cổng ĐKKD Quốc gia",
@@ -172,7 +190,9 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-12-25T22:53:28.443017+00:00"
+      "first_seen_at": "2026-12-25T22:53:28.443017+00:00",
+      "collected_at": "2026-12-25T22:53:28.443017+00:00",
+      "last_seen_at": null
     },
     {
       "id": "9f5d1dcf42b2e9c1",
@@ -190,90 +210,8 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-25T22:53:28.443017+00:00"
-    },
-    {
-      "id": "791521302544807b",
-      "source_id": "business-registry",
-      "publisher": "Cổng ĐKKD Quốc gia",
-      "title": "Thống kê ngày 25/12/2026 về Đăng ký doanh nghiệp",
-      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
-      "categories": [
-        "sme"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "business_formation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [
-        2026
-      ],
-      "first_seen_at": "2026-12-24T22:53:33.556012+00:00",
-      "collected_at": "2026-12-24T22:53:33.556012+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "ca5020f3b85bc0be",
-      "source_id": "business-registry",
-      "publisher": "Cổng ĐKKD Quốc gia",
-      "title": "Top 4 ngành nghề kinh doanh ngày 25/12 về Đăng ký doanh nghiệp",
-      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
-      "categories": [
-        "sme"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "business_formation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-24T22:53:33.556012+00:00",
-      "collected_at": "2026-12-24T22:53:33.556012+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "4f9791a033db84db",
-      "source_id": "evn-system",
-      "publisher": "EVN - Vận hành hệ thống điện",
-      "title": "EVNSPC: Đẩy mạnh chuyển đổi số, lan tỏa tinh thần đổi mới sáng tạo theo Nghị quyết 57",
-      "url": "https://www.evn.com.vn/d/vi-VN/news/EVNSPC-Day-manh-chuyen-doi-so-lan-toa-tinh-than-doi-moi-sang-tao-theo-Nghi-quyet-57-60-3557-510825",
-      "categories": [
-        "data_ai"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "policy_regulation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-24T22:53:33.556012+00:00",
-      "collected_at": "2026-12-24T22:53:33.556012+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "ee4ce5e3ec94b435",
-      "source_id": "sbv",
-      "publisher": "Ngân hàng Nhà nước Việt Nam",
-      "title": "Ngân hàng Nhà nước Việt Nam tổ chức Hội thảo phổ biến quy định pháp luật về phòng, chống rửa tiền 22/12/2026",
-      "url": "https://sbv.gov.vn/w/ng%C3%A2n-h%C3%A0ng-nh%C3%A0-n%C6%B0%E1%BB%9Bc-vi%E1%BB%87t-nam-t%E1%BB%95-ch%E1%BB%A9c-h%E1%BB%99i-th%E1%BA%A3o-ph%E1%BB%95-bi%E1%BA%BFn-quy-%C4%91%E1%BB%8Bnh-ph%C3%A1p-lu%E1%BA%ADt-v%E1%BB%81-ph%C3%B2ng-ch%E1%BB%91ng-r%E1%BB%ADa-ti%E1%BB%81n",
-      "categories": [
-        "monetary"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "policy_regulation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [
-        2026
-      ],
-      "first_seen_at": "2026-12-24T22:53:33.556012+00:00",
-      "collected_at": "2026-12-24T22:53:33.556012+00:00",
+      "first_seen_at": "2026-12-25T22:53:28.443017+00:00",
+      "collected_at": "2026-12-25T22:53:28.443017+00:00",
       "last_seen_at": null
     }
   ],
@@ -281,8 +219,8 @@
     "policy_regulation": 23,
     "business_formation": 14,
     "hiring": 6,
-    "market_data": 5,
-    "infrastructure_delivery": 2,
+    "market_data": 4,
+    "infrastructure_delivery": 3,
     "procurement": 1
   },
   "geographies_7d": {
@@ -291,9 +229,9 @@
     "Cao Bằng": 1
   },
   "coverage": {
-    "historical_events": 1795,
-    "candidate_events": 740,
-    "reference_events": 1050,
+    "historical_events": 1801,
+    "candidate_events": 741,
+    "reference_events": 1055,
     "unique_candidate_sources": 7,
     "source_errors_last_run": 1
   },
