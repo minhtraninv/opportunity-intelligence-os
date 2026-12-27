@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T05:43:34.356389+00:00",
+    "generated_at": "2026-12-27T13:15:06.558174+00:00",
     "status": "active",
-    "history_days": 119,
+    "history_days": 120,
     "required_history_days": 14,
     "recent_window_days": 7,
     "baseline_window_days": 21,
@@ -22,32 +22,32 @@
     },
     {
       "category": "construction",
-      "recent_7d": 9,
-      "baseline_21d": 13,
-      "baseline_expected_7d": 4.3,
-      "delta_pct": 108,
+      "recent_7d": 7,
+      "baseline_21d": 14,
+      "baseline_expected_7d": 4.7,
+      "delta_pct": 50,
       "trend": "accelerating",
       "confidence": 93,
       "source_diversity_7d": 2,
-      "explanation": "7 ngày gần nhất có 9 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 4.3."
+      "explanation": "7 ngày gần nhất có 7 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 4.7."
     },
     {
       "category": "infrastructure",
-      "recent_7d": 5,
+      "recent_7d": 7,
       "baseline_21d": 7,
       "baseline_expected_7d": 2.3,
-      "delta_pct": 114,
+      "delta_pct": 200,
       "trend": "accelerating",
-      "confidence": 84,
+      "confidence": 88,
       "source_diversity_7d": 3,
-      "explanation": "7 ngày gần nhất có 5 candidate events từ 3 nguồn; baseline quy đổi 7 ngày là 2.3."
+      "explanation": "7 ngày gần nhất có 7 candidate events từ 3 nguồn; baseline quy đổi 7 ngày là 2.3."
     },
     {
       "category": "labor",
-      "recent_7d": 9,
+      "recent_7d": 11,
       "baseline_21d": 30,
       "baseline_expected_7d": 10.0,
-      "delta_pct": -10,
+      "delta_pct": 10,
       "trend": "stable",
       "confidence": 100,
       "source_diversity_7d": 3,
@@ -98,6 +98,17 @@
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
+      "category": "logistics",
+      "recent_7d": 1,
+      "baseline_21d": 5,
+      "baseline_expected_7d": 1.7,
+      "delta_pct": null,
+      "trend": "insufficient_sample",
+      "confidence": 55,
+      "source_diversity_7d": 1,
+      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
+    },
+    {
       "category": "data_ai",
       "recent_7d": 1,
       "baseline_21d": 2,
@@ -106,17 +117,6 @@
       "trend": "insufficient_sample",
       "confidence": 53,
       "source_diversity_7d": 1,
-      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
-    },
-    {
-      "category": "logistics",
-      "recent_7d": 0,
-      "baseline_21d": 5,
-      "baseline_expected_7d": 1.7,
-      "delta_pct": null,
-      "trend": "insufficient_sample",
-      "confidence": 50,
-      "source_diversity_7d": 0,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
@@ -155,6 +155,83 @@
   ],
   "top_new_events": [
     {
+      "id": "31faf01d50167acb",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Phó Thủ tướng Thường trực Phạm Gia Túc dự lễ khởi công kho cảng LNG lớn nhất cả nước",
+      "url": "https://baochinhphu.vn/pho-thu-tuong-thuong-truc-pham-gia-tuc-du-le-khoi-cong-kho-cang-lng-lon-nhat-ca-nuoc-102261227162353903.htm",
+      "categories": [
+        "infrastructure",
+        "logistics"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "infrastructure_delivery",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-27T13:15:06.558174+00:00"
+    },
+    {
+      "id": "692919260423f07f",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Đại tướng Phan Văn Giang dự lễ khánh thành các công trình trọng điểm tại Thái Nguyên",
+      "url": "https://baochinhphu.vn/dai-tuong-phan-van-giang-du-le-khanh-thanh-cac-cong-trinh-trong-diem-tai-thai-nguyen-102261227153247538.htm",
+      "categories": [
+        "infrastructure"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "infrastructure_delivery",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [
+        "Thái Nguyên"
+      ],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-27T13:15:06.558174+00:00"
+    },
+    {
+      "id": "67cdb5b02967a05d",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Kết luận số 150-KL/TW: Chỉ đạo mới nhất về phương án biên chế; vị trí việc làm; tinh gọn bộ máy, sắp xếp đơn vị sự nghiệp...",
+      "url": "https://xaydungchinhsach.chinhphu.vn/ket-luan-so-150-kl-tw-chi-dao-moi-nhat-ve-phuong-an-bien-che-vi-tri-viec-lam-tinh-gon-bo-may-sap-xep-don-vi-su-nghiep-119261227201018504.htm",
+      "categories": [
+        "labor"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "hiring",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-27T13:15:06.558174+00:00"
+    },
+    {
+      "id": "87b23f9daff6f7e6",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Toàn văn BỘ LUẬT LAO ĐỘNG: Văn bản hợp nhất số 221/2026/VBHN-LQ-VPQH",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-bo-luat-lao-dong-van-ban-hop-nhat-so-221-2026-vbhn-lq-vpqh-119261227193651741.htm",
+      "categories": [
+        "labor"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2026
+      ],
+      "first_seen_at": "2026-12-27T13:15:06.558174+00:00"
+    },
+    {
       "id": "ca0ee64c18effea0",
       "source_id": "gov-policy",
       "publisher": "Chính sách pháp luật - Chính phủ",
@@ -171,7 +248,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-27T05:43:34.356389+00:00"
+      "first_seen_at": "2026-12-27T05:43:34.356389+00:00",
+      "collected_at": "2026-12-27T05:43:34.356389+00:00",
+      "last_seen_at": null
     },
     {
       "id": "885ec7c5d60d97f2",
@@ -214,106 +293,25 @@
       "first_seen_at": "2026-12-26T21:48:38.592807+00:00",
       "collected_at": "2026-12-26T21:48:38.592807+00:00",
       "last_seen_at": null
-    },
-    {
-      "id": "9f9f7c22fd8a5f01",
-      "source_id": "gov",
-      "publisher": "Báo Chính phủ",
-      "title": "Quy định mới về thẩm quyền cấp giấy chứng nhận huấn luyện kỹ thuật an toàn vật liệu nổ công nghiệp, tiền chất thuốc nổ",
-      "url": "https://baochinhphu.vn/quy-dinh-moi-ve-tham-quyen-cap-giay-chung-nhan-huan-luyen-ky-thuat-an-toan-vat-lieu-no-cong-nghiep-tien-chat-thuoc-no-102261226171047913.htm",
-      "categories": [
-        "fdi_industrial"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "policy_regulation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-26T13:00:13.872077+00:00",
-      "collected_at": "2026-12-26T13:00:13.872077+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "ea7a29294f45899e",
-      "source_id": "gov",
-      "publisher": "Báo Chính phủ",
-      "title": "Kế hoạch triển khai thi hành Luật sửa đổi, bổ sung một số điều của Luật Điện lực",
-      "url": "https://baochinhphu.vn/ke-hoach-trien-khai-thi-hanh-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-dien-luc-102261226153116179.htm",
-      "categories": [
-        "energy"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "policy_regulation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-26T13:00:13.872077+00:00",
-      "collected_at": "2026-12-26T13:00:13.872077+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "2edb1e2b82478c1d",
-      "source_id": "evn-invest",
-      "publisher": "EVN - Đầu tư xây dựng",
-      "title": "Đóng điện Trạm biến áp 220kV Châu Thành và đường dây đấu nối, tăng cường năng lực cung cấp điện cho tỉnh An Giang",
-      "url": "https://www.evn.com.vn/d/vi-VN/news/Dong-dien-Tram-bien-ap-220kV-Chau-Thanh-va-duong-day-dau-noi-tang-cuong-nang-luc-cung-cap-dien-cho-tinh-An-Giang-60-13-510770",
-      "categories": [
-        "energy"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "market_data",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [
-        "An Giang"
-      ],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-26T13:00:13.872077+00:00",
-      "collected_at": "2026-12-26T13:00:13.872077+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "0aca200566deb530",
-      "source_id": "gov",
-      "publisher": "Báo Chính phủ",
-      "title": "Thủ tướng: Cả nước đã hoàn thành và khởi công hơn 4.000 km đường bộ cao tốc",
-      "url": "https://baochinhphu.vn/thu-tuong-ca-nuoc-da-hoan-thanh-va-khoi-cong-khoang-4000-km-duong-bo-cao-toc-102260305094450399.htm",
-      "categories": [
-        "infrastructure"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "infrastructure_delivery",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-26T05:51:39.543874+00:00",
-      "collected_at": "2026-12-26T05:51:39.543874+00:00",
-      "last_seen_at": null
     }
   ],
   "event_types_7d": {
-    "policy_regulation": 25,
+    "policy_regulation": 24,
     "business_formation": 14,
-    "hiring": 7,
+    "hiring": 8,
     "market_data": 5,
-    "infrastructure_delivery": 2
+    "infrastructure_delivery": 4
   },
   "geographies_7d": {
+    "Thái Nguyên": 1,
     "An Giang": 1,
     "Thanh Hóa": 1,
     "Tây Ninh": 1
   },
   "coverage": {
-    "historical_events": 1811,
-    "candidate_events": 747,
-    "reference_events": 1059,
+    "historical_events": 1818,
+    "candidate_events": 751,
+    "reference_events": 1062,
     "unique_candidate_sources": 7,
     "source_errors_last_run": 1
   },
