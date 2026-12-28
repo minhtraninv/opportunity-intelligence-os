@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T06:28:59.657760+00:00",
+    "generated_at": "2026-12-28T22:27:00.955432+00:00",
     "status": "active",
-    "history_days": 120,
+    "history_days": 121,
     "required_history_days": 14,
     "recent_window_days": 7,
     "baseline_window_days": 21,
@@ -11,14 +11,14 @@
   "category_changes": [
     {
       "category": "energy",
-      "recent_7d": 12,
+      "recent_7d": 11,
       "baseline_21d": 6,
       "baseline_expected_7d": 2.0,
-      "delta_pct": 500,
+      "delta_pct": 450,
       "trend": "accelerating",
-      "confidence": 96,
+      "confidence": 94,
       "source_diversity_7d": 3,
-      "explanation": "7 ngày gần nhất có 12 candidate events từ 3 nguồn; baseline quy đổi 7 ngày là 2.0."
+      "explanation": "7 ngày gần nhất có 11 candidate events từ 3 nguồn; baseline quy đổi 7 ngày là 2.0."
     },
     {
       "category": "infrastructure",
@@ -32,11 +32,22 @@
       "explanation": "7 ngày gần nhất có 7 candidate events từ 3 nguồn; baseline quy đổi 7 ngày là 2.3."
     },
     {
+      "category": "sme",
+      "recent_7d": 18,
+      "baseline_21d": 46,
+      "baseline_expected_7d": 15.3,
+      "delta_pct": 17,
+      "trend": "stable",
+      "confidence": 93,
+      "source_diversity_7d": 2,
+      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
+    },
+    {
       "category": "labor",
-      "recent_7d": 12,
+      "recent_7d": 11,
       "baseline_21d": 31,
       "baseline_expected_7d": 10.3,
-      "delta_pct": 16,
+      "delta_pct": 6,
       "trend": "stable",
       "confidence": 93,
       "source_diversity_7d": 2,
@@ -44,21 +55,21 @@
     },
     {
       "category": "construction",
-      "recent_7d": 6,
+      "recent_7d": 5,
       "baseline_21d": 15,
       "baseline_expected_7d": 5.0,
-      "delta_pct": 20,
+      "delta_pct": 0,
       "trend": "stable",
       "confidence": 93,
       "source_diversity_7d": 2,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
-      "category": "sme",
-      "recent_7d": 15,
-      "baseline_21d": 47,
-      "baseline_expected_7d": 15.7,
-      "delta_pct": -4,
+      "category": "policy",
+      "recent_7d": 2,
+      "baseline_21d": 8,
+      "baseline_expected_7d": 2.7,
+      "delta_pct": -25,
       "trend": "stable",
       "confidence": 55,
       "source_diversity_7d": 1,
@@ -74,17 +85,6 @@
       "confidence": 55,
       "source_diversity_7d": 1,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
-    },
-    {
-      "category": "policy",
-      "recent_7d": 5,
-      "baseline_21d": 5,
-      "baseline_expected_7d": 1.7,
-      "delta_pct": null,
-      "trend": "insufficient_sample",
-      "confidence": 55,
-      "source_diversity_7d": 1,
-      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
       "category": "monetary",
@@ -111,11 +111,11 @@
     {
       "category": "data_ai",
       "recent_7d": 1,
-      "baseline_21d": 2,
-      "baseline_expected_7d": 0.7,
+      "baseline_21d": 0,
+      "baseline_expected_7d": 0.0,
       "delta_pct": null,
       "trend": "insufficient_sample",
-      "confidence": 53,
+      "confidence": 49,
       "source_diversity_7d": 1,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
@@ -155,6 +155,64 @@
   ],
   "top_new_events": [
     {
+      "id": "78019373ac1c549a",
+      "source_id": "business-registry",
+      "publisher": "Cổng ĐKKD Quốc gia",
+      "title": "Thống kê ngày 29/12/2026 về Đăng ký doanh nghiệp",
+      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
+      "categories": [
+        "sme"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "business_formation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2026
+      ],
+      "first_seen_at": "2026-12-28T22:27:00.955432+00:00"
+    },
+    {
+      "id": "29be5e40134c667c",
+      "source_id": "business-registry",
+      "publisher": "Cổng ĐKKD Quốc gia",
+      "title": "Top 4 ngành nghề kinh doanh ngày 29/12 về Đăng ký doanh nghiệp",
+      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
+      "categories": [
+        "sme"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "business_formation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-28T22:27:00.955432+00:00"
+    },
+    {
+      "id": "d107f272482413b8",
+      "source_id": "sbv",
+      "publisher": "Ngân hàng Nhà nước Việt Nam",
+      "title": "Bản tổng hợp ý kiến, tiếp thu, giải trình ý kiến góp ý của cơ quan bộ, ngành về dự thảo Thông tư quy định công tác khóa sổ kế toán năm của NHNN do Thống đốc NHNN ban hành (28/12/2026)",
+      "url": "https://sbv.gov.vn/w/b%E1%BA%A3n-t%E1%BB%95ng-h%E1%BB%A3p-%C3%BD-ki%E1%BA%BFn-ti%E1%BA%BFp-thu-gi%E1%BA%A3i-tr%C3%ACnh-%C3%BD-ki%E1%BA%BFn-g%C3%B3p-%C3%BD-c%E1%BB%A7a-c%C6%A1-quan-b%E1%BB%99-ng%C3%A0nh-v%E1%BB%81-d%E1%BB%B1-th%E1%BA%A3o-th%C3%B4ng-t%C6%B0-quy-%C4%91%E1%BB%8Bn",
+      "categories": [
+        "sme"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2026
+      ],
+      "first_seen_at": "2026-12-28T22:27:00.955432+00:00"
+    },
+    {
       "id": "464741b739a6bce5",
       "source_id": "gov-policy",
       "publisher": "Chính sách pháp luật - Chính phủ",
@@ -170,7 +228,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-28T06:28:59.657760+00:00"
+      "first_seen_at": "2026-12-28T06:28:59.657760+00:00",
+      "collected_at": "2026-12-28T06:28:59.657760+00:00",
+      "last_seen_at": null
     },
     {
       "id": "cf2d7a4a6738827f",
@@ -188,140 +248,15 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-28T06:28:59.657760+00:00"
-    },
-    {
-      "id": "3a3a8e6347af2f18",
-      "source_id": "business-registry",
-      "publisher": "Cổng ĐKKD Quốc gia",
-      "title": "Thống kê ngày 28/12/2026 về Đăng ký doanh nghiệp",
-      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
-      "categories": [
-        "sme"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "business_formation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [
-        2026
-      ],
-      "first_seen_at": "2026-12-27T22:15:28.338689+00:00",
-      "collected_at": "2026-12-27T22:15:28.338689+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "e9764e3558db393f",
-      "source_id": "business-registry",
-      "publisher": "Cổng ĐKKD Quốc gia",
-      "title": "Top 4 ngành nghề kinh doanh ngày 28/12 về Đăng ký doanh nghiệp",
-      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
-      "categories": [
-        "sme"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "business_formation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-27T22:15:28.338689+00:00",
-      "collected_at": "2026-12-27T22:15:28.338689+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "31faf01d50167acb",
-      "source_id": "gov",
-      "publisher": "Báo Chính phủ",
-      "title": "Phó Thủ tướng Thường trực Phạm Gia Túc dự lễ khởi công kho cảng LNG lớn nhất cả nước",
-      "url": "https://baochinhphu.vn/pho-thu-tuong-thuong-truc-pham-gia-tuc-du-le-khoi-cong-kho-cang-lng-lon-nhat-ca-nuoc-102261227162353903.htm",
-      "categories": [
-        "infrastructure",
-        "logistics"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "infrastructure_delivery",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-27T13:15:06.558174+00:00",
-      "collected_at": "2026-12-27T13:15:06.558174+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "692919260423f07f",
-      "source_id": "gov",
-      "publisher": "Báo Chính phủ",
-      "title": "Đại tướng Phan Văn Giang dự lễ khánh thành các công trình trọng điểm tại Thái Nguyên",
-      "url": "https://baochinhphu.vn/dai-tuong-phan-van-giang-du-le-khanh-thanh-cac-cong-trinh-trong-diem-tai-thai-nguyen-102261227153247538.htm",
-      "categories": [
-        "infrastructure"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "infrastructure_delivery",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [
-        "Thái Nguyên"
-      ],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-27T13:15:06.558174+00:00",
-      "collected_at": "2026-12-27T13:15:06.558174+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "67cdb5b02967a05d",
-      "source_id": "gov-policy",
-      "publisher": "Chính sách pháp luật - Chính phủ",
-      "title": "Kết luận số 150-KL/TW: Chỉ đạo mới nhất về phương án biên chế; vị trí việc làm; tinh gọn bộ máy, sắp xếp đơn vị sự nghiệp...",
-      "url": "https://xaydungchinhsach.chinhphu.vn/ket-luan-so-150-kl-tw-chi-dao-moi-nhat-ve-phuong-an-bien-che-vi-tri-viec-lam-tinh-gon-bo-may-sap-xep-don-vi-su-nghiep-119261227201018504.htm",
-      "categories": [
-        "labor"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "hiring",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-27T13:15:06.558174+00:00",
-      "collected_at": "2026-12-27T13:15:06.558174+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "87b23f9daff6f7e6",
-      "source_id": "gov-policy",
-      "publisher": "Chính sách pháp luật - Chính phủ",
-      "title": "Toàn văn BỘ LUẬT LAO ĐỘNG: Văn bản hợp nhất số 221/2026/VBHN-LQ-VPQH",
-      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-bo-luat-lao-dong-van-ban-hop-nhat-so-221-2026-vbhn-lq-vpqh-119261227193651741.htm",
-      "categories": [
-        "labor"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "policy_regulation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [
-        2026
-      ],
-      "first_seen_at": "2026-12-27T13:15:06.558174+00:00",
-      "collected_at": "2026-12-27T13:15:06.558174+00:00",
+      "first_seen_at": "2026-12-28T06:28:59.657760+00:00",
+      "collected_at": "2026-12-28T06:28:59.657760+00:00",
       "last_seen_at": null
     }
   ],
   "event_types_7d": {
-    "policy_regulation": 25,
-    "business_formation": 14,
-    "hiring": 7,
+    "policy_regulation": 22,
+    "business_formation": 16,
+    "hiring": 6,
     "market_data": 5,
     "infrastructure_delivery": 4
   },
@@ -332,9 +267,9 @@
     "Tây Ninh": 1
   },
   "coverage": {
-    "historical_events": 1822,
-    "candidate_events": 755,
-    "reference_events": 1062,
+    "historical_events": 1837,
+    "candidate_events": 758,
+    "reference_events": 1074,
     "unique_candidate_sources": 7,
     "source_errors_last_run": 1
   },
