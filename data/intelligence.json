@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T22:15:28.338689+00:00",
+    "generated_at": "2026-12-28T06:28:59.657760+00:00",
     "status": "active",
     "history_days": 120,
     "required_history_days": 14,
@@ -21,17 +21,6 @@
       "explanation": "7 ngày gần nhất có 12 candidate events từ 3 nguồn; baseline quy đổi 7 ngày là 2.0."
     },
     {
-      "category": "construction",
-      "recent_7d": 7,
-      "baseline_21d": 14,
-      "baseline_expected_7d": 4.7,
-      "delta_pct": 50,
-      "trend": "accelerating",
-      "confidence": 93,
-      "source_diversity_7d": 2,
-      "explanation": "7 ngày gần nhất có 7 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 4.7."
-    },
-    {
       "category": "infrastructure",
       "recent_7d": 7,
       "baseline_21d": 7,
@@ -44,13 +33,24 @@
     },
     {
       "category": "labor",
-      "recent_7d": 11,
-      "baseline_21d": 30,
-      "baseline_expected_7d": 10.0,
-      "delta_pct": 10,
+      "recent_7d": 12,
+      "baseline_21d": 31,
+      "baseline_expected_7d": 10.3,
+      "delta_pct": 16,
       "trend": "stable",
-      "confidence": 100,
-      "source_diversity_7d": 3,
+      "confidence": 93,
+      "source_diversity_7d": 2,
+      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
+    },
+    {
+      "category": "construction",
+      "recent_7d": 6,
+      "baseline_21d": 15,
+      "baseline_expected_7d": 5.0,
+      "delta_pct": 20,
+      "trend": "stable",
+      "confidence": 93,
+      "source_diversity_7d": 2,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
@@ -155,6 +155,42 @@
   ],
   "top_new_events": [
     {
+      "id": "464741b739a6bce5",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Chi tiết Quy định về TIỀN LƯƠNG, THƯỞNG của người lao động",
+      "url": "https://xaydungchinhsach.chinhphu.vn/chi-tiet-quy-dinh-ve-tien-luong-thuong-cua-nguoi-lao-dong-119261228093646261.htm",
+      "categories": [
+        "labor"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-28T06:28:59.657760+00:00"
+    },
+    {
+      "id": "cf2d7a4a6738827f",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Chi tiết quy định về thời gian nghỉ ngơi, nghỉ lễ, nghỉ tết... của người lao động",
+      "url": "https://xaydungchinhsach.chinhphu.vn/chi-tiet-quy-dinh-ve-thoi-gian-nghi-ngoi-nghi-le-nghi-tet-cua-nguoi-lao-dong-119261228085248288.htm",
+      "categories": [
+        "labor"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-28T06:28:59.657760+00:00"
+    },
+    {
       "id": "3a3a8e6347af2f18",
       "source_id": "business-registry",
       "publisher": "Cổng ĐKKD Quốc gia",
@@ -172,7 +208,9 @@
       "mentioned_years": [
         2026
       ],
-      "first_seen_at": "2026-12-27T22:15:28.338689+00:00"
+      "first_seen_at": "2026-12-27T22:15:28.338689+00:00",
+      "collected_at": "2026-12-27T22:15:28.338689+00:00",
+      "last_seen_at": null
     },
     {
       "id": "e9764e3558db393f",
@@ -190,7 +228,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-27T22:15:28.338689+00:00"
+      "first_seen_at": "2026-12-27T22:15:28.338689+00:00",
+      "collected_at": "2026-12-27T22:15:28.338689+00:00",
+      "last_seen_at": null
     },
     {
       "id": "31faf01d50167acb",
@@ -276,33 +316,12 @@
       "first_seen_at": "2026-12-27T13:15:06.558174+00:00",
       "collected_at": "2026-12-27T13:15:06.558174+00:00",
       "last_seen_at": null
-    },
-    {
-      "id": "ca0ee64c18effea0",
-      "source_id": "gov-policy",
-      "publisher": "Chính sách pháp luật - Chính phủ",
-      "title": "Tiếp tục tinh gọn bộ máy, sắp xếp đơn vị sự nghiệp; xây dựng lộ trình cải cách tiền lương, chuẩn hóa vị trí việc làm",
-      "url": "https://xaydungchinhsach.chinhphu.vn/tiep-tuc-tinh-gon-to-chuc-bo-may-sap-xep-don-vi-su-nghiep-xay-dung-lo-trinh-cai-cach-tien-luong-119261225085405693.htm",
-      "categories": [
-        "construction",
-        "labor"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "hiring",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-27T05:43:34.356389+00:00",
-      "collected_at": "2026-12-27T05:43:34.356389+00:00",
-      "last_seen_at": null
     }
   ],
   "event_types_7d": {
-    "policy_regulation": 24,
+    "policy_regulation": 25,
     "business_formation": 14,
-    "hiring": 8,
+    "hiring": 7,
     "market_data": 5,
     "infrastructure_delivery": 4
   },
@@ -313,8 +332,8 @@
     "Tây Ninh": 1
   },
   "coverage": {
-    "historical_events": 1820,
-    "candidate_events": 753,
+    "historical_events": 1822,
+    "candidate_events": 755,
     "reference_events": 1062,
     "unique_candidate_sources": 7,
     "source_errors_last_run": 1
