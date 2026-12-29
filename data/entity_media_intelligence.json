@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "2.7.0",
-    "generated_at": "2026-12-28T22:28:11.941771+00:00",
+    "generated_at": "2026-12-29T07:05:39.977216+00:00",
     "mode": "open_world_economic_entity_discovery",
     "principle": "known_registry_normalizes_aliases_but_unknown_entities_can_enter_as_conservative_candidates",
     "trust_patch": "3.0.1"
@@ -9,9 +9,9 @@
   "coverage": {
     "sources": 4,
     "healthy_sources": 4,
-    "recent_events": 608,
-    "entities_seen_recently": 216,
-    "auto_discovered_entities": 205,
+    "recent_events": 613,
+    "entities_seen_recently": 217,
+    "auto_discovered_entities": 206,
     "history_events": 2000
   },
   "source_health": [
@@ -19,28 +19,28 @@
       "source_id": "vnexpress-business",
       "publisher": "VnExpress Kinh doanh",
       "status": "ok",
-      "items_this_run": 5,
+      "items_this_run": 2,
       "error": null
     },
     {
       "source_id": "tuoitre-business",
       "publisher": "Tuổi Trẻ Kinh doanh",
       "status": "ok",
-      "items_this_run": 3,
+      "items_this_run": 2,
       "error": null
     },
     {
       "source_id": "thanhnien-economy",
       "publisher": "Thanh Niên Kinh tế",
       "status": "ok",
-      "items_this_run": 9,
+      "items_this_run": 7,
       "error": null
     },
     {
       "source_id": "vietnamplus-economy",
       "publisher": "VietnamPlus Kinh tế",
       "status": "ok",
-      "items_this_run": 12,
+      "items_this_run": 11,
       "error": null
     }
   ],
@@ -54,11 +54,11 @@
       "recent_events": 23
     },
     {
-      "entity_id": "evn_power_system",
-      "recent_events": 17
+      "entity_id": "auto-quảng-ninh-3ed973db",
+      "recent_events": 18
     },
     {
-      "entity_id": "auto-quảng-ninh-3ed973db",
+      "entity_id": "evn_power_system",
       "recent_events": 17
     },
     {
@@ -94,6 +94,10 @@
       "recent_events": 11
     },
     {
+      "entity_id": "auto-techcombank-8fecbacf",
+      "recent_events": 10
+    },
+    {
       "entity_id": "auto-quảng-trị-3b0b65db",
       "recent_events": 10
     },
@@ -103,10 +107,6 @@
     },
     {
       "entity_id": "auto-an-giang-95ec7d95",
-      "recent_events": 9
-    },
-    {
-      "entity_id": "auto-techcombank-8fecbacf",
       "recent_events": 9
     },
     {
@@ -136,6 +136,10 @@
     {
       "entity_id": "auto-đồng-tháp-0bfc24e9",
       "recent_events": 6
+    },
+    {
+      "entity_id": "auto-gia-lai-f5d3ac1a",
+      "recent_events": 5
     },
     {
       "entity_id": "auto-cần-thơ-4ffa3dff",
@@ -182,11 +186,11 @@
       "recent_events": 5
     },
     {
-      "entity_id": "auto-sacombank-5192412f",
+      "entity_id": "auto-đồng-usd-6d89ffad",
       "recent_events": 4
     },
     {
-      "entity_id": "auto-gia-lai-f5d3ac1a",
+      "entity_id": "auto-sacombank-5192412f",
       "recent_events": 4
     },
     {
@@ -219,10 +223,6 @@
     },
     {
       "entity_id": "auto-techcom-life-7792039c",
-      "recent_events": 3
-    },
-    {
-      "entity_id": "auto-đồng-usd-6d89ffad",
       "recent_events": 3
     },
     {
@@ -408,6 +408,10 @@
     {
       "entity_id": "auto-vietravel-airlines-422e5334",
       "recent_events": 2
+    },
+    {
+      "entity_id": "auto-scex-7af7c46d",
+      "recent_events": 1
     },
     {
       "entity_id": "auto-phú-quốc-c360b41a",
@@ -939,7 +943,7 @@
       "aliases": [
         "Quảng Ninh"
       ],
-      "recent_events": 17,
+      "recent_events": 18,
       "families": [
         "operating",
         "project_execution",
@@ -1096,7 +1100,7 @@
       "aliases": [
         "Techcombank"
       ],
-      "recent_events": 9,
+      "recent_events": 10,
       "families": [
         "capital",
         "project_execution",
@@ -1468,6 +1472,25 @@
       "suppression_reason": null
     },
     {
+      "id": "auto-gia-lai-f5d3ac1a",
+      "label": "Gia Lai",
+      "entity_type": "location",
+      "aliases": [
+        "Gia Lai"
+      ],
+      "recent_events": 5,
+      "families": [
+        "project_execution"
+      ],
+      "publishers": [
+        "Tuổi Trẻ Kinh doanh",
+        "VietnamPlus Kinh tế"
+      ],
+      "candidate_status": "needs_repeat_or_primary_verification",
+      "eligible_for_entity_convergence": false,
+      "suppression_reason": "geography_belongs_in_regional_radar"
+    },
+    {
       "id": "auto-shb-9a3f1ca9",
       "label": "SHB",
       "entity_type": "organization_candidate",
@@ -1532,6 +1555,26 @@
       "suppression_reason": null
     },
     {
+      "id": "auto-đồng-usd-6d89ffad",
+      "label": "Đồng USD",
+      "entity_type": "organization_candidate",
+      "aliases": [
+        "Đồng USD"
+      ],
+      "recent_events": 4,
+      "families": [
+        "labor",
+        "operating",
+        "policy"
+      ],
+      "publishers": [
+        "VietnamPlus Kinh tế"
+      ],
+      "candidate_status": "needs_repeat_or_primary_verification",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
       "id": "auto-lâm-đồng-2efb3e17",
       "label": "Lâm Đồng",
       "entity_type": "location",
@@ -1570,25 +1613,6 @@
       "candidate_status": "needs_repeat_or_primary_verification",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
-    },
-    {
-      "id": "auto-gia-lai-f5d3ac1a",
-      "label": "Gia Lai",
-      "entity_type": "location",
-      "aliases": [
-        "Gia Lai"
-      ],
-      "recent_events": 4,
-      "families": [
-        "project_execution"
-      ],
-      "publishers": [
-        "Tuổi Trẻ Kinh doanh",
-        "VietnamPlus Kinh tế"
-      ],
-      "candidate_status": "needs_repeat_or_primary_verification",
-      "eligible_for_entity_convergence": false,
-      "suppression_reason": "geography_belongs_in_regional_radar"
     },
     {
       "id": "auto-thái-lan-1ebf1586",
@@ -1869,25 +1893,6 @@
       ],
       "publishers": [
         "Tuổi Trẻ Kinh doanh",
-        "VietnamPlus Kinh tế"
-      ],
-      "candidate_status": "needs_repeat_or_primary_verification",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
-    },
-    {
-      "id": "auto-đồng-usd-6d89ffad",
-      "label": "Đồng USD",
-      "entity_type": "organization_candidate",
-      "aliases": [
-        "Đồng USD"
-      ],
-      "recent_events": 3,
-      "families": [
-        "labor",
-        "operating"
-      ],
-      "publishers": [
         "VietnamPlus Kinh tế"
       ],
       "candidate_status": "needs_repeat_or_primary_verification",
@@ -2538,6 +2543,24 @@
       "suppression_reason": null
     },
     {
+      "id": "auto-scex-7af7c46d",
+      "label": "SCEX",
+      "entity_type": "organization_candidate",
+      "aliases": [
+        "SCEX"
+      ],
+      "recent_events": 1,
+      "families": [
+        "policy"
+      ],
+      "publishers": [
+        "Thanh Niên Kinh tế"
+      ],
+      "candidate_status": "needs_repeat_or_primary_verification",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
       "id": "auto-phú-quốc-c360b41a",
       "label": "Phú Quốc",
       "entity_type": "organization_candidate",
@@ -2860,27 +2883,142 @@
       "candidate_status": "needs_repeat_or_primary_verification",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
-    },
-    {
-      "id": "auto-anh-phạm-minh-phát-d157aeed",
-      "label": "Anh Phạm Minh Phát",
-      "entity_type": "organization_candidate",
-      "aliases": [
-        "Anh Phạm Minh Phát"
-      ],
-      "recent_events": 1,
-      "families": [
-        "policy"
-      ],
-      "publishers": [
-        "Tuổi Trẻ Kinh doanh"
-      ],
-      "candidate_status": "needs_repeat_or_primary_verification",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
     }
   ],
   "events": [
+    {
+      "id": "143c5006f95cd4b9",
+      "event_signature": "e91d20f9ad1eab0e",
+      "entity_id": "auto-gia-lai-f5d3ac1a",
+      "entity_label": "Gia Lai",
+      "entity_type": "location",
+      "entity_origin": "auto_discovered",
+      "family": "project_execution",
+      "title": "Gia Lai khởi công ba dự án với tổng vốn hơn 12.300 tỷ đồng",
+      "summary": "Với tổng vốn đầu tư khoảng 12.300 tỷ đồng, ba dự án của tỉnh Gia Lai được kỳ vọng tạo thêm khối lượng đầu tư ngay trong năm 2027, thúc đẩy các ngành xây dựng, dịch vụ. Gia Lai động thổ thi công Dự án Cụm công nghiệp Song An 1 Kinh tế biển Gia Lai: Khai thác không gian phát triển từ đại ngàn ra biển lớn Gia Lai: Khai thác lợi thế kinh tế đêm, tránh cho du khá",
+      "publisher": "VietnamPlus Kinh tế",
+      "source_url": "https://www.vietnamplus.vn/gia-lai-khoi-cong-ba-du-an-voi-tong-von-hon-12300-ty-dong-post1157304.vnp",
+      "published_at": "2026-12-29T13:47:31+00:00",
+      "first_seen_at": "2026-12-29T07:05:39.977216+00:00",
+      "last_seen_at": "2026-12-29T07:05:39.977216+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": false,
+      "suppression_reason": "geography_belongs_in_regional_radar"
+    },
+    {
+      "id": "d519ae2402bb0be0",
+      "event_signature": "87718dde16ee428c",
+      "entity_id": "auto-quảng-ninh-3ed973db",
+      "entity_label": "Quảng Ninh",
+      "entity_type": "location",
+      "entity_origin": "auto_discovered",
+      "family": "project_execution",
+      "title": "Quảng Ninh lấy kinh tế tư nhân làm động lực cho tăng trưởng",
+      "summary": "Thành phố Quảng Ninh tiếp tục xác định kinh tế tư nhân là động lực quan trọng, triển khai đồng bộ các giải pháp hỗ trợ, mở rộng không gian phát triển cho cộng đồng doanh nghiệp. Chủ tịch Quốc hội Trần Thanh Mẫn: Tập đoàn kinh tế tư nhân cần phát huy vai trò tiên phong, thúc đẩy doanh nghiệp Việt phát triển Bí quyết giữ vững vai trò của tổ chức Đảng trong khu",
+      "publisher": "VietnamPlus Kinh tế",
+      "source_url": "https://www.vietnamplus.vn/quang-ninh-lay-kinh-te-tu-nhan-lam-dong-luc-cho-tang-truong-post1157252.vnp",
+      "published_at": "2026-12-29T09:41:59+00:00",
+      "first_seen_at": "2026-12-29T07:05:39.977216+00:00",
+      "last_seen_at": "2026-12-29T07:05:39.977216+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": false,
+      "suppression_reason": "geography_belongs_in_regional_radar"
+    },
+    {
+      "id": "310d853623e40413",
+      "event_signature": "10b1fae35d146b75",
+      "entity_id": "auto-đồng-usd-6d89ffad",
+      "entity_label": "Đồng USD",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
+      "family": "policy",
+      "title": "Đồng USD mạnh lên, giá vàng thế giới giảm xuống 3.590 USD mỗi ounce",
+      "summary": "Sau khi lập đỉnh 5.594,82 USD/ounce hồi tháng 1/2026, giá vàng thế giới đã giảm hơn 35%, chịu sức ép từ đồng USD mạnh lên và kỳ vọng Fed duy trì chính sách tiền tệ thắt chặt. Giá vàng thế giới chịu sức ép từ đồng USD và triển vọng lãi suất Mỹ Giá vàng trên thị trường thế giới giảm tuần thứ ba liên tiếp Các ngân hàng lớn kỳ vọng vào một đợt tăng mới của giá v",
+      "publisher": "VietnamPlus Kinh tế",
+      "source_url": "https://www.vietnamplus.vn/dong-usd-manh-len-gia-vang-the-gioi-giam-xuong-3590-usd-moi-ounce-post1157234.vnp",
+      "published_at": "2026-12-29T08:46:36+00:00",
+      "first_seen_at": "2026-12-29T07:05:39.977216+00:00",
+      "last_seen_at": "2026-12-29T07:05:39.977216+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
+      "id": "105ba98d0163a057",
+      "event_signature": "191aff71e4ef71c0",
+      "entity_id": "auto-bà-nguyễn-thị-kiều-anh-5bdaaf1d",
+      "entity_label": "Bà Nguyễn Thị Kiều Anh",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
+      "family": "policy",
+      "title": "Bà Nguyễn Thị Kiều Anh chính thức được bổ nhiệm làm Tổng giám đốc SACOMBANK",
+      "summary": "Hôm nay, 28-12, Ngân hàng Nhà nước đã có công văn chấp thuận bổ nhiệm chức danh Tổng giám đốc Ngân hàng TMCP Sài Gòn Tài Lộc (SACOMBANK) đối với bà Nguyễn Thị Kiều Anh.",
+      "publisher": "Tuổi Trẻ Kinh doanh",
+      "source_url": "https://tuoitre.vn/ba-nguyen-thi-kieu-anh-chinh-thuc-duoc-bo-nhiem-lam-tong-giam-doc-sacombank-100261228183524925.htm",
+      "published_at": "2026-12-29T07:05:39.977216+00:00",
+      "first_seen_at": "2026-12-28T22:28:11.941771+00:00",
+      "last_seen_at": "2026-12-29T07:05:39.977216+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
+      "id": "b7477cc8161f37fc",
+      "event_signature": "9755fb65ad7b28bc",
+      "entity_id": "auto-phó-thủ-041fcc3a",
+      "entity_label": "Phó Thủ",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
+      "family": "project_execution",
+      "title": "Phó Thủ tướng: Nghiên cứu triển khai các dự án đường dây truyền tải, tăng mua điện về miền Bắc năm 2027",
+      "summary": "Kết luận của Phó Thủ tướng thường trực Chính phủ Phạm Gia Túc yêu cầu nghiên cứu triển khai ngay các dự án công trình đường dây truyền tải để tăng mua điện từ Lào và Trung Quốc về miền Bắc ngay trong năm 2027.",
+      "publisher": "Tuổi Trẻ Kinh doanh",
+      "source_url": "https://tuoitre.vn/pho-thu-tuong-nghien-cuu-trien-khai-cac-du-an-duong-day-truyen-tai-tang-mua-dien-ve-mien-bac-nam-2027-100261228172914279.htm",
+      "published_at": "2026-12-29T07:05:39.977216+00:00",
+      "first_seen_at": "2026-12-28T22:28:11.941771+00:00",
+      "last_seen_at": "2026-12-29T07:05:39.977216+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
+      "id": "40db0599ac8b309c",
+      "event_signature": "0b71de20a9b469b5",
+      "entity_id": "auto-techcombank-8fecbacf",
+      "entity_label": "Techcombank",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
+      "family": "project_execution",
+      "title": "Techcombank vận hành ngân hàng lõi thế hệ mới, nâng tầm trải nghiệm trong kỷ nguyên số",
+      "summary": "Techcombank vừa hoàn tất việc đưa vào vận hành nền tảng ngân hàng lõi thế hệ mới trên kiến trúc điện toán đám mây, trở thành một trong những ngân hàng tiên phong tại Việt Nam triển khai thành công dự án chuyển đổi công nghệ quy mô lớn này.",
+      "publisher": "Thanh Niên Kinh tế",
+      "source_url": "https://thanhnien.vn/techcombank-van-hanh-ngan-hang-loi-the-he-moi-nang-tam-trai-nghiem-trong-ky-nguyen-so-185261229111546394.htm",
+      "published_at": "2026-12-29T04:10:00+00:00",
+      "first_seen_at": "2026-12-29T07:05:39.977216+00:00",
+      "last_seen_at": "2026-12-29T07:05:39.977216+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
+    {
+      "id": "8619703df17fdb8b",
+      "event_signature": "1311b0f46c651d31",
+      "entity_id": "auto-scex-7af7c46d",
+      "entity_label": "SCEX",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
+      "family": "policy",
+      "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp được cấp phép tại Việt Nam",
+      "summary": "Ngày 24.12.2026, Công ty cổ phần Sàn Giao dịch Tài sản Mã hóa Sacom (SCEX) chính thức được cấp Giấy phép cung cấp dịch vụ tổ chức thị trường giao dịch tài sản mã hóa tại Việt Nam theo Nghị quyết 05/2025/NQ-CP (Giấy phép số 01/GP-BTC ngày 24.12.2026).",
+      "publisher": "Thanh Niên Kinh tế",
+      "source_url": "https://thanhnien.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-duoc-cap-phep-tai-viet-nam-185261228192549732.htm",
+      "published_at": "2026-12-29T02:00:00+00:00",
+      "first_seen_at": "2026-12-29T07:05:39.977216+00:00",
+      "last_seen_at": "2026-12-29T07:05:39.977216+00:00",
+      "evidence_grade": "media_discovery",
+      "eligible_for_entity_convergence": true,
+      "suppression_reason": null
+    },
     {
       "id": "14429c8587deafd0",
       "event_signature": "b0c5c7ed26215a07",
@@ -2901,44 +3039,6 @@
       "suppression_reason": null
     },
     {
-      "id": "105ba98d0163a057",
-      "event_signature": "191aff71e4ef71c0",
-      "entity_id": "auto-bà-nguyễn-thị-kiều-anh-5bdaaf1d",
-      "entity_label": "Bà Nguyễn Thị Kiều Anh",
-      "entity_type": "organization_candidate",
-      "entity_origin": "auto_discovered",
-      "family": "policy",
-      "title": "Bà Nguyễn Thị Kiều Anh chính thức được bổ nhiệm làm Tổng giám đốc SACOMBANK",
-      "summary": "Hôm nay, 28-12, Ngân hàng Nhà nước đã có công văn chấp thuận bổ nhiệm chức danh Tổng giám đốc Ngân hàng TMCP Sài Gòn Tài Lộc (SACOMBANK) đối với bà Nguyễn Thị Kiều Anh.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/ba-nguyen-thi-kieu-anh-chinh-thuc-duoc-bo-nhiem-lam-tong-giam-doc-sacombank-100261228183524925.htm",
-      "published_at": "2026-12-28T22:28:11.941771+00:00",
-      "first_seen_at": "2026-12-28T22:28:11.941771+00:00",
-      "last_seen_at": "2026-12-28T22:28:11.941771+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
-    },
-    {
-      "id": "b7477cc8161f37fc",
-      "event_signature": "9755fb65ad7b28bc",
-      "entity_id": "auto-phó-thủ-041fcc3a",
-      "entity_label": "Phó Thủ",
-      "entity_type": "organization_candidate",
-      "entity_origin": "auto_discovered",
-      "family": "project_execution",
-      "title": "Phó Thủ tướng: Nghiên cứu triển khai các dự án đường dây truyền tải, tăng mua điện về miền Bắc năm 2027",
-      "summary": "Kết luận của Phó Thủ tướng thường trực Chính phủ Phạm Gia Túc yêu cầu nghiên cứu triển khai ngay các dự án công trình đường dây truyền tải để tăng mua điện từ Lào và Trung Quốc về miền Bắc ngay trong năm 2027.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/pho-thu-tuong-nghien-cuu-trien-khai-cac-du-an-duong-day-truyen-tai-tang-mua-dien-ve-mien-bac-nam-2027-100261228172914279.htm",
-      "published_at": "2026-12-28T22:28:11.941771+00:00",
-      "first_seen_at": "2026-12-28T22:28:11.941771+00:00",
-      "last_seen_at": "2026-12-28T22:28:11.941771+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
-    },
-    {
       "id": "ac8a8e4478a775c2",
       "event_signature": "e48b4b7cc91d889d",
       "entity_id": "auto-vĩnh-long-8b63f072",
@@ -2952,7 +3052,7 @@
       "source_url": "https://www.vietnamplus.vn/vinh-long-xay-dung-hai-kich-ban-tang-truong-kinh-te-nam-2027-post1157206.vnp",
       "published_at": "2026-12-28T21:22:13+00:00",
       "first_seen_at": "2026-12-28T22:28:11.941771+00:00",
-      "last_seen_at": "2026-12-28T22:28:11.941771+00:00",
+      "last_seen_at": "2026-12-29T07:05:39.977216+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": false,
       "suppression_reason": "geography_belongs_in_regional_radar"
@@ -2971,7 +3071,7 @@
       "source_url": "https://www.vietnamplus.vn/pho-thu-tuong-pham-gia-tuc-giao-5-nhiem-vu-trong-tam-cho-vinachem-trong-nam-2027-post1157180.vnp",
       "published_at": "2026-12-28T18:51:35+00:00",
       "first_seen_at": "2026-12-28T22:28:11.941771+00:00",
-      "last_seen_at": "2026-12-28T22:28:11.941771+00:00",
+      "last_seen_at": "2026-12-29T07:05:39.977216+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -2990,7 +3090,7 @@
       "source_url": "https://www.vietnamplus.vn/ba-nguyen-thi-kieu-anh-duoc-bo-nhiem-lam-tong-giam-doc-sacombank-post1157171.vnp",
       "published_at": "2026-12-28T18:04:30+00:00",
       "first_seen_at": "2026-12-28T22:28:11.941771+00:00",
-      "last_seen_at": "2026-12-28T22:28:11.941771+00:00",
+      "last_seen_at": "2026-12-29T07:05:39.977216+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3009,7 +3109,7 @@
       "source_url": "https://www.vietnamplus.vn/tay-ninh-dat-muc-tieu-tang-truong-grdp-nam-2027-tu-105-11-post1157142.vnp",
       "published_at": "2026-12-28T16:06:52+00:00",
       "first_seen_at": "2026-12-28T22:28:11.941771+00:00",
-      "last_seen_at": "2026-12-28T22:28:11.941771+00:00",
+      "last_seen_at": "2026-12-29T07:05:39.977216+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": false,
       "suppression_reason": "geography_belongs_in_regional_radar"
@@ -3028,7 +3128,7 @@
       "source_url": "https://www.vietnamplus.vn/tp-ho-chi-minh-huong-toi-suat-dau-tu-10-trieu-usd-moi-ha-tai-cac-khu-cong-nghiep-post1157124.vnp",
       "published_at": "2026-12-28T15:00:55+00:00",
       "first_seen_at": "2026-12-28T22:28:11.941771+00:00",
-      "last_seen_at": "2026-12-28T22:28:11.941771+00:00",
+      "last_seen_at": "2026-12-29T07:05:39.977216+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": false,
       "suppression_reason": "geography_belongs_in_regional_radar"
@@ -3047,7 +3147,7 @@
       "source_url": "https://thanhnien.vn/phu-quoc-chuan-bi-cho-cuoc-tong-duyet-ha-tang-truoc-apec-2027-185261228185537225.htm",
       "published_at": "2026-12-28T12:06:00+00:00",
       "first_seen_at": "2026-12-28T22:28:11.941771+00:00",
-      "last_seen_at": "2026-12-28T22:28:11.941771+00:00",
+      "last_seen_at": "2026-12-29T07:05:39.977216+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3066,7 +3166,7 @@
       "source_url": "https://www.vietnamplus.vn/dong-thap-phat-trien-du-lich-tu-khai-thac-hieu-qua-cac-gia-tri-di-san-post1157092.vnp",
       "published_at": "2026-12-28T11:54:38+00:00",
       "first_seen_at": "2026-12-28T06:30:02.571906+00:00",
-      "last_seen_at": "2026-12-28T22:28:11.941771+00:00",
+      "last_seen_at": "2026-12-29T07:05:39.977216+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": false,
       "suppression_reason": "geography_belongs_in_regional_radar"
@@ -3085,7 +3185,7 @@
       "source_url": "https://thanhnien.vn/sacombank-co-tong-giam-doc-moi-185261228181339652.htm",
       "published_at": "2026-12-28T11:47:00+00:00",
       "first_seen_at": "2026-12-28T22:28:11.941771+00:00",
-      "last_seen_at": "2026-12-28T22:28:11.941771+00:00",
+      "last_seen_at": "2026-12-29T07:05:39.977216+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3104,7 +3204,7 @@
       "source_url": "https://www.vietnamplus.vn/vinachem-phat-trien-5-nhom-san-pham-mui-nhon-theo-nghi-quyet-57-nqtw-post1156760.vnp",
       "published_at": "2026-12-28T10:25:52+00:00",
       "first_seen_at": "2026-12-28T06:30:02.571906+00:00",
-      "last_seen_at": "2026-12-28T22:28:11.941771+00:00",
+      "last_seen_at": "2026-12-29T07:05:39.977216+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3123,7 +3223,7 @@
       "source_url": "https://www.vietnamplus.vn/quang-tri-uu-tien-thu-hut-cac-du-an-nang-luong-vao-vung-mien-nui-post1157065.vnp",
       "published_at": "2026-12-28T10:14:47+00:00",
       "first_seen_at": "2026-12-28T06:30:02.571906+00:00",
-      "last_seen_at": "2026-12-28T22:28:11.941771+00:00",
+      "last_seen_at": "2026-12-29T07:05:39.977216+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": false,
       "suppression_reason": "geography_belongs_in_regional_radar"
@@ -3142,7 +3242,7 @@
       "source_url": "https://thanhnien.vn/ba-nguyen-thi-kieu-anh-chinh-thuc-duoc-bo-nhiem-lam-tong-giam-doc-sacombank-185261228170353837.htm",
       "published_at": "2026-12-28T09:55:00+00:00",
       "first_seen_at": "2026-12-28T22:28:11.941771+00:00",
-      "last_seen_at": "2026-12-28T22:28:11.941771+00:00",
+      "last_seen_at": "2026-12-29T07:05:39.977216+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3303,7 +3403,7 @@
       "source_url": "https://thanhnien.vn/masterise-group-tri-an-khach-hang-global-gate-ha-noi-qua-su-kien-kien-tam-khoi-sac-185261228125409343.htm",
       "published_at": "2026-12-28T06:30:00+00:00",
       "first_seen_at": "2026-12-28T22:28:11.941771+00:00",
-      "last_seen_at": "2026-12-28T22:28:11.941771+00:00",
+      "last_seen_at": "2026-12-29T07:05:39.977216+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3434,7 +3534,7 @@
       "source_url": "https://vnexpress.net/cong-ty-robot-2-nam-tuoi-cua-ong-pham-nhat-vuong-ban-2-trieu-usd-hang-cho-vinfast-5160759.html",
       "published_at": "2026-12-27T13:20:22+00:00",
       "first_seen_at": "2026-12-27T22:16:26.918594+00:00",
-      "last_seen_at": "2026-12-28T22:28:11.941771+00:00",
+      "last_seen_at": "2026-12-29T07:05:39.977216+00:00",
       "evidence_grade": "media_discovery"
     },
     {
@@ -3470,7 +3570,7 @@
       "source_url": "https://thanhnien.vn/vifc-hcmc-trao-giay-phep-thanh-lap-va-hoat-dong-cho-techcombank-international-185261227143232186.htm",
       "published_at": "2026-12-27T07:25:00+00:00",
       "first_seen_at": "2026-12-27T13:16:13.512313+00:00",
-      "last_seen_at": "2026-12-28T22:28:11.941771+00:00",
+      "last_seen_at": "2026-12-29T07:05:39.977216+00:00",
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
@@ -3673,7 +3773,7 @@
       "source_url": "https://vnexpress.net/masan-nhan-huan-chuong-lao-dong-hang-nhat-5160540.html",
       "published_at": "2026-12-26T09:00:00+00:00",
       "first_seen_at": "2026-12-26T13:02:51.432905+00:00",
-      "last_seen_at": "2026-12-28T22:28:11.941771+00:00",
+      "last_seen_at": "2026-12-29T07:05:39.977216+00:00",
       "evidence_grade": "media_discovery"
     },
     {
@@ -4518,7 +4618,7 @@
       "event_signature": "235657b44587eca8",
       "entity_id": "auto-anh-phạm-minh-phát-d157aeed",
       "entity_label": "Anh Phạm Minh Phát",
-      "entity_type": "organization_candidate",
+      "entity_type": "auto_discovered_organization",
       "entity_origin": "auto_discovered",
       "family": "policy",
       "title": "Anh Phạm Minh Phát được hủy bỏ lệnh tạm hoãn xuất cảnh theo chính sách đặc thù",
@@ -4528,9 +4628,7 @@
       "published_at": "2026-12-24T13:52:30.777593+00:00",
       "first_seen_at": "2026-12-23T22:56:36.592883+00:00",
       "last_seen_at": "2026-12-24T13:52:30.777593+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
+      "evidence_grade": "media_discovery"
     },
     {
       "id": "3e949a6eaf24443c",
@@ -11929,95 +12027,6 @@
       "evidence_grade": "media_discovery",
       "eligible_for_entity_convergence": true,
       "suppression_reason": null
-    },
-    {
-      "id": "80f23b6c03ae6202",
-      "event_signature": "df856d8088c53d02",
-      "entity_id": "sun_group",
-      "entity_label": "Sun Group",
-      "entity_type": "business_group",
-      "entity_origin": "curated_registry",
-      "family": "project_execution",
-      "title": "'Ông lớn' nào bỏ vốn cho 21 dự án APEC Phú Quốc?",
-      "summary": "Hơn 186.000 tỉ đồng đang được đầu tư vào các công trình phục vụ APEC 2027 tại Phú Quốc. Theo danh mục tỉnh An Giang công bố, khoảng 80% số vốn này thuộc bốn dự án do Sun Group là nhà đầu tư.",
-      "publisher": "Thanh Niên Kinh tế",
-      "source_url": "https://thanhnien.vn/ong-lon-nao-bo-von-cho-21-du-an-apec-phu-quoc-185261204152732828.htm",
-      "published_at": "2026-12-04T08:31:00+00:00",
-      "first_seen_at": "2026-12-04T20:50:28.179675+00:00",
-      "last_seen_at": "2026-12-07T08:08:24.328084+00:00",
-      "evidence_grade": "media_discovery"
-    },
-    {
-      "id": "52dd3e6a3f874e8f",
-      "event_signature": "880b6780e2307d31",
-      "entity_id": "auto-shb-9a3f1ca9",
-      "entity_label": "SHB",
-      "entity_type": "organization_candidate",
-      "entity_origin": "auto_discovered",
-      "family": "capital",
-      "title": "SHB đánh dấu chương mới trong kết nối thị trường vốn Việt Nam - Singapore",
-      "summary": "Việc huy động vốn qua trái phiếu bằng đồng đô la Singapore giúp SHB không chỉ mở thêm kênh tiếp cận thị trường vốn quốc tế mà còn nâng tổng nguồn vốn huy động quốc tế từ cuối năm 2025 lên khoảng 1,5 tỉ USD.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/shb-huy-dong-thanh-cong-229-trieu-do-la-singapore-qua-trai-phieu-100261203195648679.htm",
-      "published_at": "2026-12-04T07:56:26.407618+00:00",
-      "first_seen_at": "2026-12-04T07:56:26.407618+00:00",
-      "last_seen_at": "2026-12-04T07:56:26.407618+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": true,
-      "suppression_reason": null
-    },
-    {
-      "id": "eac16a308dd3eba1",
-      "event_signature": "aae67338dd63acdc",
-      "entity_id": "vingroup_ecosystem",
-      "entity_label": "Hệ sinh thái Vingroup",
-      "entity_type": "business_group",
-      "entity_origin": "curated_registry",
-      "family": "project_execution",
-      "title": "Vinhomes bác thông tin giãn tiến độ loạt dự án vì thiếu tiền",
-      "summary": "Lãnh đạo Vinhomes khẳng định việc rà soát tiến độ các hạng mục chưa bán là hoạt động định kỳ, không ảnh hưởng đến các sản phẩm đã bán.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/vinhomes-bac-thong-tin-gian-tien-do-loat-du-an-vi-thieu-tien-100261203151205674.htm",
-      "published_at": "2026-12-04T07:56:26.407618+00:00",
-      "first_seen_at": "2026-12-04T07:56:26.407618+00:00",
-      "last_seen_at": "2026-12-04T07:56:26.407618+00:00",
-      "evidence_grade": "media_discovery"
-    },
-    {
-      "id": "178135b27f2b2877",
-      "event_signature": "2d846bfac2e402ea",
-      "entity_id": "viettel_group",
-      "entity_label": "Viettel",
-      "entity_type": "business_group",
-      "entity_origin": "curated_registry",
-      "family": "project_execution",
-      "title": "Cửa khẩu thông minh rút thời gian thông quan từ 2 - 3 ngày còn dưới 24 giờ",
-      "summary": "Tổng công ty cổ phần Bưu chính Viettel (Viettel Post) vừa khởi công dự án cửa khẩu thông minh tại lối thông quan cầu đường bộ Kim Thành, thuộc Cửa khẩu quốc tế Lào Cai.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/cua-khau-thong-minh-rut-thoi-gian-thong-quan-tu-2-3-ngay-con-duoi-24-gio-100261203143728981.htm",
-      "published_at": "2026-12-04T07:56:26.407618+00:00",
-      "first_seen_at": "2026-12-04T07:56:26.407618+00:00",
-      "last_seen_at": "2026-12-04T07:56:26.407618+00:00",
-      "evidence_grade": "media_discovery"
-    },
-    {
-      "id": "22e194e2d77870f7",
-      "event_signature": "d3d481956888beac",
-      "entity_id": "auto-đà-nẵng-93ee49dd",
-      "entity_label": "Đà Nẵng",
-      "entity_type": "location",
-      "entity_origin": "auto_discovered",
-      "family": "project_execution",
-      "title": "Đà Nẵng thu ngân sách vượt 22% dự toán, gần 2.000 dự án và cơ sở nhà đất được tháo gỡ",
-      "summary": "Báo cáo của UBND TP Đà Nẵng gửi Chính phủ ngày 2-12 cho biết dù chưa kết thúc năm, tổng thu ngân sách nhà nước của thành phố đã vượt 22% dự toán cả năm.",
-      "publisher": "Tuổi Trẻ Kinh doanh",
-      "source_url": "https://tuoitre.vn/da-nang-thu-ngan-sach-vuot-22-du-toan-gan-2000-du-an-va-co-so-nha-dat-duoc-thao-go-100261203110447727.htm",
-      "published_at": "2026-12-04T07:56:26.407618+00:00",
-      "first_seen_at": "2026-12-04T07:56:26.407618+00:00",
-      "last_seen_at": "2026-12-04T07:56:26.407618+00:00",
-      "evidence_grade": "media_discovery",
-      "eligible_for_entity_convergence": false,
-      "suppression_reason": "geography_belongs_in_regional_radar"
     }
   ],
   "warnings": [
@@ -12027,7 +12036,7 @@
     "Không suy ra cơ hội đầu tư/kinh doanh chỉ vì một entity xuất hiện nhiều trên báo."
   ],
   "trust_semantics": {
-    "prepared_at": "2026-12-28T22:28:24.848092+00:00",
+    "prepared_at": "2026-12-29T07:05:54.769211+00:00",
     "auto_entities_typed": 100,
     "auto_entities_suppressed_from_entity_convergence": 29,
     "rule": "locations_and_public_bodies_remain_discovery_context_but_cannot_pose_as_open_world_companies"
