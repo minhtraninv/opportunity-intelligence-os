@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T07:04:32.456539+00:00",
+    "generated_at": "2026-12-29T19:56:52.738129+00:00",
     "status": "active",
-    "history_days": 121,
+    "history_days": 122,
     "required_history_days": 14,
     "recent_window_days": 7,
     "baseline_window_days": 21,
@@ -10,22 +10,33 @@
   },
   "category_changes": [
     {
+      "category": "energy",
+      "recent_7d": 9,
+      "baseline_21d": 8,
+      "baseline_expected_7d": 2.7,
+      "delta_pct": 238,
+      "trend": "accelerating",
+      "confidence": 94,
+      "source_diversity_7d": 3,
+      "explanation": "7 ngày gần nhất có 9 candidate events từ 3 nguồn; baseline quy đổi 7 ngày là 2.7."
+    },
+    {
       "category": "infrastructure",
       "recent_7d": 7,
-      "baseline_21d": 7,
-      "baseline_expected_7d": 2.3,
-      "delta_pct": 200,
+      "baseline_21d": 8,
+      "baseline_expected_7d": 2.7,
+      "delta_pct": 162,
       "trend": "accelerating",
-      "confidence": 88,
+      "confidence": 90,
       "source_diversity_7d": 3,
-      "explanation": "7 ngày gần nhất có 7 candidate events từ 3 nguồn; baseline quy đổi 7 ngày là 2.3."
+      "explanation": "7 ngày gần nhất có 7 candidate events từ 3 nguồn; baseline quy đổi 7 ngày là 2.7."
     },
     {
       "category": "sme",
-      "recent_7d": 16,
-      "baseline_21d": 46,
-      "baseline_expected_7d": 15.3,
-      "delta_pct": 4,
+      "recent_7d": 17,
+      "baseline_21d": 47,
+      "baseline_expected_7d": 15.7,
+      "delta_pct": 9,
       "trend": "stable",
       "confidence": 93,
       "source_diversity_7d": 2,
@@ -33,10 +44,10 @@
     },
     {
       "category": "labor",
-      "recent_7d": 11,
-      "baseline_21d": 28,
-      "baseline_expected_7d": 9.3,
-      "delta_pct": 18,
+      "recent_7d": 8,
+      "baseline_21d": 31,
+      "baseline_expected_7d": 10.3,
+      "delta_pct": -23,
       "trend": "stable",
       "confidence": 93,
       "source_diversity_7d": 2,
@@ -44,10 +55,10 @@
     },
     {
       "category": "construction",
-      "recent_7d": 6,
-      "baseline_21d": 14,
-      "baseline_expected_7d": 4.7,
-      "delta_pct": 29,
+      "recent_7d": 4,
+      "baseline_21d": 16,
+      "baseline_expected_7d": 5.3,
+      "delta_pct": -25,
       "trend": "stable",
       "confidence": 93,
       "source_diversity_7d": 2,
@@ -74,17 +85,6 @@
       "confidence": 55,
       "source_diversity_7d": 1,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
-    },
-    {
-      "category": "energy",
-      "recent_7d": 11,
-      "baseline_21d": 5,
-      "baseline_expected_7d": 1.7,
-      "delta_pct": null,
-      "trend": "insufficient_sample",
-      "confidence": 92,
-      "source_diversity_7d": 3,
-      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
       "category": "monetary",
@@ -155,6 +155,63 @@
   ],
   "top_new_events": [
     {
+      "id": "d3e99609813062e1",
+      "source_id": "business-registry",
+      "publisher": "Cổng ĐKKD Quốc gia",
+      "title": "Thống kê ngày 30/12/2026 về Đăng ký doanh nghiệp",
+      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
+      "categories": [
+        "sme"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "business_formation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2026
+      ],
+      "first_seen_at": "2026-12-29T19:56:52.738129+00:00"
+    },
+    {
+      "id": "1530a78e6a283403",
+      "source_id": "business-registry",
+      "publisher": "Cổng ĐKKD Quốc gia",
+      "title": "Top 4 ngành nghề kinh doanh ngày 30/12 về Đăng ký doanh nghiệp",
+      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
+      "categories": [
+        "sme"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "business_formation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-29T19:56:52.738129+00:00"
+    },
+    {
+      "id": "8054d4849d0b9468",
+      "source_id": "evn-invest",
+      "publisher": "EVN - Đầu tư xây dựng",
+      "title": "Khởi công dự án nâng công suất Trạm biến áp 220kV Thạnh Mỹ lên 500MVA",
+      "url": "https://www.evn.com.vn/d/vi-VN/news/Khoi-cong-du-an-nang-cong-suat-Tram-bien-ap-220kV-Thanh-My-len-500MVA-60-13-510872",
+      "categories": [
+        "energy",
+        "infrastructure"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "infrastructure_delivery",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-29T19:56:52.738129+00:00"
+    },
+    {
       "id": "c578cd61a93db7e2",
       "source_id": "gov",
       "publisher": "Báo Chính phủ",
@@ -170,7 +227,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-29T07:04:32.456539+00:00"
+      "first_seen_at": "2026-12-29T07:04:32.456539+00:00",
+      "collected_at": "2026-12-29T07:04:32.456539+00:00",
+      "last_seen_at": null
     },
     {
       "id": "78019373ac1c549a",
@@ -238,26 +297,25 @@
     }
   ],
   "event_types_7d": {
-    "policy_regulation": 23,
-    "business_formation": 14,
-    "hiring": 6,
-    "market_data": 5,
-    "infrastructure_delivery": 4
+    "policy_regulation": 20,
+    "business_formation": 16,
+    "infrastructure_delivery": 4,
+    "hiring": 4,
+    "market_data": 2
   },
   "geographies_7d": {
     "Thái Nguyên": 1,
     "An Giang": 1,
-    "Thanh Hóa": 1,
-    "Tây Ninh": 1
+    "Thanh Hóa": 1
   },
   "coverage": {
-    "historical_events": 1845,
-    "candidate_events": 759,
-    "reference_events": 1081,
+    "historical_events": 1857,
+    "candidate_events": 762,
+    "reference_events": 1090,
     "unique_candidate_sources": 7,
-    "source_errors_last_run": 1
+    "source_errors_last_run": 2
   },
   "warnings": [
-    "Có 1 nguồn lỗi ở lần thu thập gần nhất; độ phủ dữ liệu bị giảm."
+    "Có 2 nguồn lỗi ở lần thu thập gần nhất; độ phủ dữ liệu bị giảm."
   ]
 }

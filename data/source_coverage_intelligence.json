@@ -1,30 +1,40 @@
 {
   "meta": {
     "version": "2.8.1",
-    "generated_at": "2026-12-29T07:05:58.983026+00:00",
+    "generated_at": "2026-12-29T19:58:23.886593+00:00",
     "mode": "source_coverage_and_blind_spot_audit",
     "principle": "source_health_is_not_evidence_quality",
     "trust_patch": "3.0.1",
-    "trust_hardened_at": "2026-12-29T07:05:59.046747+00:00"
+    "trust_hardened_at": "2026-12-29T19:58:23.948189+00:00"
   },
   "thesis": "Primary-domain coverage is now credited only for verified evidence. Headline/media discovery is measured separately. A lower coverage score is preferable to false confidence.",
   "coverage": {
     "domains": 20,
     "strong": 2,
     "partial": 0,
-    "weak": 14,
-    "broken": 2,
+    "weak": 13,
+    "broken": 3,
     "missing": 2,
     "registered_sources": 26,
     "active_primary_sources": 14,
-    "healthy_sources": 16,
+    "healthy_sources": 15,
     "productive_sources": 0,
-    "source_errors": 2,
+    "source_errors": 3,
     "planned_sources": 8,
     "verified_productive_sources": 0,
-    "discovery_productive_sources": 11
+    "discovery_productive_sources": 10
   },
   "critical_blind_spots": [
+    {
+      "domain_id": "fdi_investment",
+      "label": "FDI & vốn đầu tư",
+      "status": "broken",
+      "priority": 1,
+      "why": "Phân biệt vốn đăng ký, vốn thực hiện và nơi vốn thật sự đi vào nhà máy/dự án.",
+      "coverage_note": "Nguồn active đang lỗi và chưa có coverage thay thế đủ dùng.",
+      "planned_next_sources": [],
+      "evidence_standard": "verified_primary"
+    },
     {
       "domain_id": "policy_state",
       "label": "Chính sách & luật chơi",
@@ -45,16 +55,6 @@
       "planned_next_sources": [
         "HOSE - công bố thông tin doanh nghiệp"
       ],
-      "evidence_standard": "verified_primary"
-    },
-    {
-      "domain_id": "fdi_investment",
-      "label": "FDI & vốn đầu tư",
-      "status": "weak",
-      "priority": 1,
-      "why": "Phân biệt vốn đăng ký, vốn thực hiện và nơi vốn thật sự đi vào nhà máy/dự án.",
-      "coverage_note": "Có nguồn/collector nhưng chưa tạo evidence đủ cấp để nâng độ tin cậy.",
-      "planned_next_sources": [],
       "evidence_standard": "verified_primary"
     },
     {
@@ -116,6 +116,32 @@
   ],
   "domains": [
     {
+      "id": "fdi_investment",
+      "label": "FDI & vốn đầu tư",
+      "priority": 1,
+      "target_healthy_sources": 2,
+      "why": "Phân biệt vốn đăng ký, vốn thực hiện và nơi vốn thật sự đi vào nhà máy/dự án.",
+      "status": "broken",
+      "active_sources": 2,
+      "healthy_sources": 0,
+      "productive_sources": 0,
+      "verified_productive_sources": 0,
+      "discovery_productive_sources": 0,
+      "broken_sources": 2,
+      "verified_evidence_items_this_run": 0,
+      "discovery_evidence_items_this_run": 0,
+      "evidence_items_this_run": 0,
+      "healthy_source_names": [],
+      "productive_source_names": [],
+      "broken_source_names": [
+        "Cục Thống kê - Doanh nghiệp",
+        "Cục Đầu tư nước ngoài - Bộ Tài chính"
+      ],
+      "planned_next_sources": [],
+      "coverage_note": "Nguồn active đang lỗi và chưa có coverage thay thế đủ dùng.",
+      "evidence_standard": "verified_primary"
+    },
+    {
       "id": "policy_state",
       "label": "Chính sách & luật chơi",
       "priority": 1,
@@ -129,7 +155,7 @@
       "discovery_productive_sources": 2,
       "broken_sources": 0,
       "verified_evidence_items_this_run": 0,
-      "discovery_evidence_items_this_run": 199,
+      "discovery_evidence_items_this_run": 195,
       "evidence_items_this_run": 0,
       "healthy_source_names": [
         "Báo Chính phủ",
@@ -172,33 +198,6 @@
       "evidence_standard": "verified_primary"
     },
     {
-      "id": "fdi_investment",
-      "label": "FDI & vốn đầu tư",
-      "priority": 1,
-      "target_healthy_sources": 2,
-      "why": "Phân biệt vốn đăng ký, vốn thực hiện và nơi vốn thật sự đi vào nhà máy/dự án.",
-      "status": "weak",
-      "active_sources": 2,
-      "healthy_sources": 1,
-      "productive_sources": 0,
-      "verified_productive_sources": 0,
-      "discovery_productive_sources": 1,
-      "broken_sources": 1,
-      "verified_evidence_items_this_run": 0,
-      "discovery_evidence_items_this_run": 2,
-      "evidence_items_this_run": 0,
-      "healthy_source_names": [
-        "Cục Thống kê - Doanh nghiệp"
-      ],
-      "productive_source_names": [],
-      "broken_source_names": [
-        "Cục Đầu tư nước ngoài - Bộ Tài chính"
-      ],
-      "planned_next_sources": [],
-      "coverage_note": "Có nguồn/collector nhưng chưa tạo evidence đủ cấp để nâng độ tin cậy.",
-      "evidence_standard": "verified_primary"
-    },
-    {
       "id": "fiscal_public_capital",
       "label": "Ngân sách & đầu tư công",
       "priority": 1,
@@ -212,7 +211,7 @@
       "discovery_productive_sources": 1,
       "broken_sources": 0,
       "verified_evidence_items_this_run": 0,
-      "discovery_evidence_items_this_run": 87,
+      "discovery_evidence_items_this_run": 86,
       "evidence_items_this_run": 0,
       "healthy_source_names": [
         "Báo Chính phủ",
@@ -268,7 +267,7 @@
       "discovery_productive_sources": 1,
       "broken_sources": 0,
       "verified_evidence_items_this_run": 0,
-      "discovery_evidence_items_this_run": 35,
+      "discovery_evidence_items_this_run": 34,
       "evidence_items_this_run": 0,
       "healthy_source_names": [
         "Ngân hàng Nhà nước Việt Nam"
@@ -287,21 +286,22 @@
       "why": "Sản xuất, việc làm, tiêu dùng và điện giúp kiểm tra câu chuyện có đi vào hoạt động thật hay không.",
       "status": "weak",
       "active_sources": 3,
-      "healthy_sources": 3,
+      "healthy_sources": 2,
       "productive_sources": 0,
       "verified_productive_sources": 0,
-      "discovery_productive_sources": 2,
-      "broken_sources": 0,
+      "discovery_productive_sources": 1,
+      "broken_sources": 1,
       "verified_evidence_items_this_run": 0,
-      "discovery_evidence_items_this_run": 26,
+      "discovery_evidence_items_this_run": 24,
       "evidence_items_this_run": 0,
       "healthy_source_names": [
-        "Cục Thống kê - Doanh nghiệp",
         "Cục Thống kê - Dữ liệu kinh tế",
         "EVN - Vận hành hệ thống điện"
       ],
       "productive_source_names": [],
-      "broken_source_names": [],
+      "broken_source_names": [
+        "Cục Thống kê - Doanh nghiệp"
+      ],
       "planned_next_sources": [],
       "coverage_note": "Có nguồn/collector nhưng chưa tạo evidence đủ cấp để nâng độ tin cậy.",
       "evidence_standard": "verified_primary"
@@ -421,20 +421,21 @@
       "why": "Hiring là bằng chứng sớm cho ramp-up vận hành và thay đổi nhu cầu kỹ năng.",
       "status": "weak",
       "active_sources": 2,
-      "healthy_sources": 2,
+      "healthy_sources": 1,
       "productive_sources": 0,
       "verified_productive_sources": 0,
-      "discovery_productive_sources": 1,
-      "broken_sources": 0,
+      "discovery_productive_sources": 0,
+      "broken_sources": 1,
       "verified_evidence_items_this_run": 0,
-      "discovery_evidence_items_this_run": 2,
+      "discovery_evidence_items_this_run": 0,
       "evidence_items_this_run": 0,
       "healthy_source_names": [
-        "Cục Thống kê - Doanh nghiệp",
         "Cục Thống kê - Dữ liệu kinh tế"
       ],
       "productive_source_names": [],
-      "broken_source_names": [],
+      "broken_source_names": [
+        "Cục Thống kê - Doanh nghiệp"
+      ],
       "planned_next_sources": [
         "Nguồn tuyển dụng và nhu cầu lao động doanh nghiệp"
       ],
@@ -483,7 +484,7 @@
       "discovery_productive_sources": 2,
       "broken_sources": 0,
       "verified_evidence_items_this_run": 0,
-      "discovery_evidence_items_this_run": 34,
+      "discovery_evidence_items_this_run": 35,
       "evidence_items_this_run": 0,
       "healthy_source_names": [
         "EVN - Đầu tư xây dựng",
@@ -509,8 +510,8 @@
       "discovery_productive_sources": 4,
       "broken_sources": 0,
       "verified_evidence_items_this_run": 0,
-      "discovery_evidence_items_this_run": 22,
-      "evidence_items_this_run": 22,
+      "discovery_evidence_items_this_run": 24,
+      "evidence_items_this_run": 24,
       "healthy_source_names": [
         "VnExpress Kinh doanh",
         "Tuổi Trẻ Kinh doanh",
@@ -542,8 +543,8 @@
       "discovery_productive_sources": 4,
       "broken_sources": 0,
       "verified_evidence_items_this_run": 0,
-      "discovery_evidence_items_this_run": 22,
-      "evidence_items_this_run": 22,
+      "discovery_evidence_items_this_run": 24,
+      "evidence_items_this_run": 24,
       "healthy_source_names": [
         "VnExpress Kinh doanh",
         "Tuổi Trẻ Kinh doanh",
@@ -577,7 +578,7 @@
       "discovery_productive_sources": 1,
       "broken_sources": 0,
       "verified_evidence_items_this_run": 0,
-      "discovery_evidence_items_this_run": 87,
+      "discovery_evidence_items_this_run": 86,
       "evidence_items_this_run": 0,
       "healthy_source_names": [
         "Báo Chính phủ"
@@ -596,20 +597,21 @@
       "why": "Cho biết ngành nào đang thu hút người chơi mới hoặc chịu áp lực đào thải.",
       "status": "weak",
       "active_sources": 2,
-      "healthy_sources": 2,
+      "healthy_sources": 1,
       "productive_sources": 0,
       "verified_productive_sources": 0,
-      "discovery_productive_sources": 2,
-      "broken_sources": 0,
+      "discovery_productive_sources": 1,
+      "broken_sources": 1,
       "verified_evidence_items_this_run": 0,
-      "discovery_evidence_items_this_run": 126,
+      "discovery_evidence_items_this_run": 124,
       "evidence_items_this_run": 0,
       "healthy_source_names": [
-        "Cục Thống kê - Doanh nghiệp",
         "Cổng ĐKKD Quốc gia"
       ],
       "productive_source_names": [],
-      "broken_source_names": [],
+      "broken_source_names": [
+        "Cục Thống kê - Doanh nghiệp"
+      ],
       "planned_next_sources": [],
       "coverage_note": "Có nguồn/collector nhưng chưa tạo evidence đủ cấp để nâng độ tin cậy.",
       "evidence_standard": "verified_primary"
@@ -622,20 +624,21 @@
       "why": "Số liệu doanh thu cần được đối chiếu với hành vi, volume và sức mua thực.",
       "status": "weak",
       "active_sources": 2,
-      "healthy_sources": 2,
+      "healthy_sources": 1,
       "productive_sources": 0,
       "verified_productive_sources": 0,
-      "discovery_productive_sources": 1,
-      "broken_sources": 0,
+      "discovery_productive_sources": 0,
+      "broken_sources": 1,
       "verified_evidence_items_this_run": 0,
-      "discovery_evidence_items_this_run": 2,
+      "discovery_evidence_items_this_run": 0,
       "evidence_items_this_run": 0,
       "healthy_source_names": [
-        "Cục Thống kê - Doanh nghiệp",
         "Cục Thống kê - Dữ liệu kinh tế"
       ],
       "productive_source_names": [],
-      "broken_source_names": [],
+      "broken_source_names": [
+        "Cục Thống kê - Doanh nghiệp"
+      ],
       "planned_next_sources": [],
       "coverage_note": "Có nguồn/collector nhưng chưa tạo evidence đủ cấp để nâng độ tin cậy.",
       "evidence_standard": "verified_primary"
@@ -681,11 +684,11 @@
       ],
       "authority": 1.0,
       "health": "ok",
-      "discovered_items_this_run": 236,
+      "discovered_items_this_run": 234,
       "evidence_items_this_run": 0,
       "error": null,
       "verified_evidence_items_this_run": 0,
-      "discovery_evidence_items_this_run": 87
+      "discovery_evidence_items_this_run": 86
     },
     {
       "id": "gov-policy",
@@ -698,11 +701,11 @@
       ],
       "authority": 1.0,
       "health": "ok",
-      "discovered_items_this_run": 161,
+      "discovered_items_this_run": 159,
       "evidence_items_this_run": 0,
       "error": null,
       "verified_evidence_items_this_run": 0,
-      "discovery_evidence_items_this_run": 112
+      "discovery_evidence_items_this_run": 109
     },
     {
       "id": "nso",
@@ -718,10 +721,10 @@
         "fdi_investment"
       ],
       "authority": 1.0,
-      "health": "ok",
-      "discovered_items_this_run": 53,
+      "health": "error",
+      "discovered_items_this_run": 0,
       "evidence_items_this_run": 0,
-      "error": null,
+      "error": "Cục Thống kê - Doanh nghiệp: ConnectionError: HTTPSConnectionPool(host='www.nso.gov.vn', port=443): Max retries exceeded with url: /doanh-nghiep/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.nso.gov.vn', port=443): Failed to resolve 'www.nso.gov.vn' ([Errno -5] No address associated with hostname)\"))",
       "verified_evidence_items_this_run": 0,
       "discovery_evidence_items_this_run": 2
     },
@@ -776,7 +779,7 @@
       "health": "error",
       "discovered_items_this_run": 0,
       "evidence_items_this_run": 0,
-      "error": "Cục Đầu tư nước ngoài - Bộ Tài chính: ConnectTimeout: HTTPSConnectionPool(host='fia.mof.gov.vn', port=443): Max retries exceeded with url: /List/CatID/5102536e-ffed-4c97-83c9-24788f5e7d0c (Caused by ConnectTimeoutError(<HTTPSConnection(host='fia.mof.gov.vn', port=443) at 0x7f3bcc8f7530>, 'Connection to fia.mof.gov.vn timed out. (connect timeout=10)'))",
+      "error": "Cục Đầu tư nước ngoài - Bộ Tài chính: ConnectTimeout: HTTPSConnectionPool(host='fia.mof.gov.vn', port=443): Max retries exceeded with url: /List/CatID/5102536e-ffed-4c97-83c9-24788f5e7d0c (Caused by ConnectTimeoutError(<HTTPSConnection(host='fia.mof.gov.vn', port=443) at 0x7f8a0ebcfc80>, 'Connection to fia.mof.gov.vn timed out. (connect timeout=10)'))",
       "verified_evidence_items_this_run": 0,
       "discovery_evidence_items_this_run": 0
     },
@@ -792,11 +795,11 @@
       ],
       "authority": 1.0,
       "health": "ok",
-      "discovered_items_this_run": 45,
+      "discovered_items_this_run": 47,
       "evidence_items_this_run": 0,
       "error": null,
       "verified_evidence_items_this_run": 0,
-      "discovery_evidence_items_this_run": 10
+      "discovery_evidence_items_this_run": 11
     },
     {
       "id": "evn-system",
@@ -810,7 +813,7 @@
       ],
       "authority": 1.0,
       "health": "ok",
-      "discovered_items_this_run": 252,
+      "discovered_items_this_run": 253,
       "evidence_items_this_run": 0,
       "error": null,
       "verified_evidence_items_this_run": 0,
@@ -827,11 +830,11 @@
       ],
       "authority": 1.0,
       "health": "ok",
-      "discovered_items_this_run": 117,
+      "discovered_items_this_run": 118,
       "evidence_items_this_run": 0,
       "error": null,
       "verified_evidence_items_this_run": 0,
-      "discovery_evidence_items_this_run": 35
+      "discovery_evidence_items_this_run": 34
     },
     {
       "id": "mof-finance",
@@ -882,11 +885,11 @@
       ],
       "authority": 0.78,
       "health": "ok",
-      "discovered_items_this_run": 2,
-      "evidence_items_this_run": 2,
+      "discovered_items_this_run": 1,
+      "evidence_items_this_run": 1,
       "error": null,
       "verified_evidence_items_this_run": 0,
-      "discovery_evidence_items_this_run": 2
+      "discovery_evidence_items_this_run": 1
     },
     {
       "id": "tuoitre-business",
@@ -900,11 +903,11 @@
       ],
       "authority": 0.76,
       "health": "ok",
-      "discovered_items_this_run": 2,
-      "evidence_items_this_run": 2,
+      "discovered_items_this_run": 4,
+      "evidence_items_this_run": 4,
       "error": null,
       "verified_evidence_items_this_run": 0,
-      "discovery_evidence_items_this_run": 2
+      "discovery_evidence_items_this_run": 4
     },
     {
       "id": "thanhnien-economy",
@@ -918,11 +921,11 @@
       ],
       "authority": 0.74,
       "health": "ok",
-      "discovered_items_this_run": 7,
-      "evidence_items_this_run": 7,
+      "discovered_items_this_run": 8,
+      "evidence_items_this_run": 8,
       "error": null,
       "verified_evidence_items_this_run": 0,
-      "discovery_evidence_items_this_run": 7
+      "discovery_evidence_items_this_run": 8
     },
     {
       "id": "vietnamplus-economy",
