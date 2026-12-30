@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T06:23:19.547286+00:00",
+    "generated_at": "2026-12-30T19:30:19.153699+00:00",
     "status": "active",
-    "history_days": 122,
+    "history_days": 123,
     "required_history_days": 14,
     "recent_window_days": 7,
     "baseline_window_days": 21,
@@ -33,10 +33,10 @@
     },
     {
       "category": "construction",
-      "recent_7d": 4,
+      "recent_7d": 5,
       "baseline_21d": 18,
       "baseline_expected_7d": 6.0,
-      "delta_pct": -33,
+      "delta_pct": -17,
       "trend": "stable",
       "confidence": 100,
       "source_diversity_7d": 3,
@@ -44,10 +44,10 @@
     },
     {
       "category": "sme",
-      "recent_7d": 15,
+      "recent_7d": 17,
       "baseline_21d": 47,
       "baseline_expected_7d": 15.7,
-      "delta_pct": -4,
+      "delta_pct": 9,
       "trend": "stable",
       "confidence": 93,
       "source_diversity_7d": 2,
@@ -65,17 +65,6 @@
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
-      "category": "policy",
-      "recent_7d": 1,
-      "baseline_21d": 8,
-      "baseline_expected_7d": 2.7,
-      "delta_pct": -62,
-      "trend": "stable",
-      "confidence": 55,
-      "source_diversity_7d": 1,
-      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
-    },
-    {
       "category": "fdi_industrial",
       "recent_7d": 1,
       "baseline_21d": 7,
@@ -87,10 +76,21 @@
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
+      "category": "policy",
+      "recent_7d": 0,
+      "baseline_21d": 9,
+      "baseline_expected_7d": 3.0,
+      "delta_pct": -100,
+      "trend": "cooling",
+      "confidence": 58,
+      "source_diversity_7d": 0,
+      "explanation": "Tần suất candidate events giảm: 0 trong 7 ngày so với baseline 3.0."
+    },
+    {
       "category": "monetary",
-      "recent_7d": 3,
-      "baseline_21d": 4,
-      "baseline_expected_7d": 1.3,
+      "recent_7d": 2,
+      "baseline_21d": 5,
+      "baseline_expected_7d": 1.7,
       "delta_pct": null,
       "trend": "insufficient_sample",
       "confidence": 55,
@@ -155,6 +155,62 @@
   ],
   "top_new_events": [
     {
+      "id": "4f6f41cb3cf82ff1",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Quy chế làm việc của BCĐ Đề án xây dựng Nghị quyết mới về phát huy các nguồn lực của nền kinh tế",
+      "url": "https://baochinhphu.vn/quy-che-lam-viec-cua-bcd-de-an-xay-dung-nghi-quyet-moi-ve-phat-huy-cac-nguon-luc-cua-nen-kinh-te-102261230192754249.htm",
+      "categories": [
+        "construction"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-30T19:30:19.153699+00:00"
+    },
+    {
+      "id": "5fa08c483678b470",
+      "source_id": "business-registry",
+      "publisher": "Cổng ĐKKD Quốc gia",
+      "title": "Thống kê ngày 31/12/2026 về Đăng ký doanh nghiệp",
+      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
+      "categories": [
+        "sme"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "business_formation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2026
+      ],
+      "first_seen_at": "2026-12-30T19:30:19.153699+00:00"
+    },
+    {
+      "id": "444367168305d453",
+      "source_id": "business-registry",
+      "publisher": "Cổng ĐKKD Quốc gia",
+      "title": "Top 4 ngành nghề kinh doanh ngày 31/12 về Đăng ký doanh nghiệp",
+      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
+      "categories": [
+        "sme"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "business_formation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2026-12-30T19:30:19.153699+00:00"
+    },
+    {
       "id": "f9bc288dd9041e01",
       "source_id": "gov",
       "publisher": "Báo Chính phủ",
@@ -170,7 +226,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-30T06:23:19.547286+00:00"
+      "first_seen_at": "2026-12-30T06:23:19.547286+00:00",
+      "collected_at": "2026-12-30T06:23:19.547286+00:00",
+      "last_seen_at": null
     },
     {
       "id": "dfd1b83bac2a1310",
@@ -188,7 +246,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-30T06:23:19.547286+00:00"
+      "first_seen_at": "2026-12-30T06:23:19.547286+00:00",
+      "collected_at": "2026-12-30T06:23:19.547286+00:00",
+      "last_seen_at": null
     },
     {
       "id": "ed844ec3a8788283",
@@ -207,7 +267,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-30T06:23:19.547286+00:00"
+      "first_seen_at": "2026-12-30T06:23:19.547286+00:00",
+      "collected_at": "2026-12-30T06:23:19.547286+00:00",
+      "last_seen_at": null
     },
     {
       "id": "bdd8f46a2c496edf",
@@ -226,7 +288,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-30T06:23:19.547286+00:00"
+      "first_seen_at": "2026-12-30T06:23:19.547286+00:00",
+      "collected_at": "2026-12-30T06:23:19.547286+00:00",
+      "last_seen_at": null
     },
     {
       "id": "d3e99609813062e1",
@@ -290,31 +354,11 @@
       "first_seen_at": "2026-12-29T19:56:52.738129+00:00",
       "collected_at": "2026-12-29T19:56:52.738129+00:00",
       "last_seen_at": null
-    },
-    {
-      "id": "c578cd61a93db7e2",
-      "source_id": "gov",
-      "publisher": "Báo Chính phủ",
-      "title": "Xây dựng Nghị định quy định chi tiết, hướng dẫn thi hành Luật Tài nguyên, môi trường biển và hải đảo",
-      "url": "https://baochinhphu.vn/xay-dung-nghi-dinh-quy-dinh-chi-tiet-huong-dan-thi-hanh-luat-tai-nguyen-moi-truong-bien-va-hai-dao-102261229062857999.htm",
-      "categories": [
-        "construction"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "policy_regulation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-29T07:04:32.456539+00:00",
-      "collected_at": "2026-12-29T07:04:32.456539+00:00",
-      "last_seen_at": null
     }
   ],
   "event_types_7d": {
-    "policy_regulation": 18,
-    "business_formation": 14,
+    "policy_regulation": 17,
+    "business_formation": 16,
     "hiring": 4,
     "market_data": 4,
     "infrastructure_delivery": 4
@@ -325,9 +369,9 @@
     "Thanh Hóa": 1
   },
   "coverage": {
-    "historical_events": 1864,
-    "candidate_events": 766,
-    "reference_events": 1093,
+    "historical_events": 1875,
+    "candidate_events": 769,
+    "reference_events": 1101,
     "unique_candidate_sources": 7,
     "source_errors_last_run": 1
   },
