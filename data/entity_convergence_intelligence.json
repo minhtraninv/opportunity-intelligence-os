@@ -1,28 +1,28 @@
 {
   "meta": {
     "version": "2.7.0",
-    "generated_at": "2026-12-30T19:31:45.604859+00:00",
+    "generated_at": "2026-12-31T06:20:37.371353+00:00",
     "mode": "open_world_cross_domain_entity_convergence",
     "principle": "unknown_entities_may_enter_but_importance_requires_independent_evidence",
     "trust_patch": "3.0.1",
-    "trust_hardened_at": "2026-12-30T19:31:46.360570+00:00"
+    "trust_hardened_at": "2026-12-31T06:20:37.889146+00:00"
   },
   "thesis": "Entity Convergence không còn bị giới hạn bởi danh sách biết trước: candidate mới có thể tự xuất hiện từ dòng tin. Media giúp giảm blind spot; high convergence vẫn cần primary evidence. Mục tiêu là 'đừng bỏ qua', không phải 'hãy mua/làm'.",
   "coverage": {
     "registry_entities": 11,
     "auto_discovered_entities": 100,
     "candidate_entities_total": 111,
-    "observed_entities": 62,
-    "observed_auto_entities": 51,
+    "observed_entities": 66,
+    "observed_auto_entities": 55,
     "high_convergence": 0,
     "converging": 0,
-    "discovery_convergence": 29,
-    "watch": 24,
+    "discovery_convergence": 31,
+    "watch": 25,
     "window_days": 120,
     "public_verified_entities": 0,
-    "discovery_candidates": 16,
+    "discovery_candidates": 17,
     "verified_watchlist": 0,
-    "suppressed_non_organizations": 12
+    "suppressed_non_organizations": 11
   },
   "entities": [],
   "reading_rule": "Public Entity Convergence contains only rows with true primary evidence and cross-family confirmation. Media/headline-only candidates remain available separately for discovery and cannot pose as verified convergence.",
@@ -218,7 +218,7 @@
         "VietnamPlus Kinh tế",
         "VnExpress Kinh doanh"
       ],
-      "event_count": 10,
+      "event_count": 9,
       "primary_evidence_count": 0,
       "media_evidence_count": 8,
       "newest_evidence_age_days": 2,
@@ -387,12 +387,13 @@
         "EVN - Vận hành hệ thống điện",
         "Thanh Niên Kinh tế",
         "Tuổi Trẻ Kinh doanh",
-        "VietnamPlus Kinh tế"
+        "VietnamPlus Kinh tế",
+        "VnExpress Kinh doanh"
       ],
       "event_count": 15,
       "primary_evidence_count": 0,
       "media_evidence_count": 7,
-      "newest_evidence_age_days": 2,
+      "newest_evidence_age_days": 0,
       "anomaly_flags": [
         "policy_execution_alignment",
         "strategy_execution_alignment",
@@ -408,6 +409,20 @@
       ],
       "regional_context": [],
       "evidence": [
+        {
+          "id": "806ef9f33d9e3f9b",
+          "event_signature": "0a1cb1fc349d6218",
+          "family": "project_execution",
+          "title": "Gần 4.200 tỷ đồng đầu tư lưới truyền tải dự phòng nhập điện từ Lào",
+          "publisher": "VnExpress Kinh doanh",
+          "source_url": "https://vnexpress.net/gan-4-200-ty-dong-dau-tu-luoi-truyen-tai-du-phong-nhap-dien-tu-lao-5162139.html",
+          "observed_at": "2026-12-31T05:42:14+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
         {
           "id": "db487c134ae6e891",
           "event_signature": "aff16d05bf08d187",
@@ -506,20 +521,6 @@
           "quality": "candidate",
           "origin": "official_headline_discovery",
           "evidence_grade": "official_headline_discovery"
-        },
-        {
-          "id": "cdc3d8b12b73bc88",
-          "event_signature": "4095161ae05d9eb1",
-          "family": "project_execution",
-          "title": "EVN sẵn sàng nhiều kịch bản, nỗ lực đảm bảo cung ứng năm 2027",
-          "publisher": "Thanh Niên Kinh tế",
-          "source_url": "https://thanhnien.vn/evn-san-sang-nhieu-kich-ban-no-luc-dam-bao-cung-ung-nam-2027-185261221162651632.htm",
-          "observed_at": "2026-12-22T01:00:00+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
         }
       ],
       "investigation_questions": [
@@ -1222,7 +1223,7 @@
           "title": "Petrovietnam 2026: Bứt phá tăng trưởng, vững trụ cột năng lượng",
           "publisher": "Tuổi Trẻ Kinh doanh",
           "source_url": "https://tuoitre.vn/petrovietnam-2026-but-pha-tang-truong-vung-tru-cot-nang-luong-100261230105746587.htm",
-          "observed_at": "2026-12-30T19:31:26.501577+00:00",
+          "observed_at": "2026-12-31T06:20:19.214666+00:00",
           "categories": [],
           "geography": [],
           "quality": "media_discovery",
@@ -1298,27 +1299,27 @@
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     },
     {
-      "entity_id": "auto-vietphoenixair-d8e5763c",
-      "label": "VietPhoenixAir",
+      "entity_id": "auto-agribank-190a6f70",
+      "label": "Agribank",
       "entity_type": "organization_candidate",
       "entity_origin": "auto_discovered",
       "status": "discovery_convergence",
-      "convergence_score": 18,
-      "why_now": "VietPhoenixAir đang xuất hiện trong nhiều loại câu chuyện kinh tế từ media discovery. Đây là tín hiệu 'đừng bỏ qua', nhưng chưa được nâng cấp cho tới khi có nguồn primary/official xác nhận.",
+      "convergence_score": 17,
+      "why_now": "Agribank đang xuất hiện trong nhiều loại câu chuyện kinh tế từ media discovery. Đây là tín hiệu 'đừng bỏ qua', nhưng chưa được nâng cấp cho tới khi có nguồn primary/official xác nhận.",
       "evidence_families": [
+        "operating",
         "project_execution",
         "strategy"
       ],
       "independent_publishers": [
-        "Thanh Niên Kinh tế",
         "Tuổi Trẻ Kinh doanh",
         "VietnamPlus Kinh tế",
         "VnExpress Kinh doanh"
       ],
-      "event_count": 4,
+      "event_count": 7,
       "primary_evidence_count": 0,
-      "media_evidence_count": 4,
-      "newest_evidence_age_days": 5,
+      "media_evidence_count": 7,
+      "newest_evidence_age_days": 0,
       "anomaly_flags": [
         "strategy_execution_alignment",
         "media_only_needs_primary_verification"
@@ -1327,41 +1328,13 @@
       "regional_context": [],
       "evidence": [
         {
-          "id": "8e311214833829cd",
-          "event_signature": "12780a39497e7183",
-          "family": "project_execution",
-          "title": "VietPhoenixAir mở đường bay Hà Nội - Cà Mau, đón thêm Airbus A321",
-          "publisher": "Tuổi Trẻ Kinh doanh",
-          "source_url": "https://tuoitre.vn/vietphoenixair-mo-duong-bay-ha-noi-ca-mau-don-them-airbus-a321-100261224171138543.htm",
-          "observed_at": "2026-12-25T05:59:29.855912+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "b0ec1b43918d12f2",
-          "event_signature": "0b77954cfeebc7c0",
+          "id": "60671a57f23c7e35",
+          "event_signature": "0625c42a73d65308",
           "family": "strategy",
-          "title": "VietPhoenixAir muốn nâng đội tàu bay lên 30 chiếc trong 2027",
-          "publisher": "Thanh Niên Kinh tế",
-          "source_url": "https://thanhnien.vn/vietphoenixair-muon-nang-doi-tau-bay-len-30-chiec-trong-2027-185261225115329187.htm",
-          "observed_at": "2026-12-25T05:55:00+00:00",
-          "categories": [],
-          "geography": [],
-          "quality": "media_discovery",
-          "origin": "media_discovery",
-          "evidence_grade": "media_discovery"
-        },
-        {
-          "id": "93b028551f48c4f1",
-          "event_signature": "1bbdce93c841674f",
-          "family": "project_execution",
-          "title": "VietPhoenixAir khai trương đường bay Hà Nội-Cà Mau, đón thêm tàu bay Airbus A321",
+          "title": "Agribank đạt mốc 3 triệu tỷ đồng tổng tài sản - Khẳng định nội lực",
           "publisher": "VietnamPlus Kinh tế",
-          "source_url": "https://www.vietnamplus.vn/vietphoenixair-khai-truong-duong-bay-ha-noi-ca-mau-don-them-tau-bay-airbus-a321-post1156601.vnp",
-          "observed_at": "2026-12-24T17:40:09+00:00",
+          "source_url": "https://www.vietnamplus.vn/agribank-dat-moc-3-trieu-ty-dong-tong-tai-san-khang-dinh-noi-luc-post1157656.vnp",
+          "observed_at": "2026-12-31T11:27:24+00:00",
           "categories": [],
           "geography": [],
           "quality": "media_discovery",
@@ -1369,13 +1342,83 @@
           "evidence_grade": "media_discovery"
         },
         {
-          "id": "d6be79f43adfac7a",
-          "event_signature": "0fad620258f9a86f",
+          "id": "0006afc81d706ba0",
+          "event_signature": "b09e62f4e021a643",
+          "family": "operating",
+          "title": "Agribank cán mốc 3 triệu tỉ đồng tổng tài sản, tạo đà tăng trưởng mới",
+          "publisher": "Tuổi Trẻ Kinh doanh",
+          "source_url": "https://tuoitre.vn/agribank-can-moc-3-trieu-ti-dong-tong-tai-san-tao-da-tang-truong-moi-100261231104346048.htm",
+          "observed_at": "2026-12-31T06:20:19.214666+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "67e54f71d1475457",
+          "event_signature": "22aba8eb549db7c2",
           "family": "project_execution",
-          "title": "VietPhoenixAir mở đường bay Hà Nội - Cà Mau, tiếp nhận thêm tàu bay",
+          "title": "Agribank vinh dự đón nhận danh hiệu tốp 10 Sao Vàng đất Việt 2026",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/agribank-vinh-du-don-nhan-danh-hieu-top-10-sao-vang-dat-viet-2026-post1157501.vnp",
+          "observed_at": "2026-12-30T14:47:59+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "cb07b65fab468655",
+          "event_signature": "587bd8d7eea623db",
+          "family": "project_execution",
+          "title": "Agribank được vinh danh Doanh nghiệp thực thi ESG toàn diện năm 2026",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/agribank-duoc-vinh-danh-doanh-nghiep-thuc-thi-esg-toan-dien-nam-2026-post1155118.vnp",
+          "observed_at": "2026-12-17T10:54:23+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "78b9b9d8f1abc5ca",
+          "event_signature": "29334e81314e6a9d",
+          "family": "project_execution",
+          "title": "Agribank hỗ trợ 30 tỷ đồng xây nhà văn hóa cho đồng bào Cơ Tu",
           "publisher": "VnExpress Kinh doanh",
-          "source_url": "https://vnexpress.net/vietphoenixair-mo-duong-bay-ha-noi-ca-mau-tiep-nhan-them-tau-bay-5159820.html",
-          "observed_at": "2026-12-24T13:00:00+00:00",
+          "source_url": "https://vnexpress.net/agribank-ho-tro-30-ty-dong-xay-nha-van-hoa-cho-dong-bao-co-tu-5156825.html",
+          "observed_at": "2026-12-16T08:00:00+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "bfd6fd4a4261d6b4",
+          "event_signature": "c083b87cff9bf86e",
+          "family": "operating",
+          "title": "Agribank 2026: Những dấu ấn vinh danh, khẳng định vị thế thương hiệu",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/agribank-2026-nhung-dau-an-vinh-danh-khang-dinh-vi-the-thuong-hieu-post1154207.vnp",
+          "observed_at": "2026-12-12T17:05:14+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "bf5b78429a90a5a6",
+          "event_signature": "a12d023a4c762fd6",
+          "family": "operating",
+          "title": "Agribank đồng hành cùng đất nước, kiến tạo giá trị bền vững",
+          "publisher": "VietnamPlus Kinh tế",
+          "source_url": "https://www.vietnamplus.vn/agribank-dong-hanh-cung-dat-nuoc-kien-tao-gia-tri-ben-vung-post1153638.vnp",
+          "observed_at": "2026-12-10T08:09:36+00:00",
           "categories": [],
           "geography": [],
           "quality": "media_discovery",
@@ -1402,6 +1445,7 @@
       "official_headline_discovery_count": 0,
       "verified_evidence_families": [],
       "discovery_evidence_families": [
+        "operating",
         "project_execution",
         "strategy"
       ],
@@ -1791,6 +1835,122 @@
       "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
     },
     {
+      "entity_id": "auto-evnspc-7d0006a2",
+      "label": "EVNSPC",
+      "entity_type": "organization_candidate",
+      "entity_origin": "auto_discovered",
+      "status": "discovery_convergence",
+      "convergence_score": 14,
+      "why_now": "EVNSPC đã có ít nhất hai loại bằng chứng khác nhau cùng chỉ tới, trong đó có evidence primary. Cần kiểm tra đây là thay đổi cấu trúc hay chỉ là nhiều biểu hiện của cùng một sự kiện.",
+      "evidence_families": [
+        "policy",
+        "project_execution"
+      ],
+      "independent_publishers": [
+        "EVN - Vận hành hệ thống điện",
+        "EVN - Đầu tư xây dựng",
+        "Thanh Niên Kinh tế"
+      ],
+      "event_count": 3,
+      "primary_evidence_count": 0,
+      "media_evidence_count": 1,
+      "newest_evidence_age_days": 0,
+      "anomaly_flags": [
+        "policy_execution_alignment"
+      ],
+      "theme_context": [
+        {
+          "theme_id": "data_infrastructure",
+          "label": "data_infrastructure",
+          "score": null,
+          "status": null
+        },
+        {
+          "theme_id": "public_infrastructure",
+          "label": "public_infrastructure",
+          "score": null,
+          "status": null
+        },
+        {
+          "theme_id": "energy_grid",
+          "label": "energy_grid",
+          "score": null,
+          "status": null
+        }
+      ],
+      "regional_context": [],
+      "evidence": [
+        {
+          "id": "4147a4b9bb086546",
+          "event_signature": "d95cbe8292b52e78",
+          "family": "project_execution",
+          "title": "EVNSPC lập kỷ lục giải ngân đầu tư lưới điện, bảo đảm nguồn điện cho miền Nam",
+          "publisher": "Thanh Niên Kinh tế",
+          "source_url": "https://thanhnien.vn/evnspc-lap-ky-luc-giai-ngan-dau-tu-luoi-dien-bao-dam-nguon-dien-cho-mien-nam-185261230212440224.htm",
+          "observed_at": "2026-12-30T23:24:00+00:00",
+          "categories": [],
+          "geography": [],
+          "quality": "media_discovery",
+          "origin": "media_discovery",
+          "evidence_grade": "media_discovery"
+        },
+        {
+          "id": "4f9791a033db84db",
+          "family": "policy",
+          "title": "EVNSPC: Đẩy mạnh chuyển đổi số, lan tỏa tinh thần đổi mới sáng tạo theo Nghị quyết 57",
+          "publisher": "EVN - Vận hành hệ thống điện",
+          "source_url": "https://www.evn.com.vn/d/vi-VN/news/EVNSPC-Day-manh-chuyen-doi-so-lan-toa-tinh-than-doi-moi-sang-tao-theo-Nghi-quyet-57-60-3557-510825",
+          "observed_at": "2026-12-24T22:53:33.556012+00:00",
+          "categories": [
+            "data_ai"
+          ],
+          "geography": [],
+          "quality": "candidate",
+          "origin": "official_headline_discovery",
+          "evidence_grade": "official_headline_discovery"
+        },
+        {
+          "id": "d2dae551a93f5d7e",
+          "family": "project_execution",
+          "title": "EVNSPC khởi công 3 công trình lưới điện trung hạ thế phục vụ tổ chức Hội nghị APEC 2027",
+          "publisher": "EVN - Đầu tư xây dựng",
+          "source_url": "https://www.evn.com.vn/d/vi-VN/news/EVNSPC-khoi-cong-3-cong-trinh-luoi-dien-trung-ha-the-phuc-vu-to-chuc-Hoi-nghi-APEC-2027-60-13-510528",
+          "observed_at": "2026-12-04T07:55:18.578467+00:00",
+          "categories": [
+            "infrastructure",
+            "energy"
+          ],
+          "geography": [],
+          "quality": "candidate",
+          "origin": "official_headline_discovery",
+          "evidence_grade": "official_headline_discovery"
+        }
+      ],
+      "investigation_questions": [
+        "Các bằng chứng này có thật sự độc lập hay chỉ là nhiều bài viết về cùng một sự kiện?",
+        "Entity này đang nhận lợi ích trực tiếp, chịu chi phí, hay chỉ xuất hiện cạnh dòng tiền lớn?",
+        "Có bằng chứng vận hành/CAPEX/khách hàng/doanh thu nào xác nhận câu chuyện không?",
+        "Nếu hiện chỉ là media discovery, nguồn primary nào cần mở để xác minh?",
+        "Điều gì phải xảy ra để thesis bị hạ cấp?",
+        "Người nhìn từ tài chính, kinh doanh, nghề nghiệp hoặc công nghệ có thể rút ra câu hỏi nghiên cứu nào khác nhau?"
+      ],
+      "do_not_infer": [
+        "convergence không đồng nghĩa cơ hội đầu tư",
+        "xuất hiện nhiều không đồng nghĩa được ưu ái hoặc chắc chắn hưởng lợi",
+        "media discovery không phải bằng chứng primary",
+        "auto-discovered entity chỉ là candidate tên tổ chức, không phải xác nhận pháp nhân",
+        "bối cảnh ngành/địa bàn không phải bằng chứng doanh thu của entity",
+        "procurement được giới hạn trọng số và không thể tự tạo high convergence"
+      ],
+      "official_headline_discovery_count": 2,
+      "verified_evidence_families": [],
+      "discovery_evidence_families": [
+        "policy",
+        "project_execution"
+      ],
+      "trust_reading": "Only converging/high_convergence rows cross the public primary-evidence gate."
+    },
+    {
       "entity_id": "auto-vietjet-b0c33c77",
       "label": "Vietjet",
       "entity_type": "organization_candidate",
@@ -1810,7 +1970,7 @@
       "event_count": 7,
       "primary_evidence_count": 0,
       "media_evidence_count": 7,
-      "newest_evidence_age_days": 6,
+      "newest_evidence_age_days": 7,
       "anomaly_flags": [
         "strategy_execution_alignment",
         "media_only_needs_primary_verification"
@@ -2343,12 +2503,6 @@
       "label": "Cục Thuế",
       "entity_type": "public_body",
       "reason": "truncated_public_body_name"
-    },
-    {
-      "entity_id": "auto-lạng-sơn-761d1ae9",
-      "label": "Lạng Sơn",
-      "entity_type": "location",
-      "reason": "geography_belongs_in_regional_radar"
     }
   ]
 }
