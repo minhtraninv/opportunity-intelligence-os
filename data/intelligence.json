@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T19:49:44.481306+00:00",
+    "generated_at": "2027-01-01T06:52:36.813521+00:00",
     "status": "active",
     "history_days": 124,
     "required_history_days": 14,
@@ -9,6 +9,17 @@
     "method": "normalized_candidate_frequency_change_v2"
   },
   "category_changes": [
+    {
+      "category": "infrastructure",
+      "recent_7d": 5,
+      "baseline_21d": 9,
+      "baseline_expected_7d": 3.0,
+      "delta_pct": 67,
+      "trend": "accelerating",
+      "confidence": 81,
+      "source_diversity_7d": 2,
+      "explanation": "7 ngày gần nhất có 5 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 3.0."
+    },
     {
       "category": "construction",
       "recent_7d": 8,
@@ -23,72 +34,61 @@
     {
       "category": "energy",
       "recent_7d": 5,
-      "baseline_21d": 14,
-      "baseline_expected_7d": 4.7,
-      "delta_pct": 7,
+      "baseline_21d": 13,
+      "baseline_expected_7d": 4.3,
+      "delta_pct": 15,
       "trend": "stable",
-      "confidence": 98,
+      "confidence": 96,
       "source_diversity_7d": 3,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
       "category": "sme",
-      "recent_7d": 17,
-      "baseline_21d": 47,
-      "baseline_expected_7d": 15.7,
-      "delta_pct": 9,
+      "recent_7d": 8,
+      "baseline_21d": 26,
+      "baseline_expected_7d": 8.7,
+      "delta_pct": -8,
       "trend": "stable",
-      "confidence": 93,
-      "source_diversity_7d": 2,
-      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
-    },
-    {
-      "category": "infrastructure",
-      "recent_7d": 4,
-      "baseline_21d": 11,
-      "baseline_expected_7d": 3.7,
-      "delta_pct": 9,
-      "trend": "stable",
-      "confidence": 83,
-      "source_diversity_7d": 2,
+      "confidence": 55,
+      "source_diversity_7d": 1,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
       "category": "labor",
-      "recent_7d": 7,
-      "baseline_21d": 31,
-      "baseline_expected_7d": 10.3,
-      "delta_pct": -32,
+      "recent_7d": 6,
+      "baseline_21d": 29,
+      "baseline_expected_7d": 9.7,
+      "delta_pct": -38,
       "trend": "stable",
       "confidence": 55,
       "source_diversity_7d": 1,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
+    },
+    {
+      "category": "trade_flow",
+      "recent_7d": 2,
+      "baseline_21d": 2,
+      "baseline_expected_7d": 0.7,
+      "delta_pct": null,
+      "trend": "insufficient_sample",
+      "confidence": 61,
+      "source_diversity_7d": 2,
+      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
+    },
+    {
+      "category": "logistics",
+      "recent_7d": 2,
+      "baseline_21d": 3,
+      "baseline_expected_7d": 1.0,
+      "delta_pct": null,
+      "trend": "insufficient_sample",
+      "confidence": 55,
+      "source_diversity_7d": 1,
+      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
       "category": "fdi_industrial",
       "recent_7d": 1,
-      "baseline_21d": 7,
-      "baseline_expected_7d": 2.3,
-      "delta_pct": -57,
-      "trend": "stable",
-      "confidence": 55,
-      "source_diversity_7d": 1,
-      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
-    },
-    {
-      "category": "policy",
-      "recent_7d": 0,
-      "baseline_21d": 9,
-      "baseline_expected_7d": 3.0,
-      "delta_pct": -100,
-      "trend": "cooling",
-      "confidence": 58,
-      "source_diversity_7d": 0,
-      "explanation": "Tần suất candidate events giảm: 0 trong 7 ngày so với baseline 3.0."
-    },
-    {
-      "category": "monetary",
-      "recent_7d": 2,
       "baseline_21d": 5,
       "baseline_expected_7d": 1.7,
       "delta_pct": null,
@@ -98,36 +98,14 @@
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
-      "category": "logistics",
-      "recent_7d": 2,
+      "category": "policy",
+      "recent_7d": 0,
       "baseline_21d": 4,
       "baseline_expected_7d": 1.3,
       "delta_pct": null,
       "trend": "insufficient_sample",
-      "confidence": 55,
-      "source_diversity_7d": 1,
-      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
-    },
-    {
-      "category": "trade_flow",
-      "recent_7d": 1,
-      "baseline_21d": 2,
-      "baseline_expected_7d": 0.7,
-      "delta_pct": null,
-      "trend": "insufficient_sample",
-      "confidence": 53,
-      "source_diversity_7d": 1,
-      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
-    },
-    {
-      "category": "data_ai",
-      "recent_7d": 1,
-      "baseline_21d": 0,
-      "baseline_expected_7d": 0.0,
-      "delta_pct": null,
-      "trend": "insufficient_sample",
-      "confidence": 49,
-      "source_diversity_7d": 1,
+      "confidence": 48,
+      "source_diversity_7d": 0,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
@@ -138,6 +116,28 @@
       "delta_pct": null,
       "trend": "insufficient_sample",
       "confidence": 44,
+      "source_diversity_7d": 0,
+      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
+    },
+    {
+      "category": "monetary",
+      "recent_7d": 0,
+      "baseline_21d": 1,
+      "baseline_expected_7d": 0.3,
+      "delta_pct": null,
+      "trend": "insufficient_sample",
+      "confidence": 42,
+      "source_diversity_7d": 0,
+      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
+    },
+    {
+      "category": "data_ai",
+      "recent_7d": 0,
+      "baseline_21d": 1,
+      "baseline_expected_7d": 0.3,
+      "delta_pct": null,
+      "trend": "insufficient_sample",
+      "confidence": 42,
       "source_diversity_7d": 0,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
@@ -155,6 +155,44 @@
   ],
   "top_new_events": [
     {
+      "id": "7cef10383aed2e6e",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Ngay đầu năm mới, Nghệ An khởi công hai dự án hơn 8.500 tỷ đồng",
+      "url": "https://baochinhphu.vn/ngay-dau-nam-moi-nghe-an-khoi-cong-hai-du-an-hon-8500-ty-dong-102270101111112972.htm",
+      "categories": [
+        "infrastructure"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "infrastructure_delivery",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [
+        "Nghệ An"
+      ],
+      "mentioned_years": [],
+      "first_seen_at": "2027-01-01T06:52:36.813521+00:00"
+    },
+    {
+      "id": "a80354fad88bb779",
+      "source_id": "gov-policy",
+      "publisher": "Chính sách pháp luật - Chính phủ",
+      "title": "Quy định việc nhập khẩu, tạm nhập khẩu xe ô tô theo hình thức quà biếu, quà tặng, tài sản di chuyển",
+      "url": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-viec-nhap-khau-tam-nhap-khau-xe-o-to-theo-hinh-thuc-qua-bieu-qua-tang-tai-san-di-chuyen-119270101074309835.htm",
+      "categories": [
+        "trade_flow"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2027-01-01T06:52:36.813521+00:00"
+    },
+    {
       "id": "033ea6ad68443503",
       "source_id": "gov",
       "publisher": "Báo Chính phủ",
@@ -170,7 +208,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-31T19:49:44.481306+00:00"
+      "first_seen_at": "2026-12-31T19:49:44.481306+00:00",
+      "collected_at": "2026-12-31T19:49:44.481306+00:00",
+      "last_seen_at": null
     },
     {
       "id": "d3b7e0cbfc773d6f",
@@ -188,7 +228,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-31T19:49:44.481306+00:00"
+      "first_seen_at": "2026-12-31T19:49:44.481306+00:00",
+      "collected_at": "2026-12-31T19:49:44.481306+00:00",
+      "last_seen_at": null
     },
     {
       "id": "d2f53816524c214e",
@@ -206,7 +248,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-31T19:49:44.481306+00:00"
+      "first_seen_at": "2026-12-31T19:49:44.481306+00:00",
+      "collected_at": "2026-12-31T19:49:44.481306+00:00",
+      "last_seen_at": null
     },
     {
       "id": "f3f428868f50dc2c",
@@ -226,7 +270,9 @@
       "mentioned_years": [
         2027
       ],
-      "first_seen_at": "2026-12-31T19:49:44.481306+00:00"
+      "first_seen_at": "2026-12-31T19:49:44.481306+00:00",
+      "collected_at": "2026-12-31T19:49:44.481306+00:00",
+      "last_seen_at": null
     },
     {
       "id": "5c3dc44d4f0f6df6",
@@ -244,90 +290,31 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2026-12-31T19:49:44.481306+00:00"
-    },
-    {
-      "id": "c65f87df597848cd",
-      "source_id": "gov-policy",
-      "publisher": "Chính sách pháp luật - Chính phủ",
-      "title": "Quy định về tổ chức xây dựng lực lượng; chế độ, chính sách đối với Dân quân tự vệ",
-      "url": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-ve-to-chuc-xay-dung-luc-luong-che-do-chinh-sach-doi-voi-dan-quan-tu-ve-119261231112018681.htm",
-      "categories": [
-        "construction"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "policy_regulation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-31T06:19:11.750457+00:00",
-      "collected_at": "2026-12-31T06:19:11.750457+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "c529713b987d5fd8",
-      "source_id": "gov-policy",
-      "publisher": "Chính sách pháp luật - Chính phủ",
-      "title": "Quy định tuyển chọn, tuyển dụng quân nhân chuyên nghiệp, công nhân, viên chức quốc phòng",
-      "url": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-tuyen-chon-tuyen-dung-quan-nhan-chuyen-nghiep-cong-nhan-va-vien-chuc-quoc-phong-119261231111027591.htm",
-      "categories": [
-        "labor"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "hiring",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-31T06:19:11.750457+00:00",
-      "collected_at": "2026-12-31T06:19:11.750457+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "74c9c1151aa30f61",
-      "source_id": "sbv",
-      "publisher": "Ngân hàng Nhà nước Việt Nam",
-      "title": "Thông cáo báo chí về việc ban hành Thông tư số 65/2026/TT-NHNN ngày 29/12/2026 của Ngân hàng Nhà nước Việt Nam quy định về hệ thống kiểm soát nội bộ của tổ chức tín dụng phi ngân hàng (30/12/2026)",
-      "url": "https://sbv.gov.vn/w/th%C3%B4ng-c%C3%A1o-b%C3%A1o-ch%C3%AD-v%E1%BB%81-vi%E1%BB%87c-ban-h%C3%A0nh-th%C3%B4ng-t%C6%B0-s%E1%BB%91-65/2026/tt-nhnn-ng%C3%A0y-29/12/2026-c%E1%BB%A7a-ng%C3%A2n-h%C3%A0ng-nh%C3%A0-n%C6%B0%E1%BB%9Bc-vi%E1%BB%87t-nam-quy-%C4%91%E1%BB%8Bnh-v%E1%BB%81-h",
-      "categories": [
-        "monetary"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "policy_regulation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [
-        2026
-      ],
-      "first_seen_at": "2026-12-31T06:19:11.750457+00:00",
-      "collected_at": "2026-12-31T06:19:11.750457+00:00",
+      "first_seen_at": "2026-12-31T19:49:44.481306+00:00",
+      "collected_at": "2026-12-31T19:49:44.481306+00:00",
       "last_seen_at": null
     }
   ],
   "event_types_7d": {
-    "policy_regulation": 16,
-    "business_formation": 16,
+    "policy_regulation": 12,
+    "business_formation": 8,
+    "infrastructure_delivery": 5,
     "hiring": 4,
-    "infrastructure_delivery": 4,
     "market_data": 3
   },
   "geographies_7d": {
+    "Nghệ An": 1,
     "Thái Nguyên": 1,
     "An Giang": 1
   },
   "coverage": {
-    "historical_events": 1894,
-    "candidate_events": 777,
-    "reference_events": 1112,
-    "unique_candidate_sources": 7,
-    "source_errors_last_run": 3
+    "historical_events": 1896,
+    "candidate_events": 568,
+    "reference_events": 1323,
+    "unique_candidate_sources": 6,
+    "source_errors_last_run": 4
   },
   "warnings": [
-    "Có 3 nguồn lỗi ở lần thu thập gần nhất; độ phủ dữ liệu bị giảm."
+    "Có 4 nguồn lỗi ở lần thu thập gần nhất; độ phủ dữ liệu bị giảm."
   ]
 }
