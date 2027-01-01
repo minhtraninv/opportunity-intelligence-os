@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T06:52:36.813521+00:00",
+    "generated_at": "2027-01-01T19:51:12.832295+00:00",
     "status": "active",
-    "history_days": 124,
+    "history_days": 125,
     "required_history_days": 14,
     "recent_window_days": 7,
     "baseline_window_days": 21,
@@ -10,44 +10,44 @@
   },
   "category_changes": [
     {
-      "category": "infrastructure",
-      "recent_7d": 5,
-      "baseline_21d": 9,
-      "baseline_expected_7d": 3.0,
-      "delta_pct": 67,
-      "trend": "accelerating",
-      "confidence": 81,
-      "source_diversity_7d": 2,
-      "explanation": "7 ngày gần nhất có 5 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 3.0."
-    },
-    {
       "category": "construction",
-      "recent_7d": 8,
-      "baseline_21d": 18,
-      "baseline_expected_7d": 6.0,
-      "delta_pct": 33,
-      "trend": "stable",
+      "recent_7d": 9,
+      "baseline_21d": 17,
+      "baseline_expected_7d": 5.7,
+      "delta_pct": 59,
+      "trend": "accelerating",
       "confidence": 100,
       "source_diversity_7d": 3,
-      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
+      "explanation": "7 ngày gần nhất có 9 candidate events từ 3 nguồn; baseline quy đổi 7 ngày là 5.7."
+    },
+    {
+      "category": "infrastructure",
+      "recent_7d": 5,
+      "baseline_21d": 8,
+      "baseline_expected_7d": 2.7,
+      "delta_pct": 88,
+      "trend": "accelerating",
+      "confidence": 79,
+      "source_diversity_7d": 2,
+      "explanation": "7 ngày gần nhất có 5 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 2.7."
     },
     {
       "category": "energy",
       "recent_7d": 5,
-      "baseline_21d": 13,
-      "baseline_expected_7d": 4.3,
-      "delta_pct": 15,
+      "baseline_21d": 12,
+      "baseline_expected_7d": 4.0,
+      "delta_pct": 25,
       "trend": "stable",
-      "confidence": 96,
+      "confidence": 94,
       "source_diversity_7d": 3,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
       "category": "sme",
-      "recent_7d": 8,
-      "baseline_21d": 26,
-      "baseline_expected_7d": 8.7,
-      "delta_pct": -8,
+      "recent_7d": 10,
+      "baseline_21d": 25,
+      "baseline_expected_7d": 8.3,
+      "delta_pct": 20,
       "trend": "stable",
       "confidence": 55,
       "source_diversity_7d": 1,
@@ -56,9 +56,9 @@
     {
       "category": "labor",
       "recent_7d": 6,
-      "baseline_21d": 29,
-      "baseline_expected_7d": 9.7,
-      "delta_pct": -38,
+      "baseline_21d": 28,
+      "baseline_expected_7d": 9.3,
+      "delta_pct": -36,
       "trend": "stable",
       "confidence": 55,
       "source_diversity_7d": 1,
@@ -67,19 +67,19 @@
     {
       "category": "trade_flow",
       "recent_7d": 2,
-      "baseline_21d": 2,
-      "baseline_expected_7d": 0.7,
+      "baseline_21d": 1,
+      "baseline_expected_7d": 0.3,
       "delta_pct": null,
       "trend": "insufficient_sample",
-      "confidence": 61,
+      "confidence": 59,
       "source_diversity_7d": 2,
       "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
     },
     {
       "category": "logistics",
       "recent_7d": 2,
-      "baseline_21d": 3,
-      "baseline_expected_7d": 1.0,
+      "baseline_21d": 2,
+      "baseline_expected_7d": 0.7,
       "delta_pct": null,
       "trend": "insufficient_sample",
       "confidence": 55,
@@ -155,6 +155,62 @@
   ],
   "top_new_events": [
     {
+      "id": "851aa2aae090d9e8",
+      "source_id": "gov",
+      "publisher": "Báo Chính phủ",
+      "title": "Danh mục bí mật nhà nước thuộc lĩnh vực xây dựng pháp luật, bổ trợ tư pháp, hành chính tư pháp, bồi thường nhà nước, giải quyết tranh chấp đầu tư quốc tế",
+      "url": "https://baochinhphu.vn/danh-muc-bi-mat-nha-nuoc-thuoc-linh-vuc-xay-dungphap-luat-bo-tro-tu-phap-hanh-chinh-tu-phap-boi-thuong-nha-nuoc-giai-quyet-tranh-chap-dau-tu-quoc-te-102270101211752629.htm",
+      "categories": [
+        "construction"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "policy_regulation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2027-01-01T19:51:12.832295+00:00"
+    },
+    {
+      "id": "ba3bcb64346a9c93",
+      "source_id": "business-registry",
+      "publisher": "Cổng ĐKKD Quốc gia",
+      "title": "Thống kê ngày 2/1/2027 về Đăng ký doanh nghiệp",
+      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
+      "categories": [
+        "sme"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "business_formation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [
+        2027
+      ],
+      "first_seen_at": "2027-01-01T19:51:12.832295+00:00"
+    },
+    {
+      "id": "c1795eadc6b7aecf",
+      "source_id": "business-registry",
+      "publisher": "Cổng ĐKKD Quốc gia",
+      "title": "Top 4 ngành nghề kinh doanh ngày 2/1 về Đăng ký doanh nghiệp",
+      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
+      "categories": [
+        "sme"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "business_formation",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2027-01-01T19:51:12.832295+00:00"
+    },
+    {
       "id": "7cef10383aed2e6e",
       "source_id": "gov",
       "publisher": "Báo Chính phủ",
@@ -172,7 +228,9 @@
         "Nghệ An"
       ],
       "mentioned_years": [],
-      "first_seen_at": "2027-01-01T06:52:36.813521+00:00"
+      "first_seen_at": "2027-01-01T06:52:36.813521+00:00",
+      "collected_at": "2027-01-01T06:52:36.813521+00:00",
+      "last_seen_at": null
     },
     {
       "id": "a80354fad88bb779",
@@ -190,114 +248,14 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2027-01-01T06:52:36.813521+00:00"
-    },
-    {
-      "id": "033ea6ad68443503",
-      "source_id": "gov",
-      "publisher": "Báo Chính phủ",
-      "title": "Quy định việc nhập khẩu, tạm nhập khẩu xe ô tô theo hình thức quà biếu, quà tặng, tài sản di chuyển",
-      "url": "https://baochinhphu.vn/quy-dinh-viec-nhap-khau-tam-nhap-khau-xe-o-to-theo-hinh-thuc-qua-bieu-qua-tang-tai-san-di-chuyen-102261231215200425.htm",
-      "categories": [
-        "trade_flow"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "policy_regulation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-31T19:49:44.481306+00:00",
-      "collected_at": "2026-12-31T19:49:44.481306+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "d3b7e0cbfc773d6f",
-      "source_id": "gov",
-      "publisher": "Báo Chính phủ",
-      "title": "Kế hoạch triển khai thi hành Luật Nhà ở",
-      "url": "https://baochinhphu.vn/ke-hoach-trien-khai-thi-hanh-luat-nha-o-102261231191736514.htm",
-      "categories": [
-        "construction"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "policy_regulation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-31T19:49:44.481306+00:00",
-      "collected_at": "2026-12-31T19:49:44.481306+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "d2f53816524c214e",
-      "source_id": "gov",
-      "publisher": "Báo Chính phủ",
-      "title": "Triển khai thi hành Luật Kinh doanh bất động sản",
-      "url": "https://baochinhphu.vn/trien-khai-thi-hanh-luat-kinh-doanh-bat-dong-san-102261231184450067.htm",
-      "categories": [
-        "construction"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "policy_regulation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-31T19:49:44.481306+00:00",
-      "collected_at": "2026-12-31T19:49:44.481306+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "f3f428868f50dc2c",
-      "source_id": "business-registry",
-      "publisher": "Cổng ĐKKD Quốc gia",
-      "title": "Thống kê ngày 1/1/2027 về Đăng ký doanh nghiệp",
-      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
-      "categories": [
-        "sme"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "business_formation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [
-        2027
-      ],
-      "first_seen_at": "2026-12-31T19:49:44.481306+00:00",
-      "collected_at": "2026-12-31T19:49:44.481306+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "5c3dc44d4f0f6df6",
-      "source_id": "business-registry",
-      "publisher": "Cổng ĐKKD Quốc gia",
-      "title": "Top 4 ngành nghề kinh doanh ngày 1/1 về Đăng ký doanh nghiệp",
-      "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/ThongKeDangKy.aspx",
-      "categories": [
-        "sme"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "business_formation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2026-12-31T19:49:44.481306+00:00",
-      "collected_at": "2026-12-31T19:49:44.481306+00:00",
+      "first_seen_at": "2027-01-01T06:52:36.813521+00:00",
+      "collected_at": "2027-01-01T06:52:36.813521+00:00",
       "last_seen_at": null
     }
   ],
   "event_types_7d": {
-    "policy_regulation": 12,
-    "business_formation": 8,
+    "policy_regulation": 13,
+    "business_formation": 10,
     "infrastructure_delivery": 5,
     "hiring": 4,
     "market_data": 3
@@ -308,13 +266,13 @@
     "An Giang": 1
   },
   "coverage": {
-    "historical_events": 1896,
-    "candidate_events": 568,
+    "historical_events": 1899,
+    "candidate_events": 571,
     "reference_events": 1323,
     "unique_candidate_sources": 6,
-    "source_errors_last_run": 4
+    "source_errors_last_run": 3
   },
   "warnings": [
-    "Có 4 nguồn lỗi ở lần thu thập gần nhất; độ phủ dữ liệu bị giảm."
+    "Có 3 nguồn lỗi ở lần thu thập gần nhất; độ phủ dữ liệu bị giảm."
   ]
 }
