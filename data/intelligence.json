@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2027-01-02T06:10:28.071657+00:00",
+    "generated_at": "2027-01-02T13:42:59.806132+00:00",
     "status": "active",
-    "history_days": 125,
+    "history_days": 126,
     "required_history_days": 14,
     "recent_window_days": 7,
     "baseline_window_days": 21,
@@ -22,13 +22,13 @@
     },
     {
       "category": "energy",
-      "recent_7d": 5,
-      "baseline_21d": 12,
-      "baseline_expected_7d": 4.0,
-      "delta_pct": 25,
+      "recent_7d": 4,
+      "baseline_21d": 14,
+      "baseline_expected_7d": 4.7,
+      "delta_pct": -14,
       "trend": "stable",
-      "confidence": 94,
-      "source_diversity_7d": 3,
+      "confidence": 89,
+      "source_diversity_7d": 2,
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
@@ -65,6 +65,17 @@
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
+      "category": "fdi_industrial",
+      "recent_7d": 0,
+      "baseline_21d": 6,
+      "baseline_expected_7d": 2.0,
+      "delta_pct": -100,
+      "trend": "cooling",
+      "confidence": 52,
+      "source_diversity_7d": 0,
+      "explanation": "Tần suất candidate events giảm: 0 trong 7 ngày so với baseline 2.0."
+    },
+    {
       "category": "trade_flow",
       "recent_7d": 2,
       "baseline_21d": 1,
@@ -80,17 +91,6 @@
       "recent_7d": 2,
       "baseline_21d": 2,
       "baseline_expected_7d": 0.7,
-      "delta_pct": null,
-      "trend": "insufficient_sample",
-      "confidence": 55,
-      "source_diversity_7d": 1,
-      "explanation": "Mẫu còn quá nhỏ để phân biệt thay đổi thật với nhiễu."
-    },
-    {
-      "category": "fdi_industrial",
-      "recent_7d": 1,
-      "baseline_21d": 5,
-      "baseline_expected_7d": 1.7,
       "delta_pct": null,
       "trend": "insufficient_sample",
       "confidence": 55,
@@ -155,6 +155,24 @@
   ],
   "top_new_events": [
     {
+      "id": "95b6f49d39bd6383",
+      "source_id": "evn-system",
+      "publisher": "EVN - Vận hành hệ thống điện",
+      "title": "Đóng điện đường dây 220kV Krông Búk – Nha Trang mạch 2, tăng cường liên kết lưới điện Tây Nguyên – Nam Trung Bộ",
+      "url": "https://www.evn.com.vn/d/vi-VN/news/Dong-dien-duong-day-220kV-Krong-Buk-Nha-Trang-mach-2-tang-cuong-lien-ket-luoi-dien-Tay-Nguyen-Nam-Trung-Bo-60-13-510928",
+      "categories": [
+        "energy"
+      ],
+      "authority": 1.0,
+      "status": "unverified-headline",
+      "event_type": "market_data",
+      "signal_quality": "candidate",
+      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
+      "geography": [],
+      "mentioned_years": [],
+      "first_seen_at": "2027-01-02T13:42:59.806132+00:00"
+    },
+    {
       "id": "851aa2aae090d9e8",
       "source_id": "gov",
       "publisher": "Báo Chính phủ",
@@ -215,52 +233,10 @@
       "first_seen_at": "2027-01-01T19:51:12.832295+00:00",
       "collected_at": "2027-01-01T19:51:12.832295+00:00",
       "last_seen_at": null
-    },
-    {
-      "id": "7cef10383aed2e6e",
-      "source_id": "gov",
-      "publisher": "Báo Chính phủ",
-      "title": "Ngay đầu năm mới, Nghệ An khởi công hai dự án hơn 8.500 tỷ đồng",
-      "url": "https://baochinhphu.vn/ngay-dau-nam-moi-nghe-an-khoi-cong-hai-du-an-hon-8500-ty-dong-102270101111112972.htm",
-      "categories": [
-        "infrastructure"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "infrastructure_delivery",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [
-        "Nghệ An"
-      ],
-      "mentioned_years": [],
-      "first_seen_at": "2027-01-01T06:52:36.813521+00:00",
-      "collected_at": "2027-01-01T06:52:36.813521+00:00",
-      "last_seen_at": null
-    },
-    {
-      "id": "a80354fad88bb779",
-      "source_id": "gov-policy",
-      "publisher": "Chính sách pháp luật - Chính phủ",
-      "title": "Quy định việc nhập khẩu, tạm nhập khẩu xe ô tô theo hình thức quà biếu, quà tặng, tài sản di chuyển",
-      "url": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-viec-nhap-khau-tam-nhap-khau-xe-o-to-theo-hinh-thuc-qua-bieu-qua-tang-tai-san-di-chuyen-119270101074309835.htm",
-      "categories": [
-        "trade_flow"
-      ],
-      "authority": 1.0,
-      "status": "unverified-headline",
-      "event_type": "policy_regulation",
-      "signal_quality": "candidate",
-      "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
-      "geography": [],
-      "mentioned_years": [],
-      "first_seen_at": "2027-01-01T06:52:36.813521+00:00",
-      "collected_at": "2027-01-01T06:52:36.813521+00:00",
-      "last_seen_at": null
     }
   ],
   "event_types_7d": {
-    "policy_regulation": 13,
+    "policy_regulation": 11,
     "business_formation": 9,
     "infrastructure_delivery": 4,
     "hiring": 4,
@@ -268,17 +244,16 @@
   },
   "geographies_7d": {
     "Nghệ An": 1,
-    "Thái Nguyên": 1,
-    "An Giang": 1
+    "Thái Nguyên": 1
   },
   "coverage": {
-    "historical_events": 1900,
-    "candidate_events": 571,
-    "reference_events": 1324,
+    "historical_events": 1905,
+    "candidate_events": 572,
+    "reference_events": 1328,
     "unique_candidate_sources": 6,
-    "source_errors_last_run": 3
+    "source_errors_last_run": 2
   },
   "warnings": [
-    "Có 3 nguồn lỗi ở lần thu thập gần nhất; độ phủ dữ liệu bị giảm."
+    "Có 2 nguồn lỗi ở lần thu thập gần nhất; độ phủ dữ liệu bị giảm."
   ]
 }
