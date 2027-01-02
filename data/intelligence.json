@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T19:51:12.832295+00:00",
+    "generated_at": "2027-01-02T06:10:28.071657+00:00",
     "status": "active",
     "history_days": 125,
     "required_history_days": 14,
@@ -21,17 +21,6 @@
       "explanation": "7 ngày gần nhất có 9 candidate events từ 3 nguồn; baseline quy đổi 7 ngày là 5.7."
     },
     {
-      "category": "infrastructure",
-      "recent_7d": 5,
-      "baseline_21d": 8,
-      "baseline_expected_7d": 2.7,
-      "delta_pct": 88,
-      "trend": "accelerating",
-      "confidence": 79,
-      "source_diversity_7d": 2,
-      "explanation": "7 ngày gần nhất có 5 candidate events từ 2 nguồn; baseline quy đổi 7 ngày là 2.7."
-    },
-    {
       "category": "energy",
       "recent_7d": 5,
       "baseline_21d": 12,
@@ -43,11 +32,22 @@
       "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
     },
     {
+      "category": "infrastructure",
+      "recent_7d": 4,
+      "baseline_21d": 9,
+      "baseline_expected_7d": 3.0,
+      "delta_pct": 33,
+      "trend": "stable",
+      "confidence": 79,
+      "source_diversity_7d": 2,
+      "explanation": "Tần suất hiện tại chưa lệch đủ xa khỏi baseline để coi là bất thường."
+    },
+    {
       "category": "sme",
-      "recent_7d": 10,
+      "recent_7d": 9,
       "baseline_21d": 25,
       "baseline_expected_7d": 8.3,
-      "delta_pct": 20,
+      "delta_pct": 8,
       "trend": "stable",
       "confidence": 55,
       "source_diversity_7d": 1,
@@ -170,7 +170,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2027-01-01T19:51:12.832295+00:00"
+      "first_seen_at": "2027-01-01T19:51:12.832295+00:00",
+      "collected_at": "2027-01-01T19:51:12.832295+00:00",
+      "last_seen_at": null
     },
     {
       "id": "ba3bcb64346a9c93",
@@ -190,7 +192,9 @@
       "mentioned_years": [
         2027
       ],
-      "first_seen_at": "2027-01-01T19:51:12.832295+00:00"
+      "first_seen_at": "2027-01-01T19:51:12.832295+00:00",
+      "collected_at": "2027-01-01T19:51:12.832295+00:00",
+      "last_seen_at": null
     },
     {
       "id": "c1795eadc6b7aecf",
@@ -208,7 +212,9 @@
       "quality_reason": "Có trigger kinh tế/xã hội cụ thể phù hợp taxonomy hiện tại.",
       "geography": [],
       "mentioned_years": [],
-      "first_seen_at": "2027-01-01T19:51:12.832295+00:00"
+      "first_seen_at": "2027-01-01T19:51:12.832295+00:00",
+      "collected_at": "2027-01-01T19:51:12.832295+00:00",
+      "last_seen_at": null
     },
     {
       "id": "7cef10383aed2e6e",
@@ -255,8 +261,8 @@
   ],
   "event_types_7d": {
     "policy_regulation": 13,
-    "business_formation": 10,
-    "infrastructure_delivery": 5,
+    "business_formation": 9,
+    "infrastructure_delivery": 4,
     "hiring": 4,
     "market_data": 3
   },
@@ -266,9 +272,9 @@
     "An Giang": 1
   },
   "coverage": {
-    "historical_events": 1899,
+    "historical_events": 1900,
     "candidate_events": 571,
-    "reference_events": 1323,
+    "reference_events": 1324,
     "unique_candidate_sources": 6,
     "source_errors_last_run": 3
   },
